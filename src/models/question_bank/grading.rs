@@ -100,6 +100,46 @@ pub fn grade(v: &Variant, r: &Response) -> Grade {
     }
 }
 
+/// 快速複習、古卷守衛用的判定：不限時，計算題也按空格給部分分
+pub fn grade_review(v: &Variant, r: &Response) -> Grade {
+    match v.kind {
+        QuestionType::Single | QuestionType::Multi => grade(v, r),
+        QuestionType::Fill | QuestionType::Calc => {
+            let numeric = v.kind == QuestionType::Calc;
+            let ans = v.answer.blanks();
+            let per: Vec<bool> = if v.unordered {
+                let mut left: Vec<usize> = (0..ans.len()).collect();
+                r.blanks
+                    .iter()
+                    .map(|t| match left.iter().position(|&i| match_blank(t, &ans[i], numeric)) {
+                        Some(j) => {
+                            left.remove(j);
+                            true
+                        }
+                        None => false,
+                    })
+                    .collect()
+            } else {
+                ans.iter().enumerate().map(|(i, alts)| r.blanks.get(i).is_some_and(|t| match_blank(t, alts, numeric))).collect()
+            };
+            let ratio = per.iter().filter(|x| **x).count() as f64 / per.len().max(1) as f64;
+            Grade { ratio, per_blank: per }
+        }
+    }
+}
+
+/// 全對、部分對（題目允許時）、答錯
+pub fn outcome_of(v: &Variant, ratio: f64) -> crate::models::answer_records::Outcome {
+    use crate::models::answer_records::Outcome;
+    if ratio >= 1.0 {
+        Outcome::Full
+    } else if ratio > 0.0 && v.allows_partial() {
+        Outcome::Partial
+    } else {
+        Outcome::Fail
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

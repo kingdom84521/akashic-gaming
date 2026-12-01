@@ -2,6 +2,7 @@
 
 pub mod difficulty;
 pub mod records;
+pub mod review_order;
 pub mod weights;
 
 pub use records::*;

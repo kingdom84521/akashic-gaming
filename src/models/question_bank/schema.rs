@@ -189,7 +189,7 @@ impl Variant {
     pub fn answer_text(&self) -> String {
         match &self.answer {
             Answer::Keys(keys) => keys.iter().map(|k| self.option_text(k).to_string()).collect::<Vec<_>>().join("、"),
-            Answer::Blanks(b) => b.iter().map(|alts| alts.first().cloned().unwrap_or_default()).collect::<Vec<_>>().join("、"),
+            Answer::Blanks(b) => b.iter().map(|alts| alts.first().cloned().unwrap_or_default()).collect::<Vec<_>>().join("／"),
         }
     }
 }
