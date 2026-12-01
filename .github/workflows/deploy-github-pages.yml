@@ -33,14 +33,13 @@ jobs:
         run: cargo test --lib
 
       - name: 安裝 Trunk
-        run: |
-          curl -fsSL -o trunk.tar.gz https://github.com/trunk-rs/trunk/releases/download/v0.21.14/trunk-x86_64-unknown-linux-gnu.tar.gz
-          tar -xzf trunk.tar.gz
-          ./trunk --version
+        uses: taiki-e/install-action@v2
+        with:
+          tool: trunk@0.21.14
 
       - name: 建置
         # GitHub Pages 的網址是 /repo 名稱/，資源路徑要加上這個前綴
-        run: ./trunk build --release --public-url "/${GITHUB_REPOSITORY#*/}/"
+        run: trunk build --release --public-url "/${GITHUB_REPOSITORY#*/}/"
 
       - uses: actions/configure-pages@v5
 
