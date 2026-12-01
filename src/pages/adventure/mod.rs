@@ -63,13 +63,14 @@ pub fn render_home(g: &mut Game) {
 }
 
 fn new_run(g: &mut Game) {
-    let Some(bank) = g.state.bank.get_untracked() else { return };
-    let playable = bank.knowledge_points.iter().filter(|k| k.variants.iter().any(|v| is_battle_variant(&bank, v))).count();
-    if playable < 2 {
+    // 沒有題庫、或可以出題的知識點不到 2 個：跳到題庫頁並提示先匯入
+    let bank = g.state.bank.get_untracked();
+    let playable = bank.as_ref().map_or(0, |b| b.knowledge_points.iter().filter(|k| k.variants.iter().any(|v| is_battle_variant(b, v))).count());
+    let Some(bank) = bank.filter(|_| playable >= 2) else {
         g.state.bank_hint.set(true);
         go(Tab::QuestionBank);
         return;
-    }
+    };
     let records = g.state.records.get_untracked();
     let Some(run) = Run::new(&bank, &records, None) else { return };
     g.id += 1;
