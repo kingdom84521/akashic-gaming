@@ -100,7 +100,7 @@ pub fn AnswerForm(
                 view! {
                     <label class=cls>
                         <span>{if n > 1 { format!("空格 {}", i + 1) } else { "答案".into() }}</span>
-                        <input id=format!("{id_prefix}-{i}") autocomplete="off" inputmode=if calc { "decimal" } else { "text" }
+                        <input id=format!("{id_prefix}-{i}") autocomplete="off" inputmode={if calc { "decimal" } else { "text" }}
                             prop:value=move || response.with(|r| r.blanks.get(i).cloned().unwrap_or_default())
                             disabled=move || checked.get().is_some()
                             on:input=move |ev| response.update(|r| if let Some(b) = r.blanks.get_mut(i) { *b = event_target_value(&ev) })

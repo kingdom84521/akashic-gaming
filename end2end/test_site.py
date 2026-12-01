@@ -85,6 +85,34 @@ def test_quick_review(b):
 
 TESTS = [test_bank, test_quick_review]
 
+def test_heatmap(b):
+    for w, h in [(1280, 800), (390, 780)]:
+        pg = new_page(b, w, h)
+        load_sample(pg, "JLPT N5 言語知識＋讀解")
+        pg.goto(URL + "#heatmap")
+        pg.wait_for_selector(".ring svg")
+        sh = pg.evaluate("document.documentElement.scrollHeight")
+        check(f"熱力圖（{w}）：整頁不用捲動", sh <= h + 2, f"scrollHeight {sh}")
+        pg.hover(".seg.q >> nth=5")
+        check(f"熱力圖（{w}）：滑鼠移上去顯示題目", "問法" in pg.inner_text(".hmdetail"))
+        pg.click(".seg.kp >> nth=3")
+        check(f"熱力圖（{w}）：點一下固定", "已固定" in pg.inner_text(".hmdetail"))
+        size1 = pg.evaluate("document.getElementById('ring').style.width")
+        pg.click("h1")
+        check(f"熱力圖（{w}）：點外面取消固定、大小不變", "已固定" not in pg.inner_text(".hmdetail") and size1 == pg.evaluate("document.getElementById('ring').style.width"))
+        pg.click("button:has-text('關係圖')")
+        pg.wait_for_selector("#relcv")
+        pg.wait_for_timeout(1500)
+        px = pg.evaluate("(() => { const c = document.getElementById('relcv').getContext('2d'); const d = c.getImageData(300, 300, 1, 1).data; return d[3]; })()")
+        check(f"熱力圖（{w}）：關係圖有畫出漸層", px > 0, px)
+        pg.screenshot(path=f"/tmp/e2e_heatmap_{w}.png")
+        check(f"熱力圖（{w}）：沒有程式錯誤", not pg.errors, pg.errors)
+        pg.close()
+
+
+TESTS.append(test_heatmap)
+
+
 if __name__ == "__main__":
     only = sys.argv[2:]
     with sync_playwright() as p:
