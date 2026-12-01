@@ -1,0 +1,6872 @@
+{
+ "schemaVersion": 1,
+ "title": "JLPT N1 言語知識＋読解",
+ "optionCount": {
+  "single": 4,
+  "multi": 5
+ },
+ "relations": [
+  {
+   "a": "G206",
+   "b": "G302",
+   "weight": 5
+  },
+  {
+   "a": "G204",
+   "b": "G201",
+   "weight": 4
+  },
+  {
+   "a": "G207",
+   "b": "G102",
+   "weight": 4
+  },
+  {
+   "a": "G308",
+   "b": "G107",
+   "weight": 4
+  },
+  {
+   "a": "G208",
+   "b": "V212",
+   "weight": 4
+  },
+  {
+   "a": "G207",
+   "b": "G206",
+   "weight": 3
+  },
+  {
+   "a": "G105",
+   "b": "G112",
+   "weight": 3
+  },
+  {
+   "a": "G111",
+   "b": "G101",
+   "weight": 3
+  },
+  {
+   "a": "G110",
+   "b": "G209",
+   "weight": 3
+  },
+  {
+   "a": "G311",
+   "b": "G302",
+   "weight": 3
+  },
+  {
+   "a": "G108",
+   "b": "G107",
+   "weight": 3
+  },
+  {
+   "a": "G307",
+   "b": "G302",
+   "weight": 2
+  },
+  {
+   "a": "G307",
+   "b": "G206",
+   "weight": 2
+  },
+  {
+   "a": "G109",
+   "b": "G207",
+   "weight": 2
+  },
+  {
+   "a": "G210",
+   "b": "G305",
+   "weight": 2
+  },
+  {
+   "a": "G301",
+   "b": "G305",
+   "weight": 2
+  },
+  {
+   "a": "G303",
+   "b": "G304",
+   "weight": 2
+  },
+  {
+   "a": "G312",
+   "b": "G204",
+   "weight": 2
+  },
+  {
+   "a": "G103",
+   "b": "G112",
+   "weight": 2
+  },
+  {
+   "a": "G106",
+   "b": "G201",
+   "weight": 2
+  },
+  {
+   "a": "G203",
+   "b": "G110",
+   "weight": 1
+  },
+  {
+   "a": "G104",
+   "b": "G109",
+   "weight": 1
+  },
+  {
+   "a": "V108",
+   "b": "V211",
+   "weight": 5
+  },
+  {
+   "a": "V205",
+   "b": "V118",
+   "weight": 4
+  },
+  {
+   "a": "VX08",
+   "b": "V118",
+   "weight": 4
+  },
+  {
+   "a": "V201",
+   "b": "V205",
+   "weight": 4
+  },
+  {
+   "a": "V104",
+   "b": "V105",
+   "weight": 3
+  },
+  {
+   "a": "V110",
+   "b": "V111",
+   "weight": 3
+  },
+  {
+   "a": "V112",
+   "b": "V210",
+   "weight": 3
+  },
+  {
+   "a": "V114",
+   "b": "VX01",
+   "weight": 3
+  },
+  {
+   "a": "VX06",
+   "b": "V101",
+   "weight": 3
+  },
+  {
+   "a": "VX09",
+   "b": "VX05",
+   "weight": 3
+  },
+  {
+   "a": "V201",
+   "b": "V118",
+   "weight": 3
+  },
+  {
+   "a": "VX08",
+   "b": "V201",
+   "weight": 3
+  },
+  {
+   "a": "V203",
+   "b": "V213",
+   "weight": 3
+  },
+  {
+   "a": "V102",
+   "b": "V104",
+   "weight": 2
+  },
+  {
+   "a": "V102",
+   "b": "V105",
+   "weight": 2
+  },
+  {
+   "a": "V109",
+   "b": "V117",
+   "weight": 2
+  },
+  {
+   "a": "V113",
+   "b": "V209",
+   "weight": 2
+  },
+  {
+   "a": "V116",
+   "b": "VX07",
+   "weight": 2
+  },
+  {
+   "a": "V119",
+   "b": "VX08",
+   "weight": 2
+  },
+  {
+   "a": "V121",
+   "b": "VX05",
+   "weight": 2
+  },
+  {
+   "a": "VX03",
+   "b": "V101",
+   "weight": 2
+  },
+  {
+   "a": "VX04",
+   "b": "V202",
+   "weight": 2
+  },
+  {
+   "a": "V206",
+   "b": "V103",
+   "weight": 2
+  },
+  {
+   "a": "V101",
+   "b": "V106",
+   "weight": 1
+  },
+  {
+   "a": "V103",
+   "b": "V118",
+   "weight": 1
+  },
+  {
+   "a": "VX01",
+   "b": "VX03",
+   "weight": 1
+  },
+  {
+   "a": "V204",
+   "b": "V117",
+   "weight": 1
+  },
+  {
+   "a": "V207",
+   "b": "V104",
+   "weight": 1
+  },
+  {
+   "a": "V208",
+   "b": "V111",
+   "weight": 1
+  },
+  {
+   "a": "V212",
+   "b": "V211",
+   "weight": 1
+  },
+  {
+   "a": "R01",
+   "b": "R04",
+   "weight": 4
+  },
+  {
+   "a": "R02",
+   "b": "R04",
+   "weight": 3
+  },
+  {
+   "a": "R01",
+   "b": "R02",
+   "weight": 3
+  },
+  {
+   "a": "R03",
+   "b": "R01",
+   "weight": 1
+  }
+ ],
+ "knowledgePoints": [
+  {
+   "id": "VX01",
+   "title": "頓挫",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX01-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 資金不足のため、新工場の建設計画は[[頓挫]]した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "とんざ"
+      },
+      {
+       "key": "B",
+       "text": "どんざ"
+      },
+      {
+       "key": "C",
+       "text": "とんさ"
+      },
+      {
+       "key": "D",
+       "text": "とんしゃ"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "頓挫（とんざ）：計畫、事業中途受挫停擺。「挫」讀濁音「ざ」，「頓」是清音「とん」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX01-b",
+     "type": "single",
+     "question": "「頓挫」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "資金が集まらず、再開発事業は計画の途中で頓挫した。"
+      },
+      {
+       "key": "B",
+       "text": "熱が出たので、今日の練習を頓挫することにした。"
+      },
+      {
+       "key": "C",
+       "text": "彼は大学受験に失敗して、初めて頓挫を味わった。"
+      },
+      {
+       "key": "D",
+       "text": "高速道路の事故で、車の列が長時間頓挫した。"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 5,
+     "axis": "用法：主語是計畫、事業",
+     "explanation": "頓挫的主語是計畫、事業本身（自動詞，計画が頓挫する）。車流停住是「停滞／立ち往生」；自己決定停止練習是「中断する」；人經歷失敗是「挫折を味わう」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX01-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 初めての大きな（　　）を乗り越えて、彼は精神的に強くなった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "頓挫"
+      },
+      {
+       "key": "B",
+       "text": "停滞"
+      },
+      {
+       "key": "C",
+       "text": "中断"
+      },
+      {
+       "key": "D",
+       "text": "挫折"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 5,
+     "axis": "和「挫折」的區別：人的經歷",
+     "explanation": "人經歷的失敗、受挫用「挫折」。頓挫用在計畫、事業「停擺」，不能當人的經歷；停滞＝停滯不前；中断＝中斷。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX02",
+   "title": "杜撰",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX02-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> この報告書は、データの扱いが[[杜撰]]だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ずせん"
+      },
+      {
+       "key": "B",
+       "text": "もりさん"
+      },
+      {
+       "key": "C",
+       "text": "とせん"
+      },
+      {
+       "key": "D",
+       "text": "ずさん"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "杜撰（ずさん）是特殊讀音，要直接記；照漢字唸成「とせん」是常見誤讀。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX02-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[杜撰な]]管理体制が、今回の事故を招いた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "厳しすぎて息苦しい"
+      },
+      {
+       "key": "B",
+       "text": "複雑でわかりにくい"
+      },
+      {
+       "key": "C",
+       "text": "いいかげんで誤りが多い"
+      },
+      {
+       "key": "D",
+       "text": "古くて使いにくい"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "意思",
+     "explanation": "杜撰＝草率馬虎、錯誤百出。其他選項也都是對「管理體制」的負面評價，但說的是複雜、老舊、過嚴，不是草率。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX03",
+   "title": "逼迫",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX03-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 感染者の急増で、地域の医療体制が[[逼迫]]している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ひっぱ"
+      },
+      {
+       "key": "B",
+       "text": "ひつはく"
+      },
+      {
+       "key": "C",
+       "text": "ひっぱく"
+      },
+      {
+       "key": "D",
+       "text": "ふくはく"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "逼迫（ひっぱく）：「ひつ」＋「はく」促音化、半濁音化成「ひっぱく」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX03-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 患者が急増し、病床が（　　）している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "圧縮"
+      },
+      {
+       "key": "B",
+       "text": "窮屈"
+      },
+      {
+       "key": "C",
+       "text": "逼迫"
+      },
+      {
+       "key": "D",
+       "text": "圧迫"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "意思：狀況吃緊",
+     "explanation": "情勢、供需吃緊→逼迫（自動詞：病床が逼迫する）。圧迫是他動詞「壓迫某物」（病床を圧迫する），不能說「病床が圧迫している」；窮屈＝空間狹窄（形容動詞）；圧縮＝壓縮。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX03-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 狭い部屋に大きな家具を置くと、空間が（　　）されて息苦しく感じる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "切迫"
+      },
+      {
+       "key": "B",
+       "text": "逼迫"
+      },
+      {
+       "key": "C",
+       "text": "窮迫"
+      },
+      {
+       "key": "D",
+       "text": "圧迫"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 5,
+     "axis": "和「圧迫」的區別：從外面壓住",
+     "explanation": "被壓住→圧迫される（他動詞的被動）。逼迫、切迫、窮迫都是表示狀況緊迫的自動詞，沒有「～される」的用法。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX04",
+   "title": "齟齬",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX04-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 両社の認識に[[齟齬]]が生じ、交渉は難航した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "しょご"
+      },
+      {
+       "key": "B",
+       "text": "そこ"
+      },
+      {
+       "key": "C",
+       "text": "そご"
+      },
+      {
+       "key": "D",
+       "text": "そうご"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "齟齬（そご）：意見、說法等不一致。兩個字都是短音「そ」「ご」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX04-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 二人の説明には[[齟齬]]がある。",
+     "options": [
+      {
+       "key": "A",
+       "text": "繰り返し"
+      },
+      {
+       "key": "B",
+       "text": "食い違い"
+      },
+      {
+       "key": "C",
+       "text": "抜け漏れ"
+      },
+      {
+       "key": "D",
+       "text": "言い過ぎ"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 5,
+     "axis": "意思",
+     "explanation": "齟齬＝食い違い（說法彼此對不上）。其他選項也是說明裡可能有的缺點（遺漏、誇大、重複），但不是「不一致」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX05",
+   "title": "拮抗",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX05-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 両チームの実力は[[拮抗]]している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "きっこう"
+      },
+      {
+       "key": "B",
+       "text": "きこう"
+      },
+      {
+       "key": "C",
+       "text": "きつこう"
+      },
+      {
+       "key": "D",
+       "text": "けっこう"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "拮抗（きっこう）：「きつ」＋「こう」促音化成「きっこう」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX05-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 両候補の支持率は（　　）しており、最後まで結果が読めない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "拮抗"
+      },
+      {
+       "key": "B",
+       "text": "対抗"
+      },
+      {
+       "key": "C",
+       "text": "抵抗"
+      },
+      {
+       "key": "D",
+       "text": "反抗"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 5,
+     "axis": "意思：勢均力敵的狀態",
+     "explanation": "雙方「不相上下」的狀態→拮抗。対抗＝與對手競爭（Aに対抗する）；抵抗＝抵抗；反抗＝違抗。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX05-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 地元の商店街は、大型スーパーに（　　）するため、共同でポイントカードを始めた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "反抗"
+      },
+      {
+       "key": "B",
+       "text": "対抗"
+      },
+      {
+       "key": "C",
+       "text": "抵抗"
+      },
+      {
+       "key": "D",
+       "text": "拮抗"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 5,
+     "axis": "和「対抗」的區別：與對手競爭",
+     "explanation": "「為了跟大型超市競爭」→対抗する。拮抗是描述雙方實力相當的狀態，不接「～に」表示對手；反抗是對上位者的違抗。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX06",
+   "title": "払拭",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX06-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 丁寧な説明で、住民の不安を[[払拭]]した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ほっしょく"
+      },
+      {
+       "key": "B",
+       "text": "ふつしょく"
+      },
+      {
+       "key": "C",
+       "text": "ふっしょく"
+      },
+      {
+       "key": "D",
+       "text": "ふっしき"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "払拭（ふっしょく）：「拭」音讀是「しょく」；「ふつ」促音化成「ふっ」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX06-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 古くさいというブランドのイメージを（　　）するため、ロゴを一新した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "撲滅"
+      },
+      {
+       "key": "B",
+       "text": "解消"
+      },
+      {
+       "key": "C",
+       "text": "払拭"
+      },
+      {
+       "key": "D",
+       "text": "撤廃"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "對象：印象、疑慮等抽象事物",
+     "explanation": "一掃不好的印象→払拭する。解消接壓力、塞車、契約；撤廃接制度、規定；撲滅接疾病、犯罪，都不搭「イメージ」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX06-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 新しいバイパスができて、駅前の慢性的な渋滞が（　　）された。",
+     "options": [
+      {
+       "key": "A",
+       "text": "撤廃"
+      },
+      {
+       "key": "B",
+       "text": "払拭"
+      },
+      {
+       "key": "C",
+       "text": "解消"
+      },
+      {
+       "key": "D",
+       "text": "撲滅"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "和「解消」的區別",
+     "explanation": "塞車得到消除→渋滞が解消される。払拭用在不安、疑念、印象等心裡或觀感上的東西。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX07",
+   "title": "踏襲",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX07-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 新しい内閣も、前内閣の外交方針を[[踏襲]]した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "とうしゅ"
+      },
+      {
+       "key": "B",
+       "text": "とうしゅく"
+      },
+      {
+       "key": "C",
+       "text": "とうしゅう"
+      },
+      {
+       "key": "D",
+       "text": "ふしゅう"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "踏襲（とうしゅう）：兩個字都是長音。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX07-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 新監督は、前監督の戦術をほぼ[[踏襲]]している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "そのまま受け継いで"
+      },
+      {
+       "key": "B",
+       "text": "まねて新しく作り直して"
+      },
+      {
+       "key": "C",
+       "text": "一部を変えて取り入れて"
+      },
+      {
+       "key": "D",
+       "text": "参考程度に調べて"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 5,
+     "axis": "意思",
+     "explanation": "踏襲＝照舊沿用前人的做法、方針，不做大改。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX07-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 父が引退したため、長男が家業を（　　）した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "模倣"
+      },
+      {
+       "key": "B",
+       "text": "引用"
+      },
+      {
+       "key": "C",
+       "text": "継承"
+      },
+      {
+       "key": "D",
+       "text": "踏襲"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "和「継承」的區別：繼承事業、地位",
+     "explanation": "繼承家業、王位、傳統→継承する。踏襲的對象是「做法、方針、前例」，不能用在家業本身。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX08",
+   "title": "煩雑",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX08-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> ビザの申請手続きは[[煩雑]]だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ふんざつ"
+      },
+      {
+       "key": "B",
+       "text": "はんさつ"
+      },
+      {
+       "key": "C",
+       "text": "ぼんざつ"
+      },
+      {
+       "key": "D",
+       "text": "はんざつ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "煩雑（はんざつ）：「煩」在這裡讀「はん」，煩悩（ぼんのう）才讀「ぼん」。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX08-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 申請の手続きが[[煩雑で]]、何度も窓口に通った。",
+     "options": [
+      {
+       "key": "A",
+       "text": "担当者が不親切で"
+      },
+      {
+       "key": "B",
+       "text": "受付時間が短すぎて"
+      },
+      {
+       "key": "C",
+       "text": "規則が厳しすぎて"
+      },
+      {
+       "key": "D",
+       "text": "細かくて面倒で"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 5,
+     "axis": "意思",
+     "explanation": "煩雑＝繁瑣、步驟多又麻煩。其他選項也是「得一直跑窗口」的可能原因，但不是煩雑的意思。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "VX09",
+   "title": "遜色",
+   "source": "文字・語彙｜N1 範圍外（級外）",
+   "variants": [
+    {
+     "id": "VX09-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 彼の料理の腕前は、プロと比べても[[遜色]]がない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "けんしょく"
+      },
+      {
+       "key": "B",
+       "text": "そんしき"
+      },
+      {
+       "key": "C",
+       "text": "そんしょく"
+      },
+      {
+       "key": "D",
+       "text": "そんいろ"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 5,
+     "axis": "讀音",
+     "explanation": "遜色（そんしょく）：「色」在這裡讀「しょく」（音讀）。",
+     "origin": "generated"
+    },
+    {
+     "id": "VX09-b",
+     "type": "single",
+     "question": "「遜色」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "新人の作品だが、ベテランの作品と比べても遜色がない。"
+      },
+      {
+       "key": "B",
+       "text": "この絵は、遜色が鮮やかで美しい。"
+      },
+      {
+       "key": "C",
+       "text": "彼の態度にはいつも遜色がある。"
+      },
+      {
+       "key": "D",
+       "text": "部長は私の提案に遜色を示した。"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 5,
+     "axis": "用法：和某對象比較",
+     "explanation": "遜色＝比不上；幾乎只用在「Aと比べても遜色がない」。表示為難的神色是「難色を示す」；顏色鮮豔是「色合い」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V101",
+   "title": "懸念",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V101-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 景気の後退が[[懸念]]される。",
+     "options": [
+      {
+       "key": "A",
+       "text": "けんねん"
+      },
+      {
+       "key": "B",
+       "text": "けねん"
+      },
+      {
+       "key": "C",
+       "text": "かねん"
+      },
+      {
+       "key": "D",
+       "text": "けんえん"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "懸念（けねん）：「懸」在這裡讀「け」，不是「けん」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V101-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 専門家は、環境への影響を[[懸念]]している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "予測して"
+      },
+      {
+       "key": "B",
+       "text": "調査して"
+      },
+      {
+       "key": "C",
+       "text": "否定して"
+      },
+      {
+       "key": "D",
+       "text": "心配して"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "懸念する＝擔心。其他選項也都是專家可能對「影響」做的事。",
+     "origin": "generated"
+    },
+    {
+     "id": "V101-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 野党は、新しい法案がもたらす影響に強い懸念を（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "下した"
+      },
+      {
+       "key": "B",
+       "text": "示した"
+      },
+      {
+       "key": "C",
+       "text": "払った"
+      },
+      {
+       "key": "D",
+       "text": "果たした"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "搭配：懸念を示す",
+     "explanation": "表達擔心＝懸念を示す（也可說「懸念を表明する」）。注意を払う、判断を下す、役割を果たす 是其他名詞的固定搭配。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V102",
+   "title": "携わる",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V102-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 彼は長年、教育に[[携わって]]きた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "けいわって"
+      },
+      {
+       "key": "B",
+       "text": "たずさわって"
+      },
+      {
+       "key": "C",
+       "text": "たずさって"
+      },
+      {
+       "key": "D",
+       "text": "かかわって"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "携わる（たずさわる）。「かかわる」是「関わる」，不同的字。",
+     "origin": "generated"
+    },
+    {
+     "id": "V102-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼女は二十年間、地域医療（　　）携わってきた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "で"
+      },
+      {
+       "key": "B",
+       "text": "を"
+      },
+      {
+       "key": "C",
+       "text": "に"
+      },
+      {
+       "key": "D",
+       "text": "と"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "接續：〜に携わる",
+     "explanation": "從事某工作＝〜に携わる。意思相近的「担う」才用を（地域医療を担う）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V102-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> このけがは、放っておくと命に（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "加わる"
+      },
+      {
+       "key": "B",
+       "text": "拘る"
+      },
+      {
+       "key": "C",
+       "text": "携わる"
+      },
+      {
+       "key": "D",
+       "text": "関わる"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "和「関わる」的區別",
+     "explanation": "攸關性命＝命に関わる。携わる只用在「以工作身分從事」；拘る（こだわる）＝講究、拘泥。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V103",
+   "title": "潔い",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V103-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 彼は[[潔く]]負けを認めた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "いさぎよく"
+      },
+      {
+       "key": "B",
+       "text": "いさましく"
+      },
+      {
+       "key": "C",
+       "text": "きよく"
+      },
+      {
+       "key": "D",
+       "text": "こころよく"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "潔い（いさぎよい）。快く＝こころよく、勇ましく＝いさましく、清く＝きよく，都是形近的誤讀。",
+     "origin": "generated"
+    },
+    {
+     "id": "V103-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 社長は自分の判断の誤りを[[潔く]]認めた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "しぶしぶ、時間をかけて"
+      },
+      {
+       "key": "B",
+       "text": "他人のせいにしながら"
+      },
+      {
+       "key": "C",
+       "text": "冗談めかして"
+      },
+      {
+       "key": "D",
+       "text": "言い訳をせず、きっぱりと"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "潔く＝乾脆、不找藉口、不拖泥帶水。其他選項都是「承認錯誤」的其他態度。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V104",
+   "title": "賄う",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V104-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 生活費をアルバイトで[[賄って]]いる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "つぐなって"
+      },
+      {
+       "key": "B",
+       "text": "まかなって"
+      },
+      {
+       "key": "C",
+       "text": "あがなって"
+      },
+      {
+       "key": "D",
+       "text": "おぎなって"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "賄う（まかなう）。償う＝つぐなう、補う＝おぎなう、贖う＝あがなう。",
+     "origin": "generated"
+    },
+    {
+     "id": "V104-b",
+     "type": "single",
+     "question": "「賄う」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "子どもの成長を、両親が温かく賄った。"
+      },
+      {
+       "key": "B",
+       "text": "彼は罪を賄うために、ボランティアを続けた。"
+      },
+      {
+       "key": "C",
+       "text": "失った信用を賄うのは簡単ではない。"
+      },
+      {
+       "key": "D",
+       "text": "足りない人手を、派遣社員で賄っている。"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "用法：用有限的資源支應",
+     "explanation": "賄う＝用某種錢、人手、物資把需要「應付過來」。贖罪是「罪を償う」；挽回信用是「信用を取り戻す」；守護成長是「見守る」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V104-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 昨夜の睡眠不足を、昼寝で（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "償った"
+      },
+      {
+       "key": "B",
+       "text": "賄った"
+      },
+      {
+       "key": "C",
+       "text": "培った"
+      },
+      {
+       "key": "D",
+       "text": "補った"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "和「補う」的區別：補足不足",
+     "explanation": "補上不足的部分＝補う。賄う是「支應整體開銷、需求」，不用在補睡眠。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V105",
+   "title": "培う",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V105-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 長年[[培った]]技術を、若い世代に伝えたい。",
+     "options": [
+      {
+       "key": "A",
+       "text": "つちかった"
+      },
+      {
+       "key": "B",
+       "text": "そだった"
+      },
+      {
+       "key": "C",
+       "text": "ばいった"
+      },
+      {
+       "key": "D",
+       "text": "やしなった"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "培う（つちかう）。養う＝やしなう 是另一個字。",
+     "origin": "generated"
+    },
+    {
+     "id": "V105-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 時間をかけて、地域との信頼関係を[[培って]]きた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "前任者から引き継いで"
+      },
+      {
+       "key": "B",
+       "text": "一気に作り上げて"
+      },
+      {
+       "key": "C",
+       "text": "契約で取り決めて"
+      },
+      {
+       "key": "D",
+       "text": "少しずつ育てて"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "培う＝花時間慢慢培養。",
+     "origin": "generated"
+    },
+    {
+     "id": "V105-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼は一人で働いて、五人の家族を（　　）いる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "養って"
+      },
+      {
+       "key": "B",
+       "text": "賄って"
+      },
+      {
+       "key": "C",
+       "text": "育んで"
+      },
+      {
+       "key": "D",
+       "text": "培って"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "和「養う」的區別：扶養",
+     "explanation": "扶養家人＝家族を養う。培う用在能力、關係、精神；育む用在愛、夢想、生命。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V106",
+   "title": "憤る",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V106-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 多くの市民が、政治家の不正に[[憤って]]いる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "おこって"
+      },
+      {
+       "key": "B",
+       "text": "いきどおって"
+      },
+      {
+       "key": "C",
+       "text": "いかって"
+      },
+      {
+       "key": "D",
+       "text": "ふんして"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "憤る（いきどおる）。「いかる」「おこる」寫作「怒る」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V106-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 市民は政府の対応の遅さに[[憤って]]いる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ひどく腹を立てて"
+      },
+      {
+       "key": "B",
+       "text": "深く悲しんで"
+      },
+      {
+       "key": "C",
+       "text": "すっかりあきれて"
+      },
+      {
+       "key": "D",
+       "text": "強く恐れて"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "憤る＝非常憤慨。其他選項也是對政府應對的情緒反應，但不是生氣。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V107",
+   "title": "紛れる",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V107-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 犯人は人込みに[[紛れて]]姿を消した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "まぎれて"
+      },
+      {
+       "key": "B",
+       "text": "みだれて"
+      },
+      {
+       "key": "C",
+       "text": "ふんれて"
+      },
+      {
+       "key": "D",
+       "text": "まみれて"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "紛れる（まぎれる）。塗れる＝まみれる（沾滿）；乱れる＝みだれる。",
+     "origin": "generated"
+    },
+    {
+     "id": "V107-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 犯人は祭りの人込みに（　　）、姿を消した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "溺れて"
+      },
+      {
+       "key": "B",
+       "text": "乱れて"
+      },
+      {
+       "key": "C",
+       "text": "紛れて"
+      },
+      {
+       "key": "D",
+       "text": "囲まれて"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思一：混在其中看不出來",
+     "explanation": "混進人群裡＝人込みに紛れる。被人群包圍（囲まれる）不會「消失蹤影」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V107-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 悩みがあるときは、音楽を聴くと少し気が（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "利く"
+      },
+      {
+       "key": "B",
+       "text": "紛れる"
+      },
+      {
+       "key": "C",
+       "text": "引ける"
+      },
+      {
+       "key": "D",
+       "text": "済む"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思二：心情得到排遣",
+     "explanation": "注意力被引開、心情稍微排遣＝気が紛れる。気が済む＝滿足了；気が利く＝機靈；気が引ける＝不好意思。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V108",
+   "title": "案の定",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V108-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> [[案の定]]、午後から雨が降ってきた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "あんのてい"
+      },
+      {
+       "key": "B",
+       "text": "あんのじょう"
+      },
+      {
+       "key": "C",
+       "text": "あんのじょ"
+      },
+      {
+       "key": "D",
+       "text": "あんのさだ"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "案の定（あんのじょう）：「定」讀長音「じょう」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V108-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[案の定]]、彼は約束の時間に遅れてきた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "思いがけず"
+      },
+      {
+       "key": "B",
+       "text": "久しぶりに"
+      },
+      {
+       "key": "C",
+       "text": "思っていたとおり"
+      },
+      {
+       "key": "D",
+       "text": "珍しく"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思：果然（多指不好的預料）",
+     "explanation": "案の定＝不出所料。思いがけず＝沒想到，方向相反。",
+     "origin": "generated"
+    },
+    {
+     "id": "V108-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 準備不足のまま本番を迎えたら、（　　）失敗してしまった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "いまさら"
+      },
+      {
+       "key": "B",
+       "text": "案外"
+      },
+      {
+       "key": "C",
+       "text": "せっかく"
+      },
+      {
+       "key": "D",
+       "text": "案の定"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "和「案外」的區別",
+     "explanation": "準備不足→失敗是預料中的事→案の定。案外＝出乎意料，跟「準備不足」的預期矛盾。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V109",
+   "title": "ことごとく",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V109-a",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 今年の予想は[[ことごとく]]外れた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "すべて"
+      },
+      {
+       "key": "B",
+       "text": "たまに"
+      },
+      {
+       "key": "C",
+       "text": "少しだけ"
+      },
+      {
+       "key": "D",
+       "text": "ほとんど"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "ことごとく＝無一例外、全部。ほとんど是「幾乎」，還有例外。",
+     "origin": "generated"
+    },
+    {
+     "id": "V109-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼は（　　）大きな声で、自分の手柄を話して聞かせた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "あらかじめ"
+      },
+      {
+       "key": "B",
+       "text": "ことによると"
+      },
+      {
+       "key": "C",
+       "text": "ことごとく"
+      },
+      {
+       "key": "D",
+       "text": "ことさら"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "和「ことさら」的區別",
+     "explanation": "故意、特意＝ことさら。ことごとく要用在「一群東西全部都～」；ことによると＝說不定。",
+     "origin": "generated"
+    },
+    {
+     "id": "V109-c",
+     "type": "single",
+     "question": "「ことごとく」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "彼は毎朝ことごとく六時に起きている。"
+      },
+      {
+       "key": "B",
+       "text": "このスープはことごとく熱いので、気をつけて。"
+      },
+      {
+       "key": "C",
+       "text": "店の商品は、昼過ぎにはことごとく売り切れていた。"
+      },
+      {
+       "key": "D",
+       "text": "明日はことごとく晴れるでしょう。"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "用法：一群對象無一例外",
+     "explanation": "ことごとく修飾「多個對象全部」。每天都＝毎朝必ず；整天晴＝一日中；非常燙＝とても。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V110",
+   "title": "漠然",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V110-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 将来に対して[[漠然と]]した不安を抱いている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ばくねん"
+      },
+      {
+       "key": "B",
+       "text": "ばくしか"
+      },
+      {
+       "key": "C",
+       "text": "もぜん"
+      },
+      {
+       "key": "D",
+       "text": "ばくぜん"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "漠然（ばくぜん）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V110-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 彼の説明は[[漠然としていて]]、よく分からなかった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "早口すぎて"
+      },
+      {
+       "key": "B",
+       "text": "専門用語が多くて"
+      },
+      {
+       "key": "C",
+       "text": "はっきりしなくて"
+      },
+      {
+       "key": "D",
+       "text": "詳しすぎて"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "漠然＝模糊不清。其他選項也是「聽不懂」的原因，但不是模糊。",
+     "origin": "generated"
+    },
+    {
+     "id": "V110-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 練習量の違いは、試合の結果に（　　）と表れた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "漠然"
+      },
+      {
+       "key": "B",
+       "text": "毅然"
+      },
+      {
+       "key": "C",
+       "text": "歴然"
+      },
+      {
+       "key": "D",
+       "text": "依然"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "和「歴然」的對比",
+     "explanation": "差別非常明顯＝歴然。漠然意思相反（模糊）；毅然＝堅決；依然＝依舊。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V111",
+   "title": "克明",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V111-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 祖父は毎日の出来事を日記に[[克明に]]記録していた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "こくみょう"
+      },
+      {
+       "key": "B",
+       "text": "こくめい"
+      },
+      {
+       "key": "C",
+       "text": "かくめい"
+      },
+      {
+       "key": "D",
+       "text": "かつめい"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "克明（こくめい）。革命＝かくめい。",
+     "origin": "generated"
+    },
+    {
+     "id": "V111-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> この小説は、当時の人々の暮らしを[[克明に]]描いている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "細かいところまで丁寧に"
+      },
+      {
+       "key": "B",
+       "text": "簡潔に"
+      },
+      {
+       "key": "C",
+       "text": "大まかに"
+      },
+      {
+       "key": "D",
+       "text": "誇張して"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "克明に＝連細節都仔細地。其他選項都是「描寫方式」，但程度不同。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V112",
+   "title": "名残",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V112-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 夏の[[名残]]を感じさせる暑い一日だった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "なごり"
+      },
+      {
+       "key": "B",
+       "text": "めいざん"
+      },
+      {
+       "key": "C",
+       "text": "なざん"
+      },
+      {
+       "key": "D",
+       "text": "なのこり"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "名残（なごり）是特殊讀音。",
+     "origin": "generated"
+    },
+    {
+     "id": "V112-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 町のあちこちに、かつて城下町だった（　　）が残っている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "余地"
+      },
+      {
+       "key": "B",
+       "text": "名残"
+      },
+      {
+       "key": "C",
+       "text": "余波"
+      },
+      {
+       "key": "D",
+       "text": "余白"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思一：殘留的痕跡",
+     "explanation": "過去留下的痕跡＝名残。余白＝空白處；余波＝餘波（影響）；余地＝餘地。",
+     "origin": "generated"
+    },
+    {
+     "id": "V112-c",
+     "type": "single",
+     "question": "「名残」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "試験の名残を、先生から受け取った。"
+      },
+      {
+       "key": "B",
+       "text": "別れの名残を惜しんで、駅でいつまでも手を振った。"
+      },
+      {
+       "key": "C",
+       "text": "会議の名残は、来週発表される。"
+      },
+      {
+       "key": "D",
+       "text": "名残のために、毎朝ジョギングをしている。"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思二：依依不捨",
+     "explanation": "「名残を惜しむ」＝依依不捨，是固定說法。考試結果、會議結論是「結果」；為了健康是「健康のために」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V113",
+   "title": "傍ら",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V113-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 彼は仕事の[[傍ら]]、小説を書いている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "かたわら"
+      },
+      {
+       "key": "B",
+       "text": "わきら"
+      },
+      {
+       "key": "C",
+       "text": "ぼうら"
+      },
+      {
+       "key": "D",
+       "text": "かたはら"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "傍ら（かたわら）。かたはら 是舊假名寫法。",
+     "origin": "generated"
+    },
+    {
+     "id": "V113-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 母は、眠っている子どもの[[傍らで]]本を読んでいた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "後ろで"
+      },
+      {
+       "key": "B",
+       "text": "向かいで"
+      },
+      {
+       "key": "C",
+       "text": "代わりに"
+      },
+      {
+       "key": "D",
+       "text": "そばで"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思一：旁邊",
+     "explanation": "名詞的傍ら＝そば（旁邊）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V113-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼は銀行に勤める（　　）、休日は小説を書いている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "がてら"
+      },
+      {
+       "key": "B",
+       "text": "かたがた"
+      },
+      {
+       "key": "C",
+       "text": "ついでに"
+      },
+      {
+       "key": "D",
+       "text": "傍ら"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思二：本業之餘",
+     "explanation": "本業之外長期兼做別的事＝〜傍ら（辞書形／名詞の）。がてら接動詞ます形語幹（散歩がてら）；かたがた接名詞（お礼かたがた）；ついでに是順便，不用在長期兼職。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V114",
+   "title": "見合わせる",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V114-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 強風のため、電車は運転を[[見合わせて]]いる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "みあわせて"
+      },
+      {
+       "key": "B",
+       "text": "けんあわせて"
+      },
+      {
+       "key": "C",
+       "text": "みあいわせて"
+      },
+      {
+       "key": "D",
+       "text": "みごうわせて"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "見合わせる（みあわせる）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V114-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 強風のため、電車は現在、運転を（　　）おります。",
+     "options": [
+      {
+       "key": "A",
+       "text": "見落として"
+      },
+      {
+       "key": "B",
+       "text": "見積もって"
+      },
+      {
+       "key": "C",
+       "text": "見逃して"
+      },
+      {
+       "key": "D",
+       "text": "見合わせて"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思一：暫停、暫緩",
+     "explanation": "看情況暫停＝運転を見合わせる（車站廣播常用）。見逃す＝錯過；見落とす＝看漏；見積もる＝估算。",
+     "origin": "generated"
+    },
+    {
+     "id": "V114-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 突然の知らせに、二人は思わず顔を（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "見計らった"
+      },
+      {
+       "key": "B",
+       "text": "見逃した"
+      },
+      {
+       "key": "C",
+       "text": "見合わせた"
+      },
+      {
+       "key": "D",
+       "text": "見積もった"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思二：互相看對方",
+     "explanation": "兩人互看一眼＝顔を見合わせる。見計らう＝看準時機。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V115",
+   "title": "打診",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V115-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 先方の意向を[[打診]]してみる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "たしん"
+      },
+      {
+       "key": "B",
+       "text": "うちしん"
+      },
+      {
+       "key": "C",
+       "text": "だしん"
+      },
+      {
+       "key": "D",
+       "text": "だじん"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "打診（だしん）：「打」讀濁音「だ」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V115-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 上司から、海外転勤の可能性を[[打診]]された。",
+     "options": [
+      {
+       "key": "A",
+       "text": "文書で通知された"
+      },
+      {
+       "key": "B",
+       "text": "強く反対された"
+      },
+      {
+       "key": "C",
+       "text": "はっきり命じられた"
+      },
+      {
+       "key": "D",
+       "text": "それとなく意向を聞かれた"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "打診＝事先試探對方意願，還不是正式命令或通知。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V116",
+   "title": "抜本的",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V116-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 政府は[[抜本的な]]改革に乗り出した。",
+     "options": [
+      {
+       "key": "A",
+       "text": "はっぽんてき"
+      },
+      {
+       "key": "B",
+       "text": "ぬきもとてき"
+      },
+      {
+       "key": "C",
+       "text": "ばっぽんてき"
+      },
+      {
+       "key": "D",
+       "text": "ばつほんてき"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "抜本的（ばっぽんてき）：「ばつ」＋「ほん」→「ばっぽん」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V116-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 社会保障制度を[[抜本的に]]見直す。",
+     "options": [
+      {
+       "key": "A",
+       "text": "形式的に"
+      },
+      {
+       "key": "B",
+       "text": "部分的に"
+      },
+      {
+       "key": "C",
+       "text": "根本から"
+      },
+      {
+       "key": "D",
+       "text": "段階的に"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "抜本的に＝從根本上。其他選項都是「檢討方式」，但範圍或深度不同。",
+     "origin": "generated"
+    },
+    {
+     "id": "V116-c",
+     "type": "single",
+     "question": "「抜本的」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "この店は抜本的な料理で有名だ。"
+      },
+      {
+       "key": "B",
+       "text": "彼は抜本的な性格で、誰とでもすぐ仲良くなる。"
+      },
+      {
+       "key": "C",
+       "text": "昨日は抜本的に雨が降った。"
+      },
+      {
+       "key": "D",
+       "text": "少子化には、抜本的な対策が求められている。"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "用法：改革、對策等",
+     "explanation": "抜本的用在改革、對策、檢討等「解決問題的作法」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V117",
+   "title": "若干",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V117-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 計画に[[若干]]の変更があります。",
+     "options": [
+      {
+       "key": "A",
+       "text": "わかかん"
+      },
+      {
+       "key": "B",
+       "text": "じゃっかん"
+      },
+      {
+       "key": "C",
+       "text": "じゃっけん"
+      },
+      {
+       "key": "D",
+       "text": "じゃくかん"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "若干（じゃっかん）：「じゃく」＋「かん」→「じゃっかん」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V117-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 定員には、まだ[[若干の]]余裕がある。",
+     "options": [
+      {
+       "key": "A",
+       "text": "まったくの"
+      },
+      {
+       "key": "B",
+       "text": "かなりの"
+      },
+      {
+       "key": "C",
+       "text": "少しの"
+      },
+      {
+       "key": "D",
+       "text": "十分な"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "若干＝少許。",
+     "origin": "generated"
+    },
+    {
+     "id": "V117-c",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 経験者を[[若干名]]募集します。",
+     "options": [
+      {
+       "key": "A",
+       "text": "年齢の若い人"
+      },
+      {
+       "key": "B",
+       "text": "少数の人数"
+      },
+      {
+       "key": "C",
+       "text": "多数の人数"
+      },
+      {
+       "key": "D",
+       "text": "ちょうど一人"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "若干名（徵人用語）",
+     "explanation": "若干名＝幾名（少數）。和「若い」無關，是常見誤解。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V118",
+   "title": "煩わしい",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V118-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> [[煩わしい]]手続きは、できるだけ減らしたい。",
+     "options": [
+      {
+       "key": "A",
+       "text": "けがらわしい"
+      },
+      {
+       "key": "B",
+       "text": "いまわしい"
+      },
+      {
+       "key": "C",
+       "text": "わずらわしい"
+      },
+      {
+       "key": "D",
+       "text": "うるさわしい"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "煩わしい（わずらわしい）。忌まわしい＝いまわしい；汚らわしい＝けがらわしい。",
+     "origin": "generated"
+    },
+    {
+     "id": "V118-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 毎回パスワードを入力するのは[[煩わしい]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "面倒だ"
+      },
+      {
+       "key": "B",
+       "text": "恥ずかしい"
+      },
+      {
+       "key": "C",
+       "text": "危険だ"
+      },
+      {
+       "key": "D",
+       "text": "難しい"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "煩わしい＝麻煩、惱人。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V119",
+   "title": "円滑",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V119-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 交渉を[[円滑に]]進めるために、事前に準備をしておく。",
+     "options": [
+      {
+       "key": "A",
+       "text": "えんがつ"
+      },
+      {
+       "key": "B",
+       "text": "えんこつ"
+      },
+      {
+       "key": "C",
+       "text": "まるかつ"
+      },
+      {
+       "key": "D",
+       "text": "えんかつ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "円滑（えんかつ）：「滑」音讀「かつ」，清音。",
+     "origin": "generated"
+    },
+    {
+     "id": "V119-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 新しいシステムで、業務が[[円滑に]]運ぶようになった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "厳密に"
+      },
+      {
+       "key": "B",
+       "text": "自動的に"
+      },
+      {
+       "key": "C",
+       "text": "スムーズに"
+      },
+      {
+       "key": "D",
+       "text": "ゆっくり"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思",
+     "explanation": "円滑に＝順暢地。",
+     "origin": "generated"
+    },
+    {
+     "id": "V119-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 結婚して三十年、二人は（　　）な家庭を築いてきた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "潤沢"
+      },
+      {
+       "key": "B",
+       "text": "円満"
+      },
+      {
+       "key": "C",
+       "text": "平坦"
+      },
+      {
+       "key": "D",
+       "text": "円滑"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "和「円満」的區別",
+     "explanation": "家庭和睦、圓滿＝円満。円滑用在事情的進行、溝通；潤沢＝充裕；平坦＝平坦。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V120",
+   "title": "該当",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V120-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 次の条件に[[該当]]する方は、窓口までお申し出ください。",
+     "options": [
+      {
+       "key": "A",
+       "text": "かいとう"
+      },
+      {
+       "key": "B",
+       "text": "がいとう"
+      },
+      {
+       "key": "C",
+       "text": "がいどう"
+      },
+      {
+       "key": "D",
+       "text": "がいあたり"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "該当（がいとう）。回答／解答 才是「かいとう」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V120-b",
+     "type": "multi",
+     "partialCredit": false,
+     "question": "（　　）に入れて自然な文になるものをすべて選びなさい。\n> この条件に（　　）人は、窓口で申請できます。",
+     "options": [
+      {
+       "key": "A",
+       "text": "該当する"
+      },
+      {
+       "key": "B",
+       "text": "担当する"
+      },
+      {
+       "key": "C",
+       "text": "妥協する"
+      },
+      {
+       "key": "D",
+       "text": "携わる"
+      },
+      {
+       "key": "E",
+       "text": "当てはまる"
+      }
+     ],
+     "answer": [
+      "A",
+      "E"
+     ],
+     "difficulty": 4,
+     "axis": "意思：符合條件",
+     "explanation": "符合條件＝該当する／当てはまる。担当する＝負責；妥協する＝妥協；携わる＝從事，都不能用「この条件に～」表示符合條件。",
+     "origin": "generated"
+    },
+    {
+     "id": "V120-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 一ドルは、日本円で約百五十円に（　　）する。",
+     "options": [
+      {
+       "key": "A",
+       "text": "相当"
+      },
+      {
+       "key": "B",
+       "text": "該当"
+      },
+      {
+       "key": "C",
+       "text": "適当"
+      },
+      {
+       "key": "D",
+       "text": "妥当"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "和「相当」的區別",
+     "explanation": "數量上「相當於」＝相当する。該当是「符合條件、項目」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V121",
+   "title": "妥協",
+   "source": "文字・語彙｜N1",
+   "variants": [
+    {
+     "id": "V121-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 品質に関しては[[妥協]]を許さない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "たきょう"
+      },
+      {
+       "key": "B",
+       "text": "だきょう"
+      },
+      {
+       "key": "C",
+       "text": "だきょ"
+      },
+      {
+       "key": "D",
+       "text": "だっきょう"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "讀音",
+     "explanation": "妥協（だきょう）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V121-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 品質に関しては一切（　　）しないのが、この店の方針だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "妥協"
+      },
+      {
+       "key": "B",
+       "text": "協賛"
+      },
+      {
+       "key": "C",
+       "text": "譲渡"
+      },
+      {
+       "key": "D",
+       "text": "遠慮"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "用法：降低標準",
+     "explanation": "在品質上絕不讓步、不將就＝妥協しない。遠慮しない＝不客氣；協賛＝贊助；譲渡＝轉讓。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V201",
+   "title": "手間",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V201-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> この料理は[[手間]]がかかる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "しゅかん"
+      },
+      {
+       "key": "B",
+       "text": "てけん"
+      },
+      {
+       "key": "C",
+       "text": "てあいだ"
+      },
+      {
+       "key": "D",
+       "text": "てま"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "手間（てま）：訓讀。",
+     "origin": "generated"
+    },
+    {
+     "id": "V201-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> ネットで申し込めば、窓口に行く[[手間が省ける]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "費用が払える"
+      },
+      {
+       "key": "B",
+       "text": "順番が早まる"
+      },
+      {
+       "key": "C",
+       "text": "手間を減らせる"
+      },
+      {
+       "key": "D",
+       "text": "時間が延びる"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "意思",
+     "explanation": "手間が省ける＝省掉麻煩、少花工夫。",
+     "origin": "generated"
+    },
+    {
+     "id": "V201-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 旅行の宿やチケットの（　　）は、旅行会社に任せた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "手配"
+      },
+      {
+       "key": "B",
+       "text": "手間"
+      },
+      {
+       "key": "C",
+       "text": "手順"
+      },
+      {
+       "key": "D",
+       "text": "手元"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "和「手配」的區別",
+     "explanation": "安排住宿、票券＝手配。手間＝工夫；手順＝步驟；手元＝手邊。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V202",
+   "title": "見当",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V202-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> どこで財布を落としたのか、[[見当]]がつかない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "けんと"
+      },
+      {
+       "key": "B",
+       "text": "けんとう"
+      },
+      {
+       "key": "C",
+       "text": "けんどう"
+      },
+      {
+       "key": "D",
+       "text": "みあて"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "見当（けんとう）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V202-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 犯人がどこへ逃げたのか、まったく（　　）がつかない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "見当"
+      },
+      {
+       "key": "B",
+       "text": "見解"
+      },
+      {
+       "key": "C",
+       "text": "見識"
+      },
+      {
+       "key": "D",
+       "text": "検討"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "見当がつく（猜得到）",
+     "explanation": "猜不到＝見当がつかない。検討（けんとう）同音，但意思是研究討論，不能接「がつかない」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V202-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> この案は、来週の会議で詳しく（　　）する予定だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "検討"
+      },
+      {
+       "key": "B",
+       "text": "見物"
+      },
+      {
+       "key": "C",
+       "text": "見当"
+      },
+      {
+       "key": "D",
+       "text": "見学"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "和同音詞「検討」的區別",
+     "explanation": "會議上仔細研究討論＝検討する。見当不能當動詞用。",
+     "origin": "generated"
+    },
+    {
+     "id": "V202-d",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼の答えは、質問とはまったく（　　）違いだった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "検討"
+      },
+      {
+       "key": "B",
+       "text": "見当"
+      },
+      {
+       "key": "C",
+       "text": "見解"
+      },
+      {
+       "key": "D",
+       "text": "見識"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "見当違い（完全搞錯方向）",
+     "explanation": "答非所問、搞錯方向＝見当違い。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V203",
+   "title": "加減",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V203-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> このスープは塩[[加減]]がちょうどいい。",
+     "options": [
+      {
+       "key": "A",
+       "text": "かがん"
+      },
+      {
+       "key": "B",
+       "text": "かげん"
+      },
+      {
+       "key": "C",
+       "text": "かけん"
+      },
+      {
+       "key": "D",
+       "text": "くわげん"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "加減（かげん）：「減」讀濁音「げん」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V203-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> お風呂の湯[[加減]]を見てきてくれる？",
+     "options": [
+      {
+       "key": "A",
+       "text": "温度の具合"
+      },
+      {
+       "key": "B",
+       "text": "お湯の色"
+      },
+      {
+       "key": "C",
+       "text": "お湯の量"
+      },
+      {
+       "key": "D",
+       "text": "お湯のにおい"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "意思一：程度、分寸",
+     "explanation": "湯加減＝洗澡水溫度合不合適。",
+     "origin": "generated"
+    },
+    {
+     "id": "V203-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> あの人は（　　）な返事ばかりして、何も決めてくれない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "匙加減"
+      },
+      {
+       "key": "B",
+       "text": "手加減"
+      },
+      {
+       "key": "C",
+       "text": "増減"
+      },
+      {
+       "key": "D",
+       "text": "いい加減"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "意思二：いい加減（隨便、不負責）",
+     "explanation": "隨便敷衍＝いい加減な。手加減＝手下留情；匙加減＝斟酌分寸。",
+     "origin": "generated"
+    },
+    {
+     "id": "V203-d",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> お母様の[[お加減]]はいかがですか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "料理の腕"
+      },
+      {
+       "key": "B",
+       "text": "体の調子"
+      },
+      {
+       "key": "C",
+       "text": "機嫌"
+      },
+      {
+       "key": "D",
+       "text": "仕事の進み具合"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "意思三：お加減（身體狀況）",
+     "explanation": "お加減はいかがですか＝（您／您家人）身體狀況怎麼樣？是問候病人的說法。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V204",
+   "title": "余地",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V204-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> この計画には、まだ改善の[[余地]]がある。",
+     "options": [
+      {
+       "key": "A",
+       "text": "あまりち"
+      },
+      {
+       "key": "B",
+       "text": "よじ"
+      },
+      {
+       "key": "C",
+       "text": "よぢ"
+      },
+      {
+       "key": "D",
+       "text": "よち"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "余地（よち）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V204-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> この判決には、まだ議論の（　　）が残っている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "余談"
+      },
+      {
+       "key": "B",
+       "text": "余裕"
+      },
+      {
+       "key": "C",
+       "text": "余地"
+      },
+      {
+       "key": "D",
+       "text": "余波"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "意思：可以再做的空間",
+     "explanation": "還有討論的空間＝議論の余地。余裕用在時間、金錢、心情的寬裕。",
+     "origin": "generated"
+    },
+    {
+     "id": "V204-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 締め切りまで、時間にはまだ（　　）がある。",
+     "options": [
+      {
+       "key": "A",
+       "text": "余地"
+      },
+      {
+       "key": "B",
+       "text": "余裕"
+      },
+      {
+       "key": "C",
+       "text": "余波"
+      },
+      {
+       "key": "D",
+       "text": "余談"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "和「余裕」的區別",
+     "explanation": "時間上還很寬裕＝時間に余裕がある。不說「時間に余地がある」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V205",
+   "title": "面倒",
+   "source": "文字・語彙｜N3",
+   "variants": [
+    {
+     "id": "V205-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> [[面倒]]な仕事は後回しにしがちだ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "めんとう"
+      },
+      {
+       "key": "B",
+       "text": "めんどう"
+      },
+      {
+       "key": "C",
+       "text": "めんど"
+      },
+      {
+       "key": "D",
+       "text": "おもとう"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "讀音",
+     "explanation": "面倒（めんどう）：「倒」讀濁音長音「どう」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V205-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 毎日料理を作るのは[[面倒だ]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "体に悪い"
+      },
+      {
+       "key": "B",
+       "text": "難しくてできない"
+      },
+      {
+       "key": "C",
+       "text": "手間がかかって嫌だ"
+      },
+      {
+       "key": "D",
+       "text": "お金がかかる"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "意思一：麻煩",
+     "explanation": "面倒＝麻煩、懶得做。",
+     "origin": "generated"
+    },
+    {
+     "id": "V205-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 祖母が入院していた間、母が毎日祖父の（　　）を見ていた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "面倒"
+      },
+      {
+       "key": "B",
+       "text": "世話"
+      },
+      {
+       "key": "C",
+       "text": "手間"
+      },
+      {
+       "key": "D",
+       "text": "様子"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "axis": "意思二：面倒を見る（照顧）",
+     "explanation": "照顧＝面倒を見る。「世話」要說「世話をする」，不說「世話を見る」；「様子を見る」是觀察狀況，不是照顧。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V206",
+   "title": "頼もしい",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V206-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 彼はチームにとって[[頼もしい]]存在だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "たのましい"
+      },
+      {
+       "key": "B",
+       "text": "らいもしい"
+      },
+      {
+       "key": "C",
+       "text": "たよもしい"
+      },
+      {
+       "key": "D",
+       "text": "たのもしい"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "頼もしい（たのもしい）。「たよる」是「頼る」的讀法，形容詞要讀「たのもしい」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V206-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> まだ新人なのに、彼女の働きぶりは[[頼もしい]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "生意気だ"
+      },
+      {
+       "key": "B",
+       "text": "頼りになりそうだ"
+      },
+      {
+       "key": "C",
+       "text": "頼りない"
+      },
+      {
+       "key": "D",
+       "text": "危なっかしい"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "意思",
+     "explanation": "頼もしい＝靠得住。頼りない是反義詞。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V207",
+   "title": "おさめる（収・納・修・治）",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V207-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 毎年三月までに、税金を（　　）なければならない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "治め"
+      },
+      {
+       "key": "B",
+       "text": "収め"
+      },
+      {
+       "key": "C",
+       "text": "納め"
+      },
+      {
+       "key": "D",
+       "text": "修め"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "納める：繳納",
+     "explanation": "繳稅＝税金を納める。収める＝取得（成功、成果）；修める＝修習（學問）；治める＝治理（國家）。",
+     "origin": "generated"
+    },
+    {
+     "id": "V207-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> わが社の新製品は、海外市場で大きな成功を（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "修めた"
+      },
+      {
+       "key": "B",
+       "text": "治めた"
+      },
+      {
+       "key": "C",
+       "text": "納めた"
+      },
+      {
+       "key": "D",
+       "text": "収めた"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "収める：取得成果",
+     "explanation": "取得成功＝成功を収める。",
+     "origin": "generated"
+    },
+    {
+     "id": "V207-c",
+     "type": "fill",
+     "question": "空欄に入る言葉として最もよいものを入れなさい。\n> 大学で学問を＿＿、故郷に戻って村を＿＿。",
+     "answer": [
+      [
+       "修め"
+      ],
+      [
+       "治めた"
+      ]
+     ],
+     "decoys": [
+      "収め",
+      "納め",
+      "収めた",
+      "納めた"
+     ],
+     "partialCredit": true,
+     "difficulty": 3,
+     "axis": "修める・治める",
+     "explanation": "修習學問＝学問を修める；治理村子＝村を治める。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V208",
+   "title": "大げさ",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V208-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 彼はいつも[[大げさ]]な言い方をする。",
+     "options": [
+      {
+       "key": "A",
+       "text": "だいげさ"
+      },
+      {
+       "key": "B",
+       "text": "おおけさ"
+      },
+      {
+       "key": "C",
+       "text": "たいげさ"
+      },
+      {
+       "key": "D",
+       "text": "おおげさ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "大げさ（おおげさ）：訓讀「おお」，げ是濁音。",
+     "origin": "generated"
+    },
+    {
+     "id": "V208-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 彼女の話は、いつも[[大げさだ]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "回りくどい"
+      },
+      {
+       "key": "B",
+       "text": "冗談ばかりだ"
+      },
+      {
+       "key": "C",
+       "text": "そっけない"
+      },
+      {
+       "key": "D",
+       "text": "実際より大きく言う"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "意思",
+     "explanation": "大げさ＝誇大其詞。其他選項也是對說話方式的評價。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V209",
+   "title": "際",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V209-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> お越しの[[際]]は、受付でお名前をお伝えください。",
+     "options": [
+      {
+       "key": "A",
+       "text": "さい"
+      },
+      {
+       "key": "B",
+       "text": "ぎわ"
+      },
+      {
+       "key": "C",
+       "text": "せつ"
+      },
+      {
+       "key": "D",
+       "text": "きわ"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "〜の際（さい）＝～的時候（正式說法）。「きわ」是「邊緣」，用在「崖の際」等。",
+     "origin": "generated"
+    },
+    {
+     "id": "V209-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> お帰りの（　　）は、お忘れ物のないようご注意ください。",
+     "options": [
+      {
+       "key": "A",
+       "text": "末"
+      },
+      {
+       "key": "B",
+       "text": "間"
+      },
+      {
+       "key": "C",
+       "text": "際"
+      },
+      {
+       "key": "D",
+       "text": "中"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "用法：〜の際（正式的時候）",
+     "explanation": "「お帰りの際」＝回去的時候，是廣播、告示常用說法。",
+     "origin": "generated"
+    },
+    {
+     "id": "V209-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 出発の（　　）になって、パスポートがないことに気づいた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "際"
+      },
+      {
+       "key": "B",
+       "text": "途端"
+      },
+      {
+       "key": "C",
+       "text": "末"
+      },
+      {
+       "key": "D",
+       "text": "間際"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "和「間際」的區別：快要～的時候",
+     "explanation": "眼看就要出發的時候＝出発間際／出発の間際。際只表示「～的時候」，沒有「即將」的意思，也不說「際になって」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V210",
+   "title": "気配",
+   "source": "文字・語彙｜N2",
+   "variants": [
+    {
+     "id": "V210-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 部屋の中に人の[[気配]]がした。",
+     "options": [
+      {
+       "key": "A",
+       "text": "きくばり"
+      },
+      {
+       "key": "B",
+       "text": "けはい"
+      },
+      {
+       "key": "C",
+       "text": "きはい"
+      },
+      {
+       "key": "D",
+       "text": "けばい"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "讀音",
+     "explanation": "気配（けはい）：「気」讀「け」。気配り（きくばり）是另一個詞「關照」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V210-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 夜道を歩いていると、後ろに誰かがいる（　　）がした。",
+     "options": [
+      {
+       "key": "A",
+       "text": "気配り"
+      },
+      {
+       "key": "B",
+       "text": "気分"
+      },
+      {
+       "key": "C",
+       "text": "気配"
+      },
+      {
+       "key": "D",
+       "text": "気候"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "意思一：動靜",
+     "explanation": "感覺到有人的動靜＝気配がする。",
+     "origin": "generated"
+    },
+    {
+     "id": "V210-c",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 三月に入り、少しずつ春の[[気配]]を感じるようになった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "香り"
+      },
+      {
+       "key": "B",
+       "text": "寒さ"
+      },
+      {
+       "key": "C",
+       "text": "名残"
+      },
+      {
+       "key": "D",
+       "text": "兆し"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "意思二：徵兆",
+     "explanation": "春の気配＝春天的跡象。名残是「離去後留下的痕跡」，方向相反。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V211",
+   "title": "案外",
+   "source": "文字・語彙｜N3",
+   "variants": [
+    {
+     "id": "V211-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 難しいと思っていた試験は、（　　）簡単だった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "やはり"
+      },
+      {
+       "key": "B",
+       "text": "当然"
+      },
+      {
+       "key": "C",
+       "text": "案外"
+      },
+      {
+       "key": "D",
+       "text": "案の定"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "和「案の定」的區別",
+     "explanation": "原以為難，結果「意外地」簡單→案外。案の定、やはり都表示「果然」，跟「以為很難」矛盾。",
+     "origin": "generated"
+    },
+    {
+     "id": "V211-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 怖そうに見えたが、話してみると[[案外]]優しい人だった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "見た目どおり"
+      },
+      {
+       "key": "B",
+       "text": "昔から"
+      },
+      {
+       "key": "C",
+       "text": "思っていたより"
+      },
+      {
+       "key": "D",
+       "text": "予想どおり"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "意思",
+     "explanation": "案外＝出乎意料。",
+     "origin": "generated"
+    },
+    {
+     "id": "V211-c",
+     "type": "single",
+     "question": "「案外」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "予報どおり、案外雨が降ってきた。"
+      },
+      {
+       "key": "B",
+       "text": "高そうに見えたが、値段を聞いたら案外安かった。"
+      },
+      {
+       "key": "C",
+       "text": "案外ですが、よろしくお願いします。"
+      },
+      {
+       "key": "D",
+       "text": "案外、明日の会議には出席します。"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "用法：結果和預想不同",
+     "explanation": "案外用在結果和預想不同的時候。「予報どおり」是符合預期，不能用案外。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V212",
+   "title": "次第に",
+   "source": "文字・語彙｜N3",
+   "variants": [
+    {
+     "id": "V212-a",
+     "type": "single",
+     "question": "下線部の読み方は？\n> 夜が明けて、空が[[次第に]]明るくなってきた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "つぎだいに"
+      },
+      {
+       "key": "B",
+       "text": "しだいに"
+      },
+      {
+       "key": "C",
+       "text": "じだいに"
+      },
+      {
+       "key": "D",
+       "text": "しっだいに"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "讀音",
+     "explanation": "次第に（しだいに）：「次」讀清音「し」。",
+     "origin": "generated"
+    },
+    {
+     "id": "V212-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 薬を飲んでから、熱は（　　）下がっていった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "とっくに"
+      },
+      {
+       "key": "B",
+       "text": "次第に"
+      },
+      {
+       "key": "C",
+       "text": "一斉に"
+      },
+      {
+       "key": "D",
+       "text": "いきなり"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "意思：逐漸",
+     "explanation": "「ていった」表示逐步變化→次第に。いきなり＝突然；とっくに＝早就；一斉に＝一齊。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "V213",
+   "title": "都合",
+   "source": "文字・語彙｜N3",
+   "variants": [
+    {
+     "id": "V213-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 申し訳ありませんが、その日は（　　）が悪いので、別の日にしていただけますか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "調子"
+      },
+      {
+       "key": "B",
+       "text": "機嫌"
+      },
+      {
+       "key": "C",
+       "text": "具合"
+      },
+      {
+       "key": "D",
+       "text": "都合"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "和「具合」的區別",
+     "explanation": "時間上不方便＝都合が悪い。具合が悪い＝身體不舒服；機嫌が悪い＝心情不好。",
+     "origin": "generated"
+    },
+    {
+     "id": "V213-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 忙しいけれど、何とか[[都合をつけて]]参加します。",
+     "options": [
+      {
+       "key": "A",
+       "text": "時間を工面して"
+      },
+      {
+       "key": "B",
+       "text": "文句を言って"
+      },
+      {
+       "key": "C",
+       "text": "予定を取り消して"
+      },
+      {
+       "key": "D",
+       "text": "理由を説明して"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "axis": "都合をつける（設法安排）",
+     "explanation": "都合をつける＝設法挪出時間等。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G101",
+   "title": "〜をもって",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G101-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 本日の営業は、午後8時（　　）終了とさせていただきます。",
+     "options": [
+      {
+       "key": "A",
+       "text": "をもって"
+      },
+      {
+       "key": "B",
+       "text": "にあって"
+      },
+      {
+       "key": "C",
+       "text": "をおいて"
+      },
+      {
+       "key": "D",
+       "text": "にして"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思一：以～為界（開始、結束）",
+     "explanation": "〜をもって＝以～為界（正式宣布開始、結束）。にあって＝處於～狀況；にして＝到了～才；をおいて＝除了～之外。",
+     "origin": "generated"
+    },
+    {
+     "id": "G101-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 審査の結果は、後日書面（　　）お知らせいたします。",
+     "options": [
+      {
+       "key": "A",
+       "text": "をもって"
+      },
+      {
+       "key": "B",
+       "text": "にかけて"
+      },
+      {
+       "key": "C",
+       "text": "を問わず"
+      },
+      {
+       "key": "D",
+       "text": "にあたって"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思二：手段（＝で）",
+     "explanation": "〜をもって也可以表示手段，等於「で」（用書面通知）。",
+     "origin": "generated"
+    },
+    {
+     "id": "G101-c",
+     "type": "fill",
+     "question": "空欄に入る言葉を正しい順番に並べなさい。\n> 私事で恐縮ですが、＿＿ ＿＿ ＿＿退職することになりました。",
+     "answer": [
+      [
+       "本日"
+      ],
+      [
+       "をもちまして"
+      ],
+      [
+       "当社を"
+      ]
+     ],
+     "decoys": [
+      "にあって",
+      "当社に"
+     ],
+     "partialCredit": false,
+     "difficulty": 4,
+     "axis": "鄭重形：をもちまして",
+     "explanation": "排列：本日／をもちまして／当社を（退職する）。をもちまして是をもって的更鄭重說法；離職是「会社を退職する」，助詞用を。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G102",
+   "title": "〜を余儀なくされる",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G102-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 大雨の影響で、試合は中止を（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "きらいがあった"
+      },
+      {
+       "key": "B",
+       "text": "余儀なくされた"
+      },
+      {
+       "key": "C",
+       "text": "かねなかった"
+      },
+      {
+       "key": "D",
+       "text": "禁じ得なかった"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思：不得不（被情勢所迫）",
+     "explanation": "〜を余儀なくされる＝被迫不得不～。禁じ得ない＝不禁（用在情感）；きらいがある＝有～的傾向；かねない＝有可能（壞事）。",
+     "origin": "generated"
+    },
+    {
+     "id": "G102-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 度重なる不祥事が、社長に辞任を（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "余儀なくさせた"
+      },
+      {
+       "key": "B",
+       "text": "余儀なかった"
+      },
+      {
+       "key": "C",
+       "text": "余儀なくされた"
+      },
+      {
+       "key": "D",
+       "text": "余儀なくなった"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "受身和使役：主語是原因時用させる",
+     "explanation": "主語是「不祥事」（造成原因）→〜に…を余儀なくさせる＝迫使某人不得不～。主語是被迫的人才用「余儀なくされる」。",
+     "origin": "generated"
+    },
+    {
+     "id": "G102-c",
+     "type": "single",
+     "question": "「余儀なくされる」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "宝くじが当たって、海外旅行を余儀なくされた。"
+      },
+      {
+       "key": "B",
+       "text": "健康のため、自分から禁煙を余儀なくされた。"
+      },
+      {
+       "key": "C",
+       "text": "好きな歌手のコンサートに行くことを余儀なくされた。"
+      },
+      {
+       "key": "D",
+       "text": "台風の接近で、フェリーは運航の中止を余儀なくされた。"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "限制：用在不情願、外力造成的事",
+     "explanation": "余儀なくされる只用在「因外在情勢，被迫做不想做的事」。中樂透、自己決定、喜歡的事都不是被迫。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G103",
+   "title": "〜ならでは",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G103-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 地元の食材を使った、この店（　　）の料理をお楽しみください。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ばかり"
+      },
+      {
+       "key": "B",
+       "text": "なりに"
+      },
+      {
+       "key": "C",
+       "text": "かぎり"
+      },
+      {
+       "key": "D",
+       "text": "ならでは"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思：只有～才有的",
+     "explanation": "AならではのB＝只有A才有的B。なりに＝以～的程度、方式；かぎり＝只限；ばかり＝光是。",
+     "origin": "generated"
+    },
+    {
+     "id": "G103-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> これは[[京都ならではの]]風景だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "京都でしか見られない"
+      },
+      {
+       "key": "B",
+       "text": "京都より美しい"
+      },
+      {
+       "key": "C",
+       "text": "京都らしくない"
+      },
+      {
+       "key": "D",
+       "text": "京都でも見られる"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "言い換え",
+     "explanation": "ならでは＝只有那裡才有。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G104",
+   "title": "〜にたえない",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G104-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 皆様の温かいご支援には、感謝の念（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "にたえません"
+      },
+      {
+       "key": "B",
+       "text": "にかたくありません"
+      },
+      {
+       "key": "C",
+       "text": "に至りません"
+      },
+      {
+       "key": "D",
+       "text": "に足りません"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "意思一：感情強烈到無以言表",
+     "explanation": "感謝にたえない＝不勝感激。にかたくない＝不難（想像）；に足りない＝不值得；に至らない＝沒有到～的地步。",
+     "origin": "generated"
+    },
+    {
+     "id": "G104-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> この記事は事実をゆがめた中傷ばかりで、読む（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "を禁じ得ない"
+      },
+      {
+       "key": "B",
+       "text": "にかたくない"
+      },
+      {
+       "key": "C",
+       "text": "に足る"
+      },
+      {
+       "key": "D",
+       "text": "にたえない"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思二：糟到看不下去",
+     "explanation": "動詞＋にたえない＝不堪～（看不下去、讀不下去）。に足る＝值得，和「全是中傷」矛盾。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G105",
+   "title": "〜とあって",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G105-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 人気歌手が来る（　　）、会場には朝から長い列ができていた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "といえども"
+      },
+      {
+       "key": "B",
+       "text": "とあって"
+      },
+      {
+       "key": "C",
+       "text": "とあれば"
+      },
+      {
+       "key": "D",
+       "text": "ともなく"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "和「とあれば」的區別：既成事實",
+     "explanation": "とあって＝因為是（特殊情況），所以…，後面接已經發生的事實。とあれば是假設「如果是～的話」；といえども＝即使。",
+     "origin": "generated"
+    },
+    {
+     "id": "G105-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 連休初日（　　）、高速道路はどこも渋滞している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "とあって"
+      },
+      {
+       "key": "B",
+       "text": "にしては"
+      },
+      {
+       "key": "C",
+       "text": "ともなしに"
+      },
+      {
+       "key": "D",
+       "text": "なりとも"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "和「にしては」的區別",
+     "explanation": "連休第一天這種日子，所以塞車→とあって。にしては＝以～來說（出乎意料），和「塞車是理所當然」矛盾。",
+     "origin": "generated"
+    },
+    {
+     "id": "G105-c",
+     "type": "single",
+     "question": "「とあって」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "人気の店とあって、平日でも行列ができている。"
+      },
+      {
+       "key": "B",
+       "text": "人気の店とあって、ぜひ予約してください。"
+      },
+      {
+       "key": "C",
+       "text": "人気の店とあって、一度行ってみたい。"
+      },
+      {
+       "key": "D",
+       "text": "人気の店とあって、明日一緒に行きましょう。"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "限制：後句不接意志、請求",
+     "explanation": "とあって的後句是客觀描述的狀況（排隊了），不能接說話者的邀約、請求、願望。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G106",
+   "title": "〜をものともせず",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G106-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼女は足のけが（　　）、最後まで走り抜いた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "をかわきりに"
+      },
+      {
+       "key": "B",
+       "text": "をおいて"
+      },
+      {
+       "key": "C",
+       "text": "にもまして"
+      },
+      {
+       "key": "D",
+       "text": "をものともせず"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "意思：不畏困難",
+     "explanation": "〜をものともせず＝不把困難當一回事。",
+     "origin": "generated"
+    },
+    {
+     "id": "G106-b",
+     "type": "single",
+     "question": "「をものともせず」の使い方として最もよいものは？",
+     "options": [
+      {
+       "key": "A",
+       "text": "私は雨をものともせず、一日中家でテレビを見ていた。"
+      },
+      {
+       "key": "B",
+       "text": "子どもたちは先生の話をものともせず、静かに聞いていた。"
+      },
+      {
+       "key": "C",
+       "text": "彼女は試験に合格したのをものともせず、大喜びした。"
+      },
+      {
+       "key": "D",
+       "text": "彼は周囲の反対をものともせず、会社を辞めて起業した。"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "限制：克服困難去做某事",
+     "explanation": "をものともせず前面是困難、阻礙，後面是「克服它去行動」。待在家、安靜聽講、高興都不是克服困難。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G107",
+   "title": "〜べく",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G107-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 夢を実現する（　　）、彼は毎日努力を重ねている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "べからず"
+      },
+      {
+       "key": "B",
+       "text": "べき"
+      },
+      {
+       "key": "C",
+       "text": "べく"
+      },
+      {
+       "key": "D",
+       "text": "べくもない"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "意思：為了（和「べき」的區別）",
+     "explanation": "辞書形＋べく＝為了～（書面語）。べき後面要接名詞或です；べからず＝禁止；べくもない＝無法～。",
+     "origin": "generated"
+    },
+    {
+     "id": "G107-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 事故の原因を究明（　　）、調査委員会が設置された。",
+     "options": [
+      {
+       "key": "A",
+       "text": "するべき"
+      },
+      {
+       "key": "B",
+       "text": "すべく"
+      },
+      {
+       "key": "C",
+       "text": "するまい"
+      },
+      {
+       "key": "D",
+       "text": "しべく"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "接續：する→すべく",
+     "explanation": "する＋べく 通常寫成「すべく」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G108",
+   "title": "〜まじき",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G108-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 患者の個人情報を漏らすなど、医師にある（　　）行為だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "べき"
+      },
+      {
+       "key": "B",
+       "text": "まじき"
+      },
+      {
+       "key": "C",
+       "text": "まい"
+      },
+      {
+       "key": "D",
+       "text": "べからず"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思：不應該有的",
+     "explanation": "〜にあるまじき＝作為～不應有的、不可原諒的。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G109",
+   "title": "〜ずにはおかない",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G109-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 彼の熱のこもった演説は、聞く人を感動させ（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ずじまいだ"
+      },
+      {
+       "key": "B",
+       "text": "ずにはおかない"
+      },
+      {
+       "key": "C",
+       "text": "ずにすむ"
+      },
+      {
+       "key": "D",
+       "text": "ないではいられない"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思和主語：事物必然造成某影響",
+     "explanation": "〜ずにはおかない＝（事物的力量）必然會使～。ないではいられない是說話者自己「忍不住」，主語是演說時不能用。",
+     "origin": "generated"
+    },
+    {
+     "id": "G109-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> この不正は、[[世間の批判を浴びずにはおかない]]だろう。",
+     "options": [
+      {
+       "key": "A",
+       "text": "批判を浴びたくない"
+      },
+      {
+       "key": "B",
+       "text": "批判を浴びなくて済む"
+      },
+      {
+       "key": "C",
+       "text": "必ず批判を浴びることになる"
+      },
+      {
+       "key": "D",
+       "text": "批判を浴びる必要はない"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "言い換え",
+     "explanation": "ずにはおかない＝必然會。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G110",
+   "title": "〜に即して",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G110-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 規則（　　）、厳正に処分する。",
+     "options": [
+      {
+       "key": "A",
+       "text": "に先立って"
+      },
+      {
+       "key": "B",
+       "text": "に即して"
+      },
+      {
+       "key": "C",
+       "text": "にかまけて"
+      },
+      {
+       "key": "D",
+       "text": "にひきかえ"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思：依照（規則、事實）",
+     "explanation": "〜に即して＝依照、根據。にかまけて＝只顧著；にひきかえ＝與～相反。",
+     "origin": "generated"
+    },
+    {
+     "id": "G110-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 理論だけでなく、現場の実情（　　）対策を考えるべきだ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "にひきかえ"
+      },
+      {
+       "key": "B",
+       "text": "にかまけた"
+      },
+      {
+       "key": "C",
+       "text": "に先立つ"
+      },
+      {
+       "key": "D",
+       "text": "に即した"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "接續：に即した＋名詞",
+     "explanation": "後面接名詞「対策」要用「に即した」。に先立つ＝在～之前；にひきかえ＝與～相反；にかまけた＝只顧著。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G111",
+   "title": "〜を皮切りに",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G111-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 東京公演（　　）、全国二十都市でコンサートが行われる。",
+     "options": [
+      {
+       "key": "A",
+       "text": "を限りに"
+      },
+      {
+       "key": "B",
+       "text": "をよそに"
+      },
+      {
+       "key": "C",
+       "text": "をおいて"
+      },
+      {
+       "key": "D",
+       "text": "を皮切りに"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "和「を限りに」的區別：開端與結束",
+     "explanation": "〜を皮切りに＝以～為開端（後面接一連串）。を限りに＝以～為限（結束）；をよそに＝不顧。",
+     "origin": "generated"
+    },
+    {
+     "id": "G111-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[この店を皮切りに]]、全国にチェーン展開する予定だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "この店を最初として"
+      },
+      {
+       "key": "B",
+       "text": "この店の代わりに"
+      },
+      {
+       "key": "C",
+       "text": "この店を最後として"
+      },
+      {
+       "key": "D",
+       "text": "この店を除いて"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "言い換え",
+     "explanation": "を皮切りに＝從～開始。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G112",
+   "title": "〜ともなると",
+   "source": "文法｜N1",
+   "variants": [
+    {
+     "id": "G112-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 大学生（　　）、自分のことは自分で決めなければならない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ともなく"
+      },
+      {
+       "key": "B",
+       "text": "ともなると"
+      },
+      {
+       "key": "C",
+       "text": "ときたら"
+      },
+      {
+       "key": "D",
+       "text": "ながらも"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "意思：到了～的地位或階段",
+     "explanation": "〜ともなると＝一旦到了～（的地位、階段），自然就…。ときたら後面接批評、不滿。",
+     "origin": "generated"
+    },
+    {
+     "id": "G112-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[社長ともなると]]、自由な時間はほとんどない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "社長以外は"
+      },
+      {
+       "key": "B",
+       "text": "社長であるにもかかわらず"
+      },
+      {
+       "key": "C",
+       "text": "社長という立場になると"
+      },
+      {
+       "key": "D",
+       "text": "社長になる前は"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "言い換え",
+     "explanation": "ともなると＝到了～這個立場的話。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G201",
+   "title": "〜にもかかわらず",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G201-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 雨（　　）、大勢の観客が集まった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "に沿って"
+      },
+      {
+       "key": "B",
+       "text": "にかけては"
+      },
+      {
+       "key": "C",
+       "text": "にかかわらず"
+      },
+      {
+       "key": "D",
+       "text": "にもかかわらず"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "逆接：儘管～卻",
+     "explanation": "Aにもかかわらず＝儘管A卻…。にかかわらず＝不論A。",
+     "origin": "generated"
+    },
+    {
+     "id": "G201-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 年齢や経験（　　）、誰でも参加できます。",
+     "options": [
+      {
+       "key": "A",
+       "text": "にもかかわらず"
+      },
+      {
+       "key": "B",
+       "text": "に反して"
+      },
+      {
+       "key": "C",
+       "text": "に基づいて"
+      },
+      {
+       "key": "D",
+       "text": "にかかわらず"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "和「にかかわらず」的區別：不論",
+     "explanation": "「不論年齡經驗」→にかかわらず。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G202",
+   "title": "〜に先立って",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G202-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 新製品の発売（　　）、記者発表会が開かれた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "にわたって"
+      },
+      {
+       "key": "B",
+       "text": "につけ"
+      },
+      {
+       "key": "C",
+       "text": "に反して"
+      },
+      {
+       "key": "D",
+       "text": "に先立って"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "意思：在～之前（先做準備）",
+     "explanation": "〜に先立って＝在～之前。",
+     "origin": "generated"
+    },
+    {
+     "id": "G202-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 工事を始めるの（　　）、近隣の住民に説明を行った。",
+     "options": [
+      {
+       "key": "A",
+       "text": "にこたえ"
+      },
+      {
+       "key": "B",
+       "text": "に限り"
+      },
+      {
+       "key": "C",
+       "text": "に応じ"
+      },
+      {
+       "key": "D",
+       "text": "に先立ち"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "接續：動詞＋のに先立ち",
+     "explanation": "動詞要加「の」名詞化再接に先立ち。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G203",
+   "title": "〜をめぐって",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G203-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 新しい空港の建設（　　）、住民の意見が対立している。",
+     "options": [
+      {
+       "key": "A",
+       "text": "をめぐって"
+      },
+      {
+       "key": "B",
+       "text": "を通して"
+      },
+      {
+       "key": "C",
+       "text": "を込めて"
+      },
+      {
+       "key": "D",
+       "text": "をもとに"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "意思：圍繞著（爭論、對立）",
+     "explanation": "〜をめぐって＝圍繞著～（爭論、對立）。",
+     "origin": "generated"
+    },
+    {
+     "id": "G203-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 遺産（　　）兄弟の争いが、何年も続いている。",
+     "options": [
+      {
+       "key": "A",
+       "text": "をめぐる"
+      },
+      {
+       "key": "B",
+       "text": "をはじめ"
+      },
+      {
+       "key": "C",
+       "text": "をこめた"
+      },
+      {
+       "key": "D",
+       "text": "をとおした"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "接續：をめぐる＋名詞",
+     "explanation": "後面接名詞「争い」要用「をめぐる」。をこめた＝灌注了；をはじめ＝以～為首；をとおした＝透過。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G204",
+   "title": "〜ものの",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G204-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 免許は取った（　　）、まだ一人で運転したことがない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ものの"
+      },
+      {
+       "key": "B",
+       "text": "ものだから"
+      },
+      {
+       "key": "C",
+       "text": "ものなら"
+      },
+      {
+       "key": "D",
+       "text": "もので"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "逆接：雖然～但",
+     "explanation": "〜ものの＝雖然～但是…。ものだから／もので＝因為；ものなら＝如果能～的話。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G205",
+   "title": "〜に限らず",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G205-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> この公園は、週末（　　）平日も多くの人でにぎわう。",
+     "options": [
+      {
+       "key": "A",
+       "text": "に限って"
+      },
+      {
+       "key": "B",
+       "text": "に限り"
+      },
+      {
+       "key": "C",
+       "text": "に限らず"
+      },
+      {
+       "key": "D",
+       "text": "に限らない"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "和「に限って」「に限り」的區別",
+     "explanation": "Aに限らずB＝不只A，B也～。に限って＝偏偏；に限り＝僅限。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G206",
+   "title": "〜わけにはいかない",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G206-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 明日は大事な会議があるので、休む（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "わけにはいかない"
+      },
+      {
+       "key": "B",
+       "text": "わけがない"
+      },
+      {
+       "key": "C",
+       "text": "わけだ"
+      },
+      {
+       "key": "D",
+       "text": "わけではない"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "意思：（因常理、責任）不能",
+     "explanation": "〜わけにはいかない＝不能～。わけではない＝並不是；わけがない＝不可能。",
+     "origin": "generated"
+    },
+    {
+     "id": "G206-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> 約束したから、[[行かないわけにはいかない]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "行けるはずがない"
+      },
+      {
+       "key": "B",
+       "text": "行かなければならない"
+      },
+      {
+       "key": "C",
+       "text": "行きたくない"
+      },
+      {
+       "key": "D",
+       "text": "行く必要はない"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "否定形：ないわけにはいかない＝非～不可",
+     "explanation": "ないわけにはいかない＝不能不去＝非去不可。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G207",
+   "title": "〜ざるを得ない",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G207-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 台風が近づいているので、旅行は中止せ（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ずにすむ"
+      },
+      {
+       "key": "B",
+       "text": "ずにはいられない"
+      },
+      {
+       "key": "C",
+       "text": "ざるを得ない"
+      },
+      {
+       "key": "D",
+       "text": "ないではおかない"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "axis": "和「ずにはいられない」的區別",
+     "explanation": "〜ざるを得ない＝（情勢所迫）不得不。ずにはいられない＝（情感上）忍不住；ずにすむ＝不必～就解決了。",
+     "origin": "generated"
+    },
+    {
+     "id": "G207-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 予算が足りないので、計画を変更（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "しざるを得ない"
+      },
+      {
+       "key": "B",
+       "text": "せざるを得ない"
+      },
+      {
+       "key": "C",
+       "text": "さざるを得ない"
+      },
+      {
+       "key": "D",
+       "text": "するざるを得ない"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "接續：する→せざる",
+     "explanation": "する的ない形是「せ」，所以是「せざるを得ない」。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G208",
+   "title": "〜次第",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G208-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 詳しいことが分かり（　　）、ご連絡いたします。",
+     "options": [
+      {
+       "key": "A",
+       "text": "次第に"
+      },
+      {
+       "key": "B",
+       "text": "次第"
+      },
+      {
+       "key": "C",
+       "text": "次第では"
+      },
+      {
+       "key": "D",
+       "text": "次第で"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "axis": "意思一：一～就馬上（ます形語幹＋次第）",
+     "explanation": "ます形語幹＋次第＝一～就立刻。次第に是副詞「漸漸」。",
+     "origin": "generated"
+    },
+    {
+     "id": "G208-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 合格できるかどうかは、これからの努力（　　）だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "次第"
+      },
+      {
+       "key": "B",
+       "text": "次第に"
+      },
+      {
+       "key": "C",
+       "text": "しだいで"
+      },
+      {
+       "key": "D",
+       "text": "ついで"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "意思二：取決於（名詞＋次第だ）",
+     "explanation": "名詞＋次第だ＝取決於～。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G209",
+   "title": "〜に応じて",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G209-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 当店では、お客様のご予算（　　）、料理をご用意いたします。",
+     "options": [
+      {
+       "key": "A",
+       "text": "にこたえて"
+      },
+      {
+       "key": "B",
+       "text": "にかけて"
+      },
+      {
+       "key": "C",
+       "text": "について"
+      },
+      {
+       "key": "D",
+       "text": "に応じて"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 3,
+     "axis": "意思：配合、根據（變化的條件）",
+     "explanation": "〜に応じて＝配合～而變化。にこたえて＝回應（期待、要求）。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G210",
+   "title": "〜からこそ",
+   "source": "文法｜N2",
+   "variants": [
+    {
+     "id": "G210-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 信頼している（　　）、厳しいことも言うのだ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "からこそ"
+      },
+      {
+       "key": "B",
+       "text": "からには"
+      },
+      {
+       "key": "C",
+       "text": "からして"
+      },
+      {
+       "key": "D",
+       "text": "からといって"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "axis": "和「からといって」的區別",
+     "explanation": "〜からこそ＝正因為～。からといって＝雖說～但（不一定）；からには＝既然。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G301",
+   "title": "〜たところ（結果）",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G301-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 駅の窓口に問い合わせた（　　）、忘れ物は届いていなかった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ばかりに"
+      },
+      {
+       "key": "B",
+       "text": "あまり"
+      },
+      {
+       "key": "C",
+       "text": "とたん"
+      },
+      {
+       "key": "D",
+       "text": "ところ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "和「とたん」的區別：做了之後的結果",
+     "explanation": "〜たところ＝做了～之後發現。とたん＝一～就（突然變化）；ばかりに＝就因為。",
+     "origin": "generated"
+    },
+    {
+     "id": "G301-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 念のため医者に診てもらった（　　）、ただの風邪だと言われた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ところへ"
+      },
+      {
+       "key": "B",
+       "text": "ところに"
+      },
+      {
+       "key": "C",
+       "text": "ところ"
+      },
+      {
+       "key": "D",
+       "text": "ところを"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "和「ところへ／ところに」的區別",
+     "explanation": "表示「做了之後得到的結果」只能用たところ。ところへ／ところに＝正當～時（有人來了）。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G302",
+   "title": "〜わけではない",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G302-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 料理は嫌いな（　　）が、毎日作るのは面倒だ。",
+     "options": [
+      {
+       "key": "A",
+       "text": "はずがない"
+      },
+      {
+       "key": "B",
+       "text": "わけではない"
+      },
+      {
+       "key": "C",
+       "text": "わけがない"
+      },
+      {
+       "key": "D",
+       "text": "わけにはいかない"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "和「わけにはいかない」「わけがない」的區別",
+     "explanation": "〜わけではない＝並不是～。",
+     "origin": "generated"
+    },
+    {
+     "id": "G302-b",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[全員が賛成しているわけではない]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "誰も賛成していない"
+      },
+      {
+       "key": "B",
+       "text": "賛成するべきだ"
+      },
+      {
+       "key": "C",
+       "text": "全員が賛成している"
+      },
+      {
+       "key": "D",
+       "text": "賛成していない人もいる"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "部分否定",
+     "explanation": "わけではない是部分否定：並非全員贊成＝也有人不贊成。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G303",
+   "title": "〜うちに",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G303-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 若い（　　）、いろいろな国を旅しておきたい。",
+     "options": [
+      {
+       "key": "A",
+       "text": "うちに"
+      },
+      {
+       "key": "B",
+       "text": "ところに"
+      },
+      {
+       "key": "C",
+       "text": "ばかりに"
+      },
+      {
+       "key": "D",
+       "text": "までに"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "axis": "意思一：趁著（狀態改變前）",
+     "explanation": "〜うちに＝趁著～。",
+     "origin": "generated"
+    },
+    {
+     "id": "G303-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 話している（　　）、だんだん彼の考えが分かってきた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "とおりに"
+      },
+      {
+       "key": "B",
+       "text": "うちに"
+      },
+      {
+       "key": "C",
+       "text": "ついでに"
+      },
+      {
+       "key": "D",
+       "text": "うえに"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "意思二：在～的過程中（不知不覺）",
+     "explanation": "〜ているうちに＝在～的過程中發生變化。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G304",
+   "title": "〜たびに",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G304-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> この歌を聞く（　　）、故郷を思い出す。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ために"
+      },
+      {
+       "key": "B",
+       "text": "ついでに"
+      },
+      {
+       "key": "C",
+       "text": "あまり"
+      },
+      {
+       "key": "D",
+       "text": "たびに"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "意思：每次～都",
+     "explanation": "〜たびに＝每次～都。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G305",
+   "title": "〜おかげで／〜せいで",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G305-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 先輩がアドバイスしてくれた（　　）、試験に合格できた。",
+     "options": [
+      {
+       "key": "A",
+       "text": "おかげで"
+      },
+      {
+       "key": "B",
+       "text": "ばかりで"
+      },
+      {
+       "key": "C",
+       "text": "くせに"
+      },
+      {
+       "key": "D",
+       "text": "せいで"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "axis": "好結果的原因",
+     "explanation": "好結果的原因→おかげで。",
+     "origin": "generated"
+    },
+    {
+     "id": "G305-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 寝不足の（　　）、仕事でミスをしてしまった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "せいで"
+      },
+      {
+       "key": "B",
+       "text": "ものの"
+      },
+      {
+       "key": "C",
+       "text": "おかげで"
+      },
+      {
+       "key": "D",
+       "text": "くせに"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "axis": "壞結果的原因",
+     "explanation": "壞結果（犯錯）的原因→せいで。",
+     "origin": "generated"
+    },
+    {
+     "id": "G305-c",
+     "type": "multi",
+     "partialCredit": false,
+     "question": "（　　）に入れて自然な文になるものをすべて選びなさい。\n> 薬を飲んだ（　　）、熱が下がった。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ので"
+      },
+      {
+       "key": "B",
+       "text": "ところ"
+      },
+      {
+       "key": "C",
+       "text": "せいで"
+      },
+      {
+       "key": "D",
+       "text": "おかげで"
+      },
+      {
+       "key": "E",
+       "text": "くせに"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "可以替換的其他說法",
+     "explanation": "退燒是好結果：おかげで、ので都可以；「たところ」表示做了之後的結果，也自然。せいで用於壞結果；くせに表示責備。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G306",
+   "title": "〜ことになっている",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G306-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> この寮では、夜十一時までに帰る（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ことだ"
+      },
+      {
+       "key": "B",
+       "text": "ことになっている"
+      },
+      {
+       "key": "C",
+       "text": "ことにしている"
+      },
+      {
+       "key": "D",
+       "text": "ことがある"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "規定：ことになっている",
+     "explanation": "規定、約定→ことになっている。ことにしている是自己決定的習慣。",
+     "origin": "generated"
+    },
+    {
+     "id": "G306-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 私は健康のため、毎朝三十分歩く（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ことがある"
+      },
+      {
+       "key": "B",
+       "text": "ことになる"
+      },
+      {
+       "key": "C",
+       "text": "ことになっている"
+      },
+      {
+       "key": "D",
+       "text": "ことにしている"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "和「ことにしている」的區別：自己的習慣",
+     "explanation": "為了健康自己決定的習慣→ことにしている。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G307",
+   "title": "〜はず",
+   "source": "文法｜N4",
+   "variants": [
+    {
+     "id": "G307-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> あんなに練習したのだから、負ける（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "わけではない"
+      },
+      {
+       "key": "B",
+       "text": "はずがない"
+      },
+      {
+       "key": "C",
+       "text": "べきではない"
+      },
+      {
+       "key": "D",
+       "text": "ものではない"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "はずがない：根據推論不可能",
+     "explanation": "はずがない＝沒道理會～。",
+     "origin": "generated"
+    },
+    {
+     "id": "G307-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 鍵はかばんに入れた（　　）なのに、どこにもない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "もの"
+      },
+      {
+       "key": "B",
+       "text": "こと"
+      },
+      {
+       "key": "C",
+       "text": "はず"
+      },
+      {
+       "key": "D",
+       "text": "わけ"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "はずなのに：明明應該",
+     "explanation": "「明明應該放進包包了」→はずなのに。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G308",
+   "title": "〜ように（目的・願い）",
+   "source": "文法｜N4",
+   "variants": [
+    {
+     "id": "G308-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 後ろの席の人にも聞こえる（　　）、大きな声で話してください。",
+     "options": [
+      {
+       "key": "A",
+       "text": "ことに"
+      },
+      {
+       "key": "B",
+       "text": "ほど"
+      },
+      {
+       "key": "C",
+       "text": "ように"
+      },
+      {
+       "key": "D",
+       "text": "ために"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "和「ために」的區別：非意志動詞",
+     "explanation": "非意志動詞（聞こえる、できる）表目的要用ように；ために前面要接意志動詞。",
+     "origin": "generated"
+    },
+    {
+     "id": "G308-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 一日も早く回復されます（　　）、お祈り申し上げます。",
+     "options": [
+      {
+       "key": "A",
+       "text": "こと"
+      },
+      {
+       "key": "B",
+       "text": "よう"
+      },
+      {
+       "key": "C",
+       "text": "まで"
+      },
+      {
+       "key": "D",
+       "text": "ため"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "〜ますように：祈願",
+     "explanation": "〜ますよう（に）お祈りします＝祈願，書信常用。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G309",
+   "title": "〜としたら",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G309-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> もし生まれ変わる（　　）、鳥になって空を飛んでみたい。",
+     "options": [
+      {
+       "key": "A",
+       "text": "としても"
+      },
+      {
+       "key": "B",
+       "text": "としたら"
+      },
+      {
+       "key": "C",
+       "text": "とおり"
+      },
+      {
+       "key": "D",
+       "text": "とたん"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "和「としても」的區別：假設",
+     "explanation": "〜としたら＝假如～的話。としても＝即使～也。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G310",
+   "title": "敬語",
+   "source": "文法｜N4",
+   "variants": [
+    {
+     "id": "G310-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 先生がお書きになった本を、昨日（　　）。（自分が読んだ）",
+     "options": [
+      {
+       "key": "A",
+       "text": "お読みになりました"
+      },
+      {
+       "key": "B",
+       "text": "拝見なさいました"
+      },
+      {
+       "key": "C",
+       "text": "読まれました"
+      },
+      {
+       "key": "D",
+       "text": "拝読しました"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "謙讓語：拝読する",
+     "explanation": "自己讀＝謙讓語「拝読する」。お読みになる、読まれる是尊敬語；拝見なさる把謙讓和尊敬混在一起，是錯誤用法。",
+     "origin": "generated"
+    },
+    {
+     "id": "G310-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> どうぞ、冷めないうちに（　　）。（相手に食べるように勧める）",
+     "options": [
+      {
+       "key": "A",
+       "text": "お食べしてください"
+      },
+      {
+       "key": "B",
+       "text": "召し上がってください"
+      },
+      {
+       "key": "C",
+       "text": "いただいてください"
+      },
+      {
+       "key": "D",
+       "text": "召し上がらせてください"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "axis": "尊敬語：召し上がる",
+     "explanation": "對方吃＝尊敬語「召し上がる」。いただく是謙讓語，不能用在對方身上。",
+     "origin": "generated"
+    },
+    {
+     "id": "G310-c",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 明日の午後、そちらに（　　）。（自分が行く）",
+     "options": [
+      {
+       "key": "A",
+       "text": "伺います"
+      },
+      {
+       "key": "B",
+       "text": "おいでになります"
+      },
+      {
+       "key": "C",
+       "text": "いらっしゃいます"
+      },
+      {
+       "key": "D",
+       "text": "お越しになります"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "axis": "謙讓語：伺う",
+     "explanation": "自己去＝謙讓語「伺う」。其他三個都是尊敬語。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G311",
+   "title": "〜ないことはない",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G311-a",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[行けないことはない]]が、あまり気が進まない。",
+     "options": [
+      {
+       "key": "A",
+       "text": "絶対に行けない"
+      },
+      {
+       "key": "B",
+       "text": "必ず行く"
+      },
+      {
+       "key": "C",
+       "text": "行ったことがない"
+      },
+      {
+       "key": "D",
+       "text": "行こうと思えば行ける"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "意思：也不是不能",
+     "explanation": "ないことはない＝並非不能（語氣保留的雙重否定）。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "G312",
+   "title": "〜ものだ",
+   "source": "文法｜N3",
+   "variants": [
+    {
+     "id": "G312-a",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 子供のころは、よくこの川で泳いだ（　　）。",
+     "options": [
+      {
+       "key": "A",
+       "text": "わけだ"
+      },
+      {
+       "key": "B",
+       "text": "はずだ"
+      },
+      {
+       "key": "C",
+       "text": "ことだ"
+      },
+      {
+       "key": "D",
+       "text": "ものだ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 2,
+     "axis": "意思一：回想過去常做的事",
+     "explanation": "過去式＋ものだ＝懷念過去常做的事。",
+     "origin": "generated"
+    },
+    {
+     "id": "G312-b",
+     "type": "single",
+     "question": "（　　）に入れるのに最もよいものは？\n> 人の話は、最後まで聞く（　　）。（一般的な常識として）",
+     "options": [
+      {
+       "key": "A",
+       "text": "ものか"
+      },
+      {
+       "key": "B",
+       "text": "ものなら"
+      },
+      {
+       "key": "C",
+       "text": "ものだ"
+      },
+      {
+       "key": "D",
+       "text": "ものの"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "意思二：本來就應該（常識）",
+     "explanation": "辞書形＋ものだ＝本來就該～。ものか＝才不要～（強烈否定）。",
+     "origin": "generated"
+    },
+    {
+     "id": "G312-c",
+     "type": "single",
+     "question": "下線部の意味に最も近いものは？\n> [[時間がたつのは早いものだ]]。",
+     "options": [
+      {
+       "key": "A",
+       "text": "予想している"
+      },
+      {
+       "key": "B",
+       "text": "禁止している"
+      },
+      {
+       "key": "C",
+       "text": "しみじみと感じている"
+      },
+      {
+       "key": "D",
+       "text": "疑っている"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "axis": "意思三：感慨",
+     "explanation": "ものだ也可表示感慨。",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "R01",
+   "title": "科学者とあたま",
+   "source": "読解｜寺田寅彦「科学者とあたま」（抜粋）",
+   "variants": [
+    {
+     "id": "R01-a",
+     "type": "single",
+     "question": "老科学者のいう「科学者はあたまが悪くなくてはいけない」とは、どういう意味か。",
+     "options": [
+      {
+       "key": "A",
+       "text": "論理を緻密に積み重ねる力は、科学者にはあまり必要ないということ"
+      },
+      {
+       "key": "B",
+       "text": "誰もがわかりきったと思う平凡な事柄の中に疑問を見つけ、それを粘り強く考え抜く必要があるということ"
+      },
+      {
+       "key": "C",
+       "text": "常識的な知識を持たないほうが、科学者は自由な発想ができるということ"
+      },
+      {
+       "key": "D",
+       "text": "頭のいい人は科学者ではなく、批評家になるべきだということ"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "論點的意思",
+     "explanation": "第5段：在人人都覺得理所當然的日常小事中看出疑點、並為了弄清楚而苦思，這就是「腦袋要不好」的意思。「論理を緻密に積み重ねる力は必要ない」和第4段（需要精確綿密的頭腦）矛盾。",
+     "origin": "generated",
+     "passage": "P-terada"
+    },
+    {
+     "id": "R01-b",
+     "type": "single",
+     "question": "「足の早い旅人」は、どのような人のたとえか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "目的地に着くまで休まずに歩き続ける努力家"
+      },
+      {
+       "key": "B",
+       "text": "道に迷っても、すぐに正しい道に戻れる人"
+      },
+      {
+       "key": "C",
+       "text": "人より先へ進めるが、途中にある大切なものを見落としがちな人"
+      },
+      {
+       "key": "D",
+       "text": "人のまだ行かない所へは決して行こうとしない慎重な人"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "比喻",
+     "explanation": "第6段：腦袋好的人能比別人先到達，但可能漏看路邊或岔路上的重要東西。",
+     "origin": "generated",
+     "passage": "P-terada"
+    },
+    {
+     "id": "R01-c",
+     "type": "single",
+     "question": "「すなわちこの意味ではたしかに科学者は『あたま』がよくなくてはならない」とあるが、「この意味」とは何か。",
+     "options": [
+      {
+       "key": "A",
+       "text": "論理を正確・緻密にたどり、岐路で道を誤らない見通しと直観の力を持つという意味"
+      },
+      {
+       "key": "B",
+       "text": "他人より先に、人のまだ行かない所へ行き着くという意味"
+      },
+      {
+       "key": "C",
+       "text": "常識的にわかりきったことを疑わずに受け入れるという意味"
+      },
+      {
+       "key": "D",
+       "text": "失敗を恐れずに大胆に行動するという意味"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "指示語",
+     "explanation": "第4段：不漏掉邏輯鏈的任何一環、在可能性的岔路上不走錯路——這些需要「腦袋好」。",
+     "origin": "generated",
+     "passage": "P-terada"
+    },
+    {
+     "id": "R01-d",
+     "type": "single",
+     "question": "この文章で老科学者が最も言いたいことは何か。",
+     "options": [
+      {
+       "key": "A",
+       "text": "科学者には、頭のよさと頭の悪さの両方が必要である"
+      },
+      {
+       "key": "B",
+       "text": "頭の悪い人のほうが、科学者として必ず成功する"
+      },
+      {
+       "key": "C",
+       "text": "科学者には、頭のよさよりも行動力が必要である"
+      },
+      {
+       "key": "D",
+       "text": "頭のいい人は、科学者より先生に向いている"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "主旨",
+     "explanation": "最後一段「つまり、頭が悪いと同時に頭がよくなくてはならないのである」是結論。「頭のいい人は先生に向いている」只是文中一個細節（而且限定「自認為聰明的人」）。",
+     "origin": "generated",
+     "passage": "P-terada"
+    }
+   ]
+  },
+  {
+   "id": "R02",
+   "title": "地球の円い話",
+   "source": "読解｜中谷宇吉郎「地球の円い話」（抜粋）",
+   "variants": [
+    {
+     "id": "R02-a",
+     "type": "single",
+     "question": "筆者によると、一般の人々にとって最も「本当」に近い地球の形の説明はどれか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "地球はゼオイドで表される擬似楕円体である"
+      },
+      {
+       "key": "B",
+       "text": "地球は完全に円い球である"
+      },
+      {
+       "key": "C",
+       "text": "地球の形は地球形であり、何かにたとえることはできない"
+      },
+      {
+       "key": "D",
+       "text": "地球は南北方向に縮んだ楕円形である"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "筆者的結論",
+     "explanation": "「一番真に近いのは、結局小学生の答え」——地球是完全的圓球。",
+     "origin": "generated",
+     "passage": "P-nakaya-earth"
+    },
+    {
+     "id": "R02-b",
+     "type": "single",
+     "question": "「狐の色が狐色である如く、地球の形は地球形である」という返事は、どのようなことを表しているか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "地球の形は、狐の色のように季節によって変わるということ"
+      },
+      {
+       "key": "B",
+       "text": "地球の色と形には、密接な関係があるということ"
+      },
+      {
+       "key": "C",
+       "text": "地球物理学者は、素人の質問にまじめに答える気がないということ"
+      },
+      {
+       "key": "D",
+       "text": "地球の形は既存のどの図形にも当てはまらず、それ自体として言うほかないということ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "引語的意思",
+     "explanation": "前文「それらのいずれでもないので」：地球的形狀不是球、橢圓體或擬似橢圓體中的任何一種，只能說「地球形」。",
+     "origin": "generated",
+     "passage": "P-nakaya-earth"
+    },
+    {
+     "id": "R02-c",
+     "type": "single",
+     "question": "コンパスで描いた円が地球の形を代表すると言えるのはなぜか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "地球は線の幅の範囲内では、楕円形をしているから"
+      },
+      {
+       "key": "B",
+       "text": "地球の凹凸やゆがみは、縮尺すると線の幅（約四十四キロ分）の中に収まってしまうから"
+      },
+      {
+       "key": "C",
+       "text": "コンパスで描いた円は、地球の実際の大きさを正確に表しているから"
+      },
+      {
+       "key": "D",
+       "text": "地球の直径一万三千キロは、ちょうど六センチで割り切れるから"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "理由",
+     "explanation": "「実際に地球は、この線の幅の範囲内では、丁度この円のような形をしている」，而線寬0.2毫米換算成實際尺寸約44公里。",
+     "origin": "generated",
+     "passage": "P-nakaya-earth"
+    },
+    {
+     "id": "R02-d",
+     "type": "single",
+     "question": "筆者が中学生、大学生、地球物理学者の説明を順に挙げたのは、何を示すためか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "小学生の答えが科学的に完全に間違っていること"
+      },
+      {
+       "key": "B",
+       "text": "地球物理学者の説明が、一般の人々にとって最も役に立つこと"
+      },
+      {
+       "key": "C",
+       "text": "詳しく説明しようとするほど、地球の形が何を指すのかさえ一般の人には分からなくなること"
+      },
+      {
+       "key": "D",
+       "text": "学年が上がるにつれて、地球の形の理解が正確になっていくことのすばらしさ"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "段落的作用",
+     "explanation": "「こうなると話に切りがなくなるので……一般の素人にはちょっと分らなくなってしまう」。之後筆者反而說小學生的答案最接近真實。",
+     "origin": "generated",
+     "passage": "P-nakaya-earth"
+    }
+   ]
+  },
+  {
+   "id": "R03",
+   "title": "旅について",
+   "source": "読解｜三木清『人生論ノート』「旅について」（抜粋）",
+   "variants": [
+    {
+     "id": "R03-a",
+     "type": "single",
+     "question": "筆者によると、旅の嬉しさとは何か。",
+     "options": [
+      {
+       "key": "A",
+       "text": "見たことのない珍しい物を初めて見る嬉しさ"
+      },
+      {
+       "key": "B",
+       "text": "目的地に早く到着できる嬉しさ"
+      },
+      {
+       "key": "C",
+       "text": "旅先で新しい人間関係を築く嬉しさ"
+      },
+      {
+       "key": "D",
+       "text": "日常の生活環境や習慣的な関係から解放される嬉しさ"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "定義",
+     "explanation": "第2段：旅行是離開日常環境、逃離習慣性的關係，「旅の嬉しさはかように解放されることの嬉しさである」。",
+     "origin": "generated",
+     "passage": "P-miki-tabi"
+    },
+    {
+     "id": "R03-b",
+     "type": "single",
+     "question": "筆者は、旅の利益はどこにあると述べているか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "到着点や結果にだけ関心を向けられるところ"
+      },
+      {
+       "key": "B",
+       "text": "日常の行動的な生活を、より効率よく送れるようになるところ"
+      },
+      {
+       "key": "C",
+       "text": "ふだん分かりきったものと思っていたものに驚き、新たに見直すところ"
+      },
+      {
+       "key": "D",
+       "text": "全く見たことのない物を初めて見るところ"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "對比：筆者否定的說法",
+     "explanation": "「旅の利益は単に全く見たことのない物を初めて見ることにあるのでなく……むしろ……新たに見直すところにある」。「全く見たことのない物を初めて見る」是文中明確否定的說法。",
+     "origin": "generated",
+     "passage": "P-miki-tabi"
+    },
+    {
+     "id": "R03-c",
+     "type": "single",
+     "question": "「人生が旅の如く感じられる」のはなぜか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "旅をすると、人生の目的がはっきり分かるから"
+      },
+      {
+       "key": "B",
+       "text": "人生は旅と同じように、いつも楽しいものだから"
+      },
+      {
+       "key": "C",
+       "text": "我々がどこから来てどこへ行くのか分からないことが、人生の根本的な謎だから"
+      },
+      {
+       "key": "D",
+       "text": "人は誰でも一生のうちに何度も旅に出るから"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "理由",
+     "explanation": "「我々は何処から来たのであるか、そして何処へ行くのであるか。これがつねに人生の根本的な謎である。そうである限り」人生就像旅行。",
+     "origin": "generated",
+     "passage": "P-miki-tabi"
+    },
+    {
+     "id": "R03-d",
+     "type": "single",
+     "question": "「人生の行路は遠くて、しかも近い」とあるが、「近い」と言えるのはなぜか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "死は刻々に我々の足もとにあるから"
+      },
+      {
+       "key": "B",
+       "text": "旅に出ても、すぐに日常に戻ってこられるから"
+      },
+      {
+       "key": "C",
+       "text": "我々は行き着く先がどこかを知っているから"
+      },
+      {
+       "key": "D",
+       "text": "人は誰でも多かれ少なかれユートピアンだから"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "指示語的理由",
+     "explanation": "緊接著的下一句：「死は刻々に我々の足もとにあるのであるから」。「行き着く先を知っている」和「我々はそれを知らない」矛盾。",
+     "origin": "generated",
+     "passage": "P-miki-tabi"
+    }
+   ]
+  },
+  {
+   "id": "R04",
+   "title": "自然の恵み",
+   "source": "読解｜中谷宇吉郎「自然の恵み」（抜粋）",
+   "variants": [
+    {
+     "id": "R04-a",
+     "type": "single",
+     "question": "筆者によると、「ずっと科学的」なのはどのようなことか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "自分の目で雪の結晶を見つめ、自然の美しさと調和に気づくこと"
+      },
+      {
+       "key": "B",
+       "text": "本を読んで結晶の分類の名前をおぼえること"
+      },
+      {
+       "key": "C",
+       "text": "顕微鏡写真で結晶の形を正確に知ること"
+      },
+      {
+       "key": "D",
+       "text": "理論を言葉で正確に説明できるようになること"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "axis": "筆者的主張",
+     "explanation": "第1段：比起看顯微鏡照片、背分類名稱，用自己的眼睛看雪的結晶、發現自然的美與調和「ずっと科学的」。",
+     "origin": "generated",
+     "passage": "P-nakaya-snow"
+    },
+    {
+     "id": "R04-b",
+     "type": "single",
+     "question": "筆者がすすめる、雪の結晶の易しい観察法はどれか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "顕微鏡を使って、雪片の写真を撮る"
+      },
+      {
+       "key": "B",
+       "text": "昼の間に、北陸地方や東北地方で観察する"
+      },
+      {
+       "key": "C",
+       "text": "腕を曲げて、外套の袖にのっている雪を見る"
+      },
+      {
+       "key": "D",
+       "text": "地面に積もった雪をすくって見る"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 4,
+     "axis": "細節",
+     "explanation": "「腕を曲げて、外套の袖にのっている雪をごらんなさい」。至於北陸、東北的白天，文中說反而不好觀察。",
+     "origin": "generated",
+     "passage": "P-nakaya-snow"
+    },
+    {
+     "id": "R04-c",
+     "type": "single",
+     "question": "牡丹雪のような大きい雪片ができるのはなぜか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "千メートルくらいの山では、結晶がはなればなれに降るから"
+      },
+      {
+       "key": "B",
+       "text": "地表近くの比較的温かいところで、落ちてくる結晶どうしがぶつかってくっつくから"
+      },
+      {
+       "key": "C",
+       "text": "上空の寒いところで、結晶がさらさらになるから"
+      },
+      {
+       "key": "D",
+       "text": "零下十度くらいの寒さで、氷がくっつく性質を持つから"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "axis": "因果",
+     "explanation": "最後一段：接近地面較溫暖處，結晶在落下途中互相碰撞黏在一起成為雪片。零下十度左右的冰是乾爽不黏的，接近零度才會黏，所以不是因為零下十度。",
+     "origin": "generated",
+     "passage": "P-nakaya-snow"
+    },
+    {
+     "id": "R04-d",
+     "type": "single",
+     "question": "北海道の千メートルくらいの山で、結晶がはなればなれに降って来るのはなぜだと考えられるか。",
+     "options": [
+      {
+       "key": "A",
+       "text": "地表近くが温かく、結晶どうしが衝突しやすいから"
+      },
+      {
+       "key": "B",
+       "text": "結晶の数が少なく、雪片を作ることができないから"
+      },
+      {
+       "key": "C",
+       "text": "風が強く、結晶がこわされてしまうから"
+      },
+      {
+       "key": "D",
+       "text": "気温が低く、結晶にくっつく性質があまり出ないから"
+      }
+     ],
+     "answer": [
+      "D"
+     ],
+     "difficulty": 4,
+     "axis": "推論",
+     "explanation": "推論題：文中說零下十度左右冰是乾爽的，接近零度才會出現黏性；高山氣溫低，所以結晶不容易黏成雪片。",
+     "origin": "generated",
+     "passage": "P-nakaya-snow"
+    }
+   ]
+  }
+ ],
+ "passages": {
+  "P-terada": {
+   "title": "寺田寅彦「科学者とあたま」（抜粋）",
+   "source": "寺田寅彦「科学者とあたま」（初出『鉄塔』1933年10月）。底本：『寺田寅彦随筆集 第四巻』岩波文庫。青空文庫 https://www.aozora.gr.jp/cards/000042/card2359.html より抜粋（作者1935年没、著作権の保護期間満了）。（中略）は出題者による省略。",
+   "text": "私に親しいある老科学者がある日私に次のようなことを語って聞かせた。\n\n「科学者になるには『あたま』がよくなくてはいけない」これは普通世人の口にする一つの命題である。これはある意味ではほんとうだと思われる。しかし、一方でまた「科学者はあたまが悪くなくてはいけない」という命題も、ある意味ではやはりほんとうである。そうしてこの後のほうの命題は、それを指摘し解説する人が比較的に少数である。\n\nこの一見相反する二つの命題は実は一つのものの互いに対立し共存する二つの半面を表現するものである。この見かけ上のパラドックスは、実は「あたま」という言葉の内容に関する定義の曖昧（あいまい）不鮮明から生まれることはもちろんである。\n\n論理の連鎖のただ一つの輪をも取り失わないように、また混乱の中に部分と全体との関係を見失わないようにするためには、正確でかつ緻密（ちみつ）な頭脳を要する。紛糾した可能性の岐路に立ったときに、取るべき道を誤らないためには前途を見透す内察と直観の力を持たなければならない。すなわちこの意味ではたしかに科学者は「あたま」がよくなくてはならないのである。\n\nしかしまた、普通にいわゆる常識的にわかりきったと思われることで、そうして、普通の意味でいわゆるあたまの悪い人にでも容易にわかったと思われるような尋常茶飯事（さはんじ）の中に、何かしら不可解な疑点を認めそうしてその闡明（せんめい）に苦吟するということが、単なる科学教育者にはとにかく、科学的研究に従事する者にはさらにいっそう重要必須（ひっす）なことである。この点で科学者は、普通の頭の悪い人よりも、もっともっと物わかりの悪いのみ込みの悪い田舎者（いなかもの）であり朴念仁（ぼくねんじん）でなければならない。\n\nいわゆる頭のいい人は、言わば[[足の早い旅人]]のようなものである。人より先に人のまだ行かない所へ行き着くこともできる代わりに、途中の道ばたあるいはちょっとしたわき道にある肝心なものを見落とす恐れがある。\n\n（中略）\n\n頭のいい人は批評家に適するが行為の人にはなりにくい。すべての行為には危険が伴なうからである。けがを恐れる人は大工にはなれない。失敗をこわがる人は科学者にはなれない。\n\n（中略）\n\n頭がよくて、そうして、自分を頭がいいと思い利口だと思う人は先生にはなれても科学者にはなれない。人間の頭の力の限界を自覚して大自然の前に愚かな赤裸の自分を投げ出し、そうしてただ大自然の直接の教えにのみ傾聴する覚悟があって、初めて科学者にはなれるのである。しかしそれだけでは科学者にはなれない事ももちろんである。やはり観察と分析と推理の正確周到を必要とするのは言うまでもないことである。\n\nつまり、頭が悪いと同時に頭がよくなくてはならないのである。"
+  },
+  "P-nakaya-earth": {
+   "title": "中谷宇吉郎「地球の円い話」（抜粋）",
+   "source": "中谷宇吉郎「地球の円い話」（初出『思想』1940年2月）。底本：『中谷宇吉郎随筆集』岩波文庫。青空文庫 https://www.aozora.gr.jp/cards/001569/card53219.html より抜粋（作者1962年没、著作権の保護期間満了）。図は本文の記述に基づき出題者が作成。（中略）は出題者による省略。",
+   "text": "地球が円いという話は、何も珍しいことではない。今日では大抵の小学生が皆知っている通りである。\n\nもっとも地球が完全な球形であるというのは本当は間違いで、第一に地球の表面にはヒマラヤの山もあれば、日本海溝もあるので、詳しく言えば、凹凸（おうとつ）のあることは勿論（もちろん）である。それに中学生くらいならば、地球はそれらの凹凸を平均しても、やはり完全に円くはないので、南北方向に縮んだ楕円形（だえんけい）になっていることを知っているであろう。\n\n次に大学生になると、もっとも理学方面の学問を学んでいる連中のことであるが、地球の形を高低平均するといっても意味が曖昧（あいまい）なので、海の平均水準面を陸地の内部まで延長して、いわゆるゼオイドなる平均海面を考える必要があることを教えられる。そして地球の形は楕円体でもないので、擬似（ぎじ）楕円体と称すべきであるなどということになる。\n\n更に地球物理学者にきくと、地球の形は、それらのいずれでもないので、「[[狐（きつね）の色が狐色である如く、地球の形は地球形である]]」という返事をされるであろう。\n\nこうなると話に切りがなくなるので、結局地球の形はどんなものかどころではなく、地球の形というのは何を指すのかも一般の素人（しろうと）にはちょっと分らなくなってしまう。\n\n![直径六糎、線の幅〇・二粍の円の図](img:fig-earth-circle)\n\nところがこれらの色々の説明の中で、一番真に近いのは、結局小学生の答えであって、地球は完全に円い球であると思うのが、一般の人々にとっては一番本当なのである。\n\nというのは、図に示した形は、コンパスで描（か）いた図であるが、これが地球の形の代表的なものである。コンパスで描いた以上、この図形は線の幅の範囲内では、完全な円である。そして実際に地球は、この線の幅の範囲内では、丁度この円のような形をしているのである。それでは地球が円いというのも不思議ではないであろう。\n\n（中略）\n\nその真偽をためすためには、次のような簡単な計算をして見れば、問題は極めて明瞭（めいりょう）になる。この円は直径六糎（センチ）あって、線の幅は〇・二粍（ミリ）である。それでこの円を地球と見ると、地球の直径一万三千粁（キロ）を六糎に縮尺して描いたことになる。この縮尺率から計算すると、線の幅〇・二粍は四十四粁に相当する。"
+  },
+  "P-miki-tabi": {
+   "title": "三木清『人生論ノート』「旅について」（抜粋）",
+   "source": "三木清『人生論ノート』「旅について」。底本：『人生論ノート』新潮文庫。青空文庫 https://www.aozora.gr.jp/cards/000218/files/1914_63525.html より抜粋（作者1945年没、著作権の保護期間満了）。（中略）は出題者による省略。",
+   "text": "一泊の旅に出る者にも、一年の旅に出る者にも、旅には相似た感懐がある。恰（あたか）も、人生はさまざまであるにしても、短い一生の者にも、長い一生の者にも、すべての人生には人生としての共通の感情があるように。\n\n旅に出ることは日常の生活環境を脱けることであり、平生の習慣的な関係から逃れることである。旅の嬉（うれ）しさはかように解放されることの嬉しさである。\n\n（中略）\n\n旅の利益は単に全く見たことのない物を初めて見ることにあるのでなく、――全く新しいといい得るものが世の中にあるであろうか――むしろ平素自明のもの、既知のもののように考えていたものに驚異を感じ、新たに見直すところにある。我々の日常の生活は行動的であって到着点或いは結果にのみ関心し、その他のもの、途中のもの、過程は、既知のものの如（ごと）く前提されている。\n\n（中略）\n\n我々は何処から来たのであるか、そして何処へ行くのであるか。これがつねに人生の根本的な謎（なぞ）である。そうである限り、[[人生が旅の如く感じられる]]ことは我々の人生感情として変ることがないであろう。いったい人生において、我々は何処へ行くのであるか。我々はそれを知らない。人生は未知のものへの漂泊である。我々の行き着く処（ところ）は死であるといわれるであろう。\n\n（中略）\n\n人生の行路は遠くて、しかも近い。死は刻々に我々の足もとにあるのであるから。しかもかくの如き人生において人間は夢みることをやめないであろう。我々は我々の想像に従って人生を生きている。人は誰でも多かれ少かれユートピアンである。旅は人生の姿である。旅において我々は日常的なものから離れ、そして純粋に観想的になることによって、平生は何か自明のもの、既知のものの如く前提されていた人生に対して新たな感情を持つのである。"
+  },
+  "P-nakaya-snow": {
+   "title": "中谷宇吉郎「自然の恵み」（抜粋）",
+   "source": "中谷宇吉郎「自然の恵み ――少国民のための新しい雪の話――」。底本：『中谷宇吉郎随筆選集 第二巻』朝日新聞社。青空文庫 https://www.aozora.gr.jp/cards/001569/card59193.html より抜粋（作者1962年没、著作権の保護期間満了）。（中略）は出題者による省略。",
+   "text": "顕微鏡写真で形を知ったり、本を読んで分類の名前をおぼえたりすることよりも、自分の眼で一片の雪の結晶を見つめ、自然の持っている美しさと調和とに眼を開くことの方が、ずっと科学的である。非科学の代表は、自分のすぐ眼の前にある自然の巧みを見ないで、むやみと名前や理論などだけを言葉でおぼえることである。\n\n冬になると、よくいろいろな人から、雪の結晶の易しい観察法を教えてくれといわれる。その答はきわめて簡単である。「腕を曲げて、外套の袖にのっている雪をごらんなさい」と、これだけである。もっとも本州では、北陸地方や東北地方などでも、ひるの間は、一寸観察が困難である。雪が降っている時は、案外気温はあたたかい。\n\n（中略）\n\nたいていはこういう結晶が、何十或いは何百と集まって、大きい雪片となって降って来る。牡丹雪とか、綿雪とかいうのは、この雪片の名前である。牡丹雪の雪片をよく見ると、六花の結晶がたくさん集まったものであることがわかる。氷は零下十度くらいの寒さだとさらさらしているが、零度近く、例えば零下二度とか三度とかいう温度になると、少しくっつく性質が出てくる。\n\n雪の結晶は、上空の寒いところでは、はなればなれに降っているのであるが、地表近くの比較的温かいところへ来ると、落下の途中で互いに衝突した時くっついて、雪片になるのである。北海道で千メートルくらいの高さの山へ行くと、六花の結晶があまり雪片を作らずに、はなればなれに降って来る。"
+  }
+ },
+ "images": {
+  "fig-earth-circle": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMjQwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjI0MCI+PHJlY3Qgd2lkdGg9IjI0MCIgaGVpZ2h0PSIyNDAiIGZpbGw9IiNmZmZkZjYiLz48Y2lyY2xlIGN4PSIxMjAiIGN5PSIxMjAiIHI9IjExMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUxYjE3IiBzdHJva2Utd2lkdGg9IjEiLz48L3N2Zz4="
+ }
+}

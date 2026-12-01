@@ -1,0 +1,938 @@
+{
+ "schemaVersion": 1,
+ "title": "範例題庫：常識題",
+ "optionCount": {
+  "single": 4,
+  "multi": 5
+ },
+ "knowledgePoints": [
+  {
+   "id": "D-01",
+   "title": "群星之環",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-01-V1",
+     "type": "single",
+     "pool": true,
+     "origin": "generated",
+     "question": "太陽系中，離太陽最近的行星是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "金星"
+      },
+      {
+       "key": "B",
+       "text": "水星"
+      },
+      {
+       "key": "C",
+       "text": "火星"
+      },
+      {
+       "key": "D",
+       "text": "地球"
+      },
+      {
+       "key": "E",
+       "text": "木星"
+      },
+      {
+       "key": "F",
+       "text": "冥王星"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": "順序：水、金、地、火、木、土、天、海。"
+    },
+    {
+     "id": "D-01-V2",
+     "type": "multi",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "下列哪些屬於類地行星（岩石行星）？",
+     "options": [
+      {
+       "key": "A",
+       "text": "水星"
+      },
+      {
+       "key": "B",
+       "text": "金星"
+      },
+      {
+       "key": "C",
+       "text": "木星"
+      },
+      {
+       "key": "D",
+       "text": "火星"
+      },
+      {
+       "key": "E",
+       "text": "土星"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "D"
+     ],
+     "explanation": "木星、土星是氣體巨行星。"
+    },
+    {
+     "id": "D-01-V3",
+     "type": "fill",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "太陽系有＿＿顆行星，其中最大的是＿＿。",
+     "answer": [
+      [
+       "8",
+       "八"
+      ],
+      [
+       "木星"
+      ]
+     ],
+     "decoys": [
+      "9",
+      "7",
+      "土星",
+      "太陽"
+     ],
+     "explanation": "冥王星在 2006 年被改列為矮行星。"
+    },
+    {
+     "id": "D-01-V4",
+     "type": "single",
+     "origin": "generated",
+     "question": "太陽系中體積最大的行星是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "土星"
+      },
+      {
+       "key": "B",
+       "text": "海王星"
+      },
+      {
+       "key": "C",
+       "text": "木星"
+      },
+      {
+       "key": "D",
+       "text": "天王星"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "explanation": ""
+    }
+   ]
+  },
+  {
+   "id": "D-02",
+   "title": "時之沙漏",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-02-V1",
+     "type": "calc",
+     "origin": "generated",
+     "question": "2.5 小時等於＿＿分鐘。",
+     "answer": [
+      [
+       "150"
+      ]
+     ],
+     "explanation": "2.5 × 60 ＝ 150"
+    },
+    {
+     "id": "D-02-V2",
+     "type": "calc",
+     "origin": "generated",
+     "question": "一天有＿＿秒。",
+     "answer": [
+      [
+       "86400"
+      ]
+     ],
+     "explanation": "24 × 60 × 60 ＝ 86400"
+    },
+    {
+     "id": "D-02-V3",
+     "type": "fill",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "一年有＿＿個月；閏年的二月有＿＿天。",
+     "answer": [
+      [
+       "12",
+       "十二"
+      ],
+      [
+       "29",
+       "二十九"
+      ]
+     ],
+     "decoys": [
+      "28",
+      "30",
+      "10",
+      "24"
+     ],
+     "explanation": ""
+    }
+   ]
+  },
+  {
+   "id": "D-03",
+   "title": "三態水靈",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-03-V1",
+     "type": "single",
+     "origin": "generated",
+     "question": "在一大氣壓下，純水的沸點是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "0°C"
+      },
+      {
+       "key": "B",
+       "text": "37°C"
+      },
+      {
+       "key": "C",
+       "text": "100°C"
+      },
+      {
+       "key": "D",
+       "text": "212°C"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "explanation": "212 是華氏溫度。"
+    },
+    {
+     "id": "D-03-V2",
+     "type": "fill",
+     "origin": "generated",
+     "question": "水的化學式是＿＿。",
+     "answer": [
+      [
+       "H2O",
+       "H₂O"
+      ]
+     ],
+     "decoys": [
+      "CO2",
+      "H2O2",
+      "O2",
+      "NaCl"
+     ],
+     "explanation": ""
+    },
+    {
+     "id": "D-03-V3",
+     "type": "multi",
+     "optionCount": 4,
+     "partialCredit": false,
+     "origin": "generated",
+     "question": "下列哪些是「水」這種物質的三態？",
+     "options": [
+      {
+       "key": "A",
+       "text": "冰"
+      },
+      {
+       "key": "B",
+       "text": "液態水"
+      },
+      {
+       "key": "C",
+       "text": "水蒸氣"
+      },
+      {
+       "key": "D",
+       "text": "乾冰"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "explanation": "乾冰是固態二氧化碳。"
+    }
+   ]
+  },
+  {
+   "id": "D-04",
+   "title": "虹光術士",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-04-V1",
+     "type": "fill",
+     "partialCredit": true,
+     "unordered": true,
+     "origin": "generated",
+     "question": "光的三原色是＿＿、＿＿、＿＿（順序不限）。",
+     "answer": [
+      [
+       "紅",
+       "紅色"
+      ],
+      [
+       "綠",
+       "綠色"
+      ],
+      [
+       "藍",
+       "藍色"
+      ]
+     ],
+     "decoys": [
+      "黃",
+      "紫",
+      "白"
+     ],
+     "explanation": "顏料三原色才是洋紅、黃、青。"
+    },
+    {
+     "id": "D-04-V2",
+     "type": "single",
+     "origin": "generated",
+     "question": "彩虹（主虹）最外圈的顏色是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "紫色"
+      },
+      {
+       "key": "B",
+       "text": "紅色"
+      },
+      {
+       "key": "C",
+       "text": "綠色"
+      },
+      {
+       "key": "D",
+       "text": "藍色"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": "由外到內：紅橙黃綠藍靛紫。"
+    },
+    {
+     "id": "D-04-V3",
+     "type": "multi",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "下列哪些通常被歸類為暖色？",
+     "options": [
+      {
+       "key": "A",
+       "text": "紅"
+      },
+      {
+       "key": "B",
+       "text": "橙"
+      },
+      {
+       "key": "C",
+       "text": "黃"
+      },
+      {
+       "key": "D",
+       "text": "藍"
+      },
+      {
+       "key": "E",
+       "text": "青"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "explanation": ""
+    }
+   ]
+  },
+  {
+   "id": "D-05",
+   "title": "路口守門人",
+   "source": "示範（模擬講義原題）",
+   "variants": [
+    {
+     "id": "D-05-V1",
+     "type": "single",
+     "origin": "original",
+     "question": "在台灣，要叫救護車應撥打哪個電話？",
+     "options": [
+      {
+       "key": "A",
+       "text": "110"
+      },
+      {
+       "key": "B",
+       "text": "119"
+      },
+      {
+       "key": "C",
+       "text": "165"
+      },
+      {
+       "key": "D",
+       "text": "1999"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": "110 報案、165 反詐騙、1999 市民熱線。"
+    },
+    {
+     "id": "D-05-V2",
+     "type": "calc",
+     "origin": "original",
+     "question": "汽車以時速 60 公里行駛 30 分鐘，共行駛＿＿公里。",
+     "answer": [
+      [
+       "30"
+      ]
+     ],
+     "explanation": "60 × 0.5 ＝ 30"
+    },
+    {
+     "id": "D-05-V3",
+     "type": "single",
+     "origin": "original",
+     "question": "依交通號誌規定，紅燈代表？",
+     "options": [
+      {
+       "key": "A",
+       "text": "加速通過"
+      },
+      {
+       "key": "B",
+       "text": "停止"
+      },
+      {
+       "key": "C",
+       "text": "注意減速"
+      },
+      {
+       "key": "D",
+       "text": "可以右轉"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": ""
+    },
+    {
+     "id": "D-05-V4",
+     "type": "multi",
+     "partialCredit": false,
+     "origin": "original",
+     "question": "下列哪些是台灣的緊急求救電話？",
+     "options": [
+      {
+       "key": "A",
+       "text": "110"
+      },
+      {
+       "key": "B",
+       "text": "119"
+      },
+      {
+       "key": "C",
+       "text": "112"
+      },
+      {
+       "key": "D",
+       "text": "104"
+      },
+      {
+       "key": "E",
+       "text": "1999"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "explanation": "112 在手機沒有 SIM 卡時也能撥打；104 是查號台。"
+    }
+   ]
+  },
+  {
+   "id": "D-06",
+   "title": "百獸之母",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-06-V1",
+     "type": "single",
+     "origin": "generated",
+     "question": "下列何者屬於哺乳類？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鯊魚"
+      },
+      {
+       "key": "B",
+       "text": "鯨魚"
+      },
+      {
+       "key": "C",
+       "text": "鱷魚"
+      },
+      {
+       "key": "D",
+       "text": "企鵝"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": ""
+    },
+    {
+     "id": "D-06-V2",
+     "type": "multi",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "下列哪些屬於哺乳類？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鯨魚"
+      },
+      {
+       "key": "B",
+       "text": "蝙蝠"
+      },
+      {
+       "key": "C",
+       "text": "海豚"
+      },
+      {
+       "key": "D",
+       "text": "企鵝"
+      },
+      {
+       "key": "E",
+       "text": "鴨嘴獸"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     "explanation": "鴨嘴獸會下蛋但仍是哺乳類；企鵝是鳥類。"
+    },
+    {
+     "id": "D-06-V3",
+     "type": "fill",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "蜘蛛有＿＿隻腳，昆蟲有＿＿隻腳。",
+     "answer": [
+      [
+       "8",
+       "八"
+      ],
+      [
+       "6",
+       "六"
+      ]
+     ],
+     "decoys": [
+      "4",
+      "10",
+      "12"
+     ],
+     "explanation": "所以蜘蛛不是昆蟲。"
+    }
+   ]
+  },
+  {
+   "id": "D-08",
+   "title": "寶島地靈",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-08-V1",
+     "type": "single",
+     "origin": "generated",
+     "question": "台灣最高的山是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "雪山"
+      },
+      {
+       "key": "B",
+       "text": "玉山"
+      },
+      {
+       "key": "C",
+       "text": "合歡山"
+      },
+      {
+       "key": "D",
+       "text": "阿里山"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": "玉山主峰約 3952 公尺。"
+    },
+    {
+     "id": "D-08-V2",
+     "type": "multi",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "下列哪些是台灣的直轄市？",
+     "options": [
+      {
+       "key": "A",
+       "text": "台北市"
+      },
+      {
+       "key": "B",
+       "text": "新竹市"
+      },
+      {
+       "key": "C",
+       "text": "台中市"
+      },
+      {
+       "key": "D",
+       "text": "高雄市"
+      },
+      {
+       "key": "E",
+       "text": "基隆市"
+      }
+     ],
+     "answer": [
+      "A",
+      "C",
+      "D"
+     ],
+     "explanation": "六都：台北、新北、桃園、台中、台南、高雄。"
+    },
+    {
+     "id": "D-08-V3",
+     "type": "fill",
+     "origin": "generated",
+     "question": "台灣最長的河川是＿＿溪。",
+     "answer": [
+      [
+       "濁水"
+      ]
+     ],
+     "decoys": [
+      "淡水",
+      "高屏",
+      "大甲"
+     ],
+     "explanation": ""
+    }
+   ]
+  },
+  {
+   "id": "D-09",
+   "title": "骨骼守衛",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-09-V1",
+     "type": "single",
+     "origin": "generated",
+     "question": "成人的身體大約有幾塊骨頭？",
+     "options": [
+      {
+       "key": "A",
+       "text": "106"
+      },
+      {
+       "key": "B",
+       "text": "206"
+      },
+      {
+       "key": "C",
+       "text": "306"
+      },
+      {
+       "key": "D",
+       "text": "406"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "explanation": "嬰兒的骨頭比較多，長大後部分會癒合。"
+    },
+    {
+     "id": "D-09-V2",
+     "type": "fill",
+     "partialCredit": true,
+     "origin": "generated",
+     "question": "人體最大的器官是＿＿；心臟有＿＿個腔室。",
+     "answer": [
+      [
+       "皮膚"
+      ],
+      [
+       "4",
+       "四"
+      ]
+     ],
+     "decoys": [
+      "肝臟",
+      "肺",
+      "2",
+      "3"
+     ],
+     "explanation": "心臟有左右心房與左右心室。"
+    },
+    {
+     "id": "D-09-V3",
+     "type": "calc",
+     "origin": "generated",
+     "question": "心跳每分鐘 75 下，1 小時共跳＿＿下。",
+     "answer": [
+      [
+       "4500"
+      ]
+     ],
+     "explanation": "75 × 60 ＝ 4500"
+    }
+   ]
+  },
+  {
+   "id": "D-10",
+   "title": "律動琴妖",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-10-V1",
+     "type": "single",
+     "origin": "generated",
+     "question": "一般鋼琴共有幾個琴鍵？",
+     "options": [
+      {
+       "key": "A",
+       "text": "66"
+      },
+      {
+       "key": "B",
+       "text": "76"
+      },
+      {
+       "key": "C",
+       "text": "88"
+      },
+      {
+       "key": "D",
+       "text": "98"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "explanation": "52 個白鍵加 36 個黑鍵。"
+    },
+    {
+     "id": "D-10-V2",
+     "type": "multi",
+     "partialCredit": false,
+     "origin": "generated",
+     "question": "下列哪些屬於弦樂器？",
+     "options": [
+      {
+       "key": "A",
+       "text": "小提琴"
+      },
+      {
+       "key": "B",
+       "text": "大提琴"
+      },
+      {
+       "key": "C",
+       "text": "長笛"
+      },
+      {
+       "key": "D",
+       "text": "豎琴"
+      },
+      {
+       "key": "E",
+       "text": "小號"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "D"
+     ],
+     "explanation": "長笛是木管、小號是銅管。"
+    }
+   ]
+  },
+  {
+   "id": "D-11",
+   "title": "四季輪轉者",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-11-V1",
+     "type": "single",
+     "origin": "generated",
+     "question": "台灣的冬至大約在幾月？",
+     "options": [
+      {
+       "key": "A",
+       "text": "10 月"
+      },
+      {
+       "key": "B",
+       "text": "11 月"
+      },
+      {
+       "key": "C",
+       "text": "12 月"
+      },
+      {
+       "key": "D",
+       "text": "1 月"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "explanation": "冬至約在 12 月 21 或 22 日。"
+    },
+    {
+     "id": "D-11-V2",
+     "type": "fill",
+     "partialCredit": true,
+     "unordered": true,
+     "origin": "generated",
+     "question": "一年中晝夜等長的兩個節氣是＿＿和＿＿（順序不限）。",
+     "answer": [
+      [
+       "春分"
+      ],
+      [
+       "秋分"
+      ]
+     ],
+     "decoys": [
+      "夏至",
+      "冬至",
+      "立春"
+     ],
+     "explanation": ""
+    },
+    {
+     "id": "D-11-V3",
+     "type": "calc",
+     "origin": "generated",
+     "question": "平年有＿＿天。",
+     "answer": [
+      [
+       "365"
+      ]
+     ],
+     "explanation": ""
+    }
+   ]
+  },
+  {
+   "id": "D-07",
+   "title": "圓周咒術師",
+   "source": "示範",
+   "variants": [
+    {
+     "id": "D-07-V1",
+     "type": "calc",
+     "origin": "generated",
+     "question": "圓周率取 3.14，半徑 2 公分的圓面積是＿＿平方公分。",
+     "answer": [
+      [
+       "12.56"
+      ]
+     ],
+     "explanation": "3.14 × 2 × 2 ＝ 12.56"
+    },
+    {
+     "id": "D-07-V2",
+     "type": "calc",
+     "origin": "generated",
+     "question": "3/8 寫成小數是＿＿。",
+     "answer": [
+      [
+       "0.375"
+      ]
+     ],
+     "explanation": ""
+    },
+    {
+     "id": "D-07-V3",
+     "type": "single",
+     "origin": "generated",
+     "question": "下列何者是質數？",
+     "options": [
+      {
+       "key": "A",
+       "text": "9"
+      },
+      {
+       "key": "B",
+       "text": "15"
+      },
+      {
+       "key": "C",
+       "text": "7"
+      },
+      {
+       "key": "D",
+       "text": "21"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "explanation": ""
+    }
+   ]
+  }
+ ]
+}

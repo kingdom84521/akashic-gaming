@@ -1,0 +1,4 @@
+# 建置設定：trunk build --release 會把網站輸出到 dist/
+[build]
+target = "index.html"
+dist = "dist"

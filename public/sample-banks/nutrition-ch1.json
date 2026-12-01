@@ -1,0 +1,3398 @@
+{
+ "schemaVersion": 1,
+ "title": "營養學・第 1 段：基礎概念",
+ "optionCount": {
+  "single": 4,
+  "multi": 5
+ },
+ "knowledgePoints": [
+  {
+   "id": "K1-01",
+   "title": "營養學的定義",
+   "source": "講義 001/7",
+   "variants": [
+    {
+     "id": "K1-01-V1",
+     "type": "single",
+     "question": "營養學探討人體對食物與營養素的哪些過程？",
+     "options": [
+      {
+       "key": "A",
+       "text": "攝取、消化吸收、運送、利用與排泄"
+      },
+      {
+       "key": "B",
+       "text": "只有攝取與消化"
+      },
+      {
+       "key": "C",
+       "text": "只有吸收與代謝"
+      },
+      {
+       "key": "D",
+       "text": "只有食物的生產與保存"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-01-V2",
+     "type": "fill",
+     "question": "營養學探討人體對營養素的攝取、＿＿、運送、利用與＿＿。",
+     "answer": [
+      [
+       "消化吸收"
+      ],
+      [
+       "排泄"
+      ]
+     ],
+     "difficulty": 2,
+     "partialCredit": true,
+     "decoys": [
+      "合成",
+      "儲存",
+      "發酵",
+      "烹調"
+     ],
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-02",
+   "title": "營養素的功能",
+   "source": "講義 001/8",
+   "variants": [
+    {
+     "id": "K1-02-V1",
+     "type": "fill",
+     "question": "營養素的四大功能：提供＿＿、供應生長發育所需、建造修補＿＿、調節＿＿。",
+     "answer": [
+      [
+       "能量"
+      ],
+      [
+       "組織"
+      ],
+      [
+       "生理機能"
+      ]
+     ],
+     "difficulty": 2,
+     "partialCredit": true,
+     "decoys": [
+      "熱量密度",
+      "細胞膜",
+      "免疫力",
+      "水分"
+     ],
+     "origin": "generated"
+    },
+    {
+     "id": "K1-02-V2",
+     "type": "multi",
+     "question": "下列哪些屬於營養素的功能？",
+     "options": [
+      {
+       "key": "A",
+       "text": "提供能量"
+      },
+      {
+       "key": "B",
+       "text": "建造修補組織"
+      },
+      {
+       "key": "C",
+       "text": "調節生理機能"
+      },
+      {
+       "key": "D",
+       "text": "供應生長、發育所需"
+      },
+      {
+       "key": "E",
+       "text": "增加食物風味"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-03",
+   "title": "六大營養素",
+   "source": "講義 001/12",
+   "variants": [
+    {
+     "id": "K1-03-V1",
+     "type": "fill",
+     "question": "人體所需的六大營養素：碳水化合物、＿＿、＿＿、維生素、＿＿、水。",
+     "answer": [
+      [
+       "蛋白質"
+      ],
+      [
+       "脂肪",
+       "脂質"
+      ],
+      [
+       "礦物質"
+      ]
+     ],
+     "difficulty": 1,
+     "partialCredit": true,
+     "unordered": true,
+     "decoys": [
+      "膳食纖維",
+      "植化素",
+      "酒精",
+      "動化素"
+     ],
+     "origin": "generated"
+    },
+    {
+     "id": "K1-03-V2",
+     "type": "multi",
+     "question": "下列哪些屬於六大營養素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "水"
+      },
+      {
+       "key": "B",
+       "text": "膳食纖維"
+      },
+      {
+       "key": "C",
+       "text": "礦物質"
+      },
+      {
+       "key": "D",
+       "text": "植化素"
+      },
+      {
+       "key": "E",
+       "text": "維生素"
+      }
+     ],
+     "answer": [
+      "A",
+      "C",
+      "E"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "explanation": "膳食纖維、植化素是營養素以外的營養（化學）物質",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-04",
+   "title": "六大類食物",
+   "source": "講義 001/10",
+   "variants": [
+    {
+     "id": "K1-04-V1",
+     "type": "fill",
+     "question": "六大類食物：全穀雜糧類、豆魚蛋肉類、蔬菜類、水果類、＿＿類、＿＿類。",
+     "answer": [
+      [
+       "乳品"
+      ],
+      [
+       "油脂與堅果種子"
+      ]
+     ],
+     "difficulty": 1,
+     "partialCredit": true,
+     "unordered": true,
+     "decoys": [
+      "甜點零食",
+      "飲料",
+      "菇類",
+      "調味料"
+     ],
+     "origin": "generated"
+    },
+    {
+     "id": "K1-04-V2",
+     "type": "multi",
+     "question": "下列哪些是六大類食物的分類名稱？",
+     "options": [
+      {
+       "key": "A",
+       "text": "全穀雜糧類"
+      },
+      {
+       "key": "B",
+       "text": "豆魚蛋肉類"
+      },
+      {
+       "key": "C",
+       "text": "乳品類"
+      },
+      {
+       "key": "D",
+       "text": "甜點零食類"
+      },
+      {
+       "key": "E",
+       "text": "蔬菜類"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-04-V3",
+     "type": "single",
+     "question": "酪梨屬於六大類食物中的哪一類？",
+     "options": [
+      {
+       "key": "A",
+       "text": "水果類"
+      },
+      {
+       "key": "B",
+       "text": "蔬菜類"
+      },
+      {
+       "key": "C",
+       "text": "油脂與堅果種子類"
+      },
+      {
+       "key": "D",
+       "text": "全穀雜糧類"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-05",
+   "title": "巨量／微量／產能營養素",
+   "source": "講義 001/13–14, 29–30",
+   "variants": [
+    {
+     "id": "K1-05-V1",
+     "type": "single",
+     "question": "下列何者屬於產能營養素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素"
+      },
+      {
+       "key": "B",
+       "text": "礦物質"
+      },
+      {
+       "key": "C",
+       "text": "蛋白質"
+      },
+      {
+       "key": "D",
+       "text": "水"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-05-V2",
+     "type": "multi",
+     "question": "下列哪些屬於「產能營養素」？",
+     "options": [
+      {
+       "key": "A",
+       "text": "碳水化合物"
+      },
+      {
+       "key": "B",
+       "text": "蛋白質"
+      },
+      {
+       "key": "C",
+       "text": "脂肪"
+      },
+      {
+       "key": "D",
+       "text": "維生素"
+      },
+      {
+       "key": "E",
+       "text": "酒精"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "explanation": "酒精雖提供熱量（7 大卡/克），但不是營養素",
+     "origin": "generated"
+    },
+    {
+     "id": "K1-05-V3",
+     "type": "single",
+     "question": "下列何者屬於微量營養素（micronutrients）？",
+     "options": [
+      {
+       "key": "A",
+       "text": "脂質"
+      },
+      {
+       "key": "B",
+       "text": "蛋白質"
+      },
+      {
+       "key": "C",
+       "text": "礦物質"
+      },
+      {
+       "key": "D",
+       "text": "碳水化合物"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-05-V4",
+     "type": "multi",
+     "question": "下列哪些屬於微量營養素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素"
+      },
+      {
+       "key": "B",
+       "text": "礦物質"
+      },
+      {
+       "key": "C",
+       "text": "水"
+      },
+      {
+       "key": "D",
+       "text": "脂質"
+      }
+     ],
+     "answer": [
+      "A",
+      "B"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "explanation": "水在六大營養素中獨立一類",
+     "origin": "generated",
+     "optionCount": 4
+    }
+   ]
+  },
+  {
+   "id": "K1-06",
+   "title": "必需與非必需營養素",
+   "source": "講義 001/16–17",
+   "variants": [
+    {
+     "id": "K1-06-V1",
+     "type": "single",
+     "question": "人體可利用代謝產物自行合成、不一定要從食物取得的營養素稱為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "必需營養素"
+      },
+      {
+       "key": "B",
+       "text": "非必需營養素"
+      },
+      {
+       "key": "C",
+       "text": "植化素"
+      },
+      {
+       "key": "D",
+       "text": "動化素"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-06-V2",
+     "type": "single",
+     "question": "關於必需營養素（essential nutrients）的敘述，何者正確？",
+     "options": [
+      {
+       "key": "A",
+       "text": "人體可大量自行合成"
+      },
+      {
+       "key": "B",
+       "text": "缺乏時，在造成永久傷害前補充即可恢復正常生物功能"
+      },
+      {
+       "key": "C",
+       "text": "只包含維生素"
+      },
+      {
+       "key": "D",
+       "text": "植化素屬於必需營養素"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-07",
+   "title": "維生素 C 與壞血病",
+   "source": "講義 001/18",
+   "variants": [
+    {
+     "id": "K1-07-V1",
+     "type": "single",
+     "question": "人長時間不吃含維生素 C 的蔬果會得到哪種疾病？",
+     "options": [
+      {
+       "key": "A",
+       "text": "腳氣病"
+      },
+      {
+       "key": "B",
+       "text": "壞血病"
+      },
+      {
+       "key": "C",
+       "text": "夜盲症"
+      },
+      {
+       "key": "D",
+       "text": "佝僂病"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-07-V2",
+     "type": "single",
+     "question": "長期不吃蔬果導致壞血病，是因為缺乏哪一種必需營養素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素 A"
+      },
+      {
+       "key": "B",
+       "text": "維生素 C"
+      },
+      {
+       "key": "C",
+       "text": "維生素 D"
+      },
+      {
+       "key": "D",
+       "text": "鐵"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-09",
+   "title": "必需營養素的例子",
+   "source": "講義 001/21",
+   "variants": [
+    {
+     "id": "K1-09-V1",
+     "type": "single",
+     "question": "下列何者屬於必需脂肪酸？",
+     "options": [
+      {
+       "key": "A",
+       "text": "油酸"
+      },
+      {
+       "key": "B",
+       "text": "亞麻油酸"
+      },
+      {
+       "key": "C",
+       "text": "棕櫚酸"
+      },
+      {
+       "key": "D",
+       "text": "硬脂酸"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-09-V2",
+     "type": "multi",
+     "question": "講義中列為必需營養素例子的有哪些？",
+     "options": [
+      {
+       "key": "A",
+       "text": "亞麻油酸"
+      },
+      {
+       "key": "B",
+       "text": "α-次亞麻油酸"
+      },
+      {
+       "key": "C",
+       "text": "維生素 C"
+      },
+      {
+       "key": "D",
+       "text": "油酸"
+      },
+      {
+       "key": "E",
+       "text": "膽固醇"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "explanation": "另有維生素 B 群；油酸、膽固醇人體可合成",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-10",
+   "title": "各營養素的功能",
+   "source": "",
+   "variants": [
+    {
+     "id": "K1-10-V1",
+     "type": "single",
+     "question": "依功能分類，哪一種營養素具有「幫助脂溶性維生素吸收」的功能？",
+     "options": [
+      {
+       "key": "A",
+       "text": "碳水化合物"
+      },
+      {
+       "key": "B",
+       "text": "蛋白質"
+      },
+      {
+       "key": "C",
+       "text": "脂肪"
+      },
+      {
+       "key": "D",
+       "text": "水"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-10-V2",
+     "type": "single",
+     "question": "依功能分類，同時具有「提供能量、建構身體組織、調節生理機能、修補」功能的是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "碳水化合物"
+      },
+      {
+       "key": "B",
+       "text": "蛋白質"
+      },
+      {
+       "key": "C",
+       "text": "維生素"
+      },
+      {
+       "key": "D",
+       "text": "礦物質"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-10-V3",
+     "type": "single",
+     "question": "依功能分類，維生素的功能為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "提供能量"
+      },
+      {
+       "key": "B",
+       "text": "建構身體組織"
+      },
+      {
+       "key": "C",
+       "text": "調節生理機能"
+      },
+      {
+       "key": "D",
+       "text": "幫助脂溶性維生素吸收"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-10-V4",
+     "type": "multi",
+     "question": "依功能分類，下列哪些營養素具有「提供能量」的功能？",
+     "options": [
+      {
+       "key": "A",
+       "text": "碳水化合物"
+      },
+      {
+       "key": "B",
+       "text": "蛋白質"
+      },
+      {
+       "key": "C",
+       "text": "脂肪"
+      },
+      {
+       "key": "D",
+       "text": "礦物質"
+      },
+      {
+       "key": "E",
+       "text": "維生素"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "explanation": "礦物質＝建構身體組織＋調節生理機能；維生素、水＝調節生理機能",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-11",
+   "title": "熱量單位",
+   "source": "講義 001/26",
+   "variants": [
+    {
+     "id": "K1-11-V1",
+     "type": "fill",
+     "question": "1 大卡（Cal）＝ 1 千卡（kcal）＝ ＿＿ 卡。",
+     "answer": [
+      [
+       "1000"
+      ]
+     ],
+     "difficulty": 1,
+     "partialCredit": false,
+     "decoys": [
+      "100",
+      "10000",
+      "4.18"
+     ],
+     "origin": "generated"
+    },
+    {
+     "id": "K1-11-V2",
+     "type": "single",
+     "question": "1 大卡（Cal）等於下列何者？",
+     "options": [
+      {
+       "key": "A",
+       "text": "1 卡"
+      },
+      {
+       "key": "B",
+       "text": "10 卡"
+      },
+      {
+       "key": "C",
+       "text": "1 千卡（kcal）"
+      },
+      {
+       "key": "D",
+       "text": "1 百萬卡"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-12",
+   "title": "每公克熱量",
+   "source": "講義 001/26–28",
+   "variants": [
+    {
+     "id": "K1-12-V1",
+     "type": "fill",
+     "question": "每公克可產生的熱量：碳水化合物 ＿＿ 大卡、脂肪 ＿＿ 大卡、蛋白質 ＿＿ 大卡、酒精 ＿＿ 大卡。",
+     "answer": [
+      [
+       "4"
+      ],
+      [
+       "9"
+      ],
+      [
+       "4"
+      ],
+      [
+       "7"
+      ]
+     ],
+     "difficulty": 1,
+     "partialCredit": true,
+     "decoys": [
+      "2",
+      "5",
+      "6",
+      "12"
+     ],
+     "origin": "original"
+    },
+    {
+     "id": "K1-12-V2",
+     "type": "single",
+     "question": "每公克提供熱量的大小順序，何者正確？",
+     "options": [
+      {
+       "key": "A",
+       "text": "脂肪 ＞ 酒精 ＞ 碳水化合物 ＝ 蛋白質"
+      },
+      {
+       "key": "B",
+       "text": "酒精 ＞ 脂肪 ＞ 蛋白質 ＞ 碳水化合物"
+      },
+      {
+       "key": "C",
+       "text": "脂肪 ＞ 碳水化合物 ＞ 酒精 ＞ 蛋白質"
+      },
+      {
+       "key": "D",
+       "text": "碳水化合物 ＝ 脂肪 ＞ 酒精 ＞ 蛋白質"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-12-V3",
+     "type": "calc",
+     "question": "某食物含碳水化合物 20 公克、蛋白質 10 公克、脂肪 5 公克，總熱量為 ＿＿ 大卡。",
+     "answer": [
+      [
+       "165"
+      ]
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-12-V4",
+     "type": "calc",
+     "question": "一罐酒含酒精 14 公克，酒精提供的熱量為 ＿＿ 大卡。",
+     "answer": [
+      [
+       "98"
+      ]
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-13",
+   "title": "維生素分類",
+   "source": "",
+   "variants": [
+    {
+     "id": "K1-13-V1",
+     "type": "fill",
+     "question": "水溶性維生素：維生素 ＿＿ 和 B 群；脂溶性維生素：維生素 ＿＿、＿＿、＿＿、＿＿。",
+     "answer": [
+      [
+       "C"
+      ],
+      [
+       "A"
+      ],
+      [
+       "D"
+      ],
+      [
+       "E"
+      ],
+      [
+       "K"
+      ]
+     ],
+     "difficulty": 2,
+     "partialCredit": true,
+     "decoys": [
+      "B1",
+      "B12",
+      "F"
+     ],
+     "origin": "original"
+    },
+    {
+     "id": "K1-13-V2",
+     "type": "multi",
+     "question": "下列哪些屬於脂溶性維生素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素 A"
+      },
+      {
+       "key": "B",
+       "text": "維生素 B1"
+      },
+      {
+       "key": "C",
+       "text": "維生素 D"
+      },
+      {
+       "key": "D",
+       "text": "維生素 E"
+      },
+      {
+       "key": "E",
+       "text": "維生素 K"
+      }
+     ],
+     "answer": [
+      "A",
+      "C",
+      "D",
+      "E"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-13-V3",
+     "type": "single",
+     "question": "下列何者屬於水溶性維生素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素 A"
+      },
+      {
+       "key": "B",
+       "text": "維生素 C"
+      },
+      {
+       "key": "C",
+       "text": "維生素 D"
+      },
+      {
+       "key": "D",
+       "text": "維生素 K"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-14",
+   "title": "礦物質分類",
+   "source": "",
+   "variants": [
+    {
+     "id": "K1-14-V1",
+     "type": "single",
+     "question": "下列何者屬於微量礦物質？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鈣"
+      },
+      {
+       "key": "B",
+       "text": "鉀"
+      },
+      {
+       "key": "C",
+       "text": "鐵"
+      },
+      {
+       "key": "D",
+       "text": "氯"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-14-V2",
+     "type": "multi",
+     "question": "下列哪些屬於巨量礦物質（每天攝取量達幾克）？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鈣"
+      },
+      {
+       "key": "B",
+       "text": "鎂"
+      },
+      {
+       "key": "C",
+       "text": "鐵"
+      },
+      {
+       "key": "D",
+       "text": "鈉"
+      },
+      {
+       "key": "E",
+       "text": "磷"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "D",
+      "E"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "explanation": "巨量礦物質＝鈣、鎂、鈉、鉀、磷、硫、氯",
+     "origin": "generated"
+    },
+    {
+     "id": "K1-14-V3",
+     "type": "single",
+     "question": "微量礦物質的每日攝取量範圍大約是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "幾公斤"
+      },
+      {
+       "key": "B",
+       "text": "幾克"
+      },
+      {
+       "key": "C",
+       "text": "微克到毫克"
+      },
+      {
+       "key": "D",
+       "text": "幾百克"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-15",
+   "title": "營養素以外的成分",
+   "source": "講義 001/31",
+   "variants": [
+    {
+     "id": "K1-15-V1",
+     "type": "single",
+     "question": "下列何者屬於食物中「營養素以外」的重要營養（化學）物質？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素 C"
+      },
+      {
+       "key": "B",
+       "text": "植化素"
+      },
+      {
+       "key": "C",
+       "text": "鈣"
+      },
+      {
+       "key": "D",
+       "text": "蛋白質"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-15-V2",
+     "type": "multi",
+     "question": "下列哪些屬於食物中營養素以外的成分？",
+     "options": [
+      {
+       "key": "A",
+       "text": "植化素"
+      },
+      {
+       "key": "B",
+       "text": "膳食纖維"
+      },
+      {
+       "key": "C",
+       "text": "動化素"
+      },
+      {
+       "key": "D",
+       "text": "維生素"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    }
+   ]
+  },
+  {
+   "id": "K1-16",
+   "title": "植化素的性質與攝取",
+   "source": "講義 001/32–38",
+   "variants": [
+    {
+     "id": "K1-16-V1",
+     "type": "single",
+     "question": "關於植化素（phytochemicals）的敘述，何者正確？",
+     "options": [
+      {
+       "key": "A",
+       "text": "屬於必需營養素"
+      },
+      {
+       "key": "B",
+       "text": "人體可自行合成"
+      },
+      {
+       "key": "C",
+       "text": "屬「非必要性營養素」，但人體無法製造，須從食物攝取"
+      },
+      {
+       "key": "D",
+       "text": "主要來自動物性食物"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-16-V2",
+     "type": "single",
+     "question": "如何攝取足量的植化素達到保健效果？",
+     "options": [
+      {
+       "key": "A",
+       "text": "多吃紅肉與乳製品"
+      },
+      {
+       "key": "B",
+       "text": "飲食應富含水果、蔬菜、豆類與全穀類"
+      },
+      {
+       "key": "C",
+       "text": "多吃精緻澱粉"
+      },
+      {
+       "key": "D",
+       "text": "服用綜合維生素即可"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "original"
+    },
+    {
+     "id": "K1-16-V3",
+     "type": "single",
+     "question": "植化素對抗自由基造成的細胞受損與老化，主要扮演哪一種角色？",
+     "options": [
+      {
+       "key": "A",
+       "text": "氧化劑"
+      },
+      {
+       "key": "B",
+       "text": "抗氧化物"
+      },
+      {
+       "key": "C",
+       "text": "酵素"
+      },
+      {
+       "key": "D",
+       "text": "激素"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-17",
+   "title": "彩色蔬果與植化素",
+   "source": "講義 001/32, 35",
+   "variants": [
+    {
+     "id": "K1-17-V1",
+     "type": "single",
+     "question": "番茄呈現紅色，主要來自哪一種植化素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "茄紅素"
+      },
+      {
+       "key": "B",
+       "text": "花青素"
+      },
+      {
+       "key": "C",
+       "text": "蒜素"
+      },
+      {
+       "key": "D",
+       "text": "葉綠素"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-17-V2",
+     "type": "single",
+     "question": "葡萄、茄子等紫黑色蔬果的代表性植化素是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "茄紅素"
+      },
+      {
+       "key": "B",
+       "text": "花青素"
+      },
+      {
+       "key": "C",
+       "text": "胡蘿蔔素"
+      },
+      {
+       "key": "D",
+       "text": "蒜素"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-17-V3",
+     "type": "single",
+     "question": "依「彩色蔬果的力量」表，大蒜、洋蔥、菇類等白色蔬果的代表性植化素是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "吲哚"
+      },
+      {
+       "key": "B",
+       "text": "葉黃素"
+      },
+      {
+       "key": "C",
+       "text": "茄紅素"
+      },
+      {
+       "key": "D",
+       "text": "花青素"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "explanation": "白色蔬果代表性植化素＝吲哚、木酚素、楊梅素（另一張投影片提到大蒜含蒜素，兩張說法不同，以表格為準）",
+     "origin": "generated"
+    },
+    {
+     "id": "K1-17-V4",
+     "type": "multi",
+     "question": "下列哪些是黃橙色蔬果（南瓜、玉米、胡蘿蔔）的代表性植化素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "胡蘿蔔素"
+      },
+      {
+       "key": "B",
+       "text": "葉黃素"
+      },
+      {
+       "key": "C",
+       "text": "玉米黃素"
+      },
+      {
+       "key": "D",
+       "text": "花青素"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    }
+   ]
+  },
+  {
+   "id": "K1-18",
+   "title": "膳食纖維",
+   "source": "講義 001/39–40",
+   "variants": [
+    {
+     "id": "K1-18-V1",
+     "type": "fill",
+     "question": "膳食纖維可分成 ＿＿ 纖維與 ＿＿ 纖維。",
+     "answer": [
+      [
+       "水溶性",
+       "soluble"
+      ],
+      [
+       "非水溶性",
+       "insoluble"
+      ]
+     ],
+     "difficulty": 1,
+     "partialCredit": true,
+     "unordered": true,
+     "decoys": [
+      "脂溶性",
+      "可發酵性",
+      "難消化性"
+     ],
+     "origin": "original"
+    },
+    {
+     "id": "K1-18-V2",
+     "type": "single",
+     "question": "下列何者是膳食纖維的功能？",
+     "options": [
+      {
+       "key": "A",
+       "text": "提高血膽固醇"
+      },
+      {
+       "key": "B",
+       "text": "加快身體吸收糖分的速度"
+      },
+      {
+       "key": "C",
+       "text": "降低腸道與食糜中毒素的接觸時間"
+      },
+      {
+       "key": "D",
+       "text": "提供大量熱量"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-18-V3",
+     "type": "multi",
+     "question": "下列哪些是膳食纖維的功能？",
+     "options": [
+      {
+       "key": "A",
+       "text": "增加飽食感"
+      },
+      {
+       "key": "B",
+       "text": "減緩消化速度、降低糖分吸收速度"
+      },
+      {
+       "key": "C",
+       "text": "降低血膽固醇"
+      },
+      {
+       "key": "D",
+       "text": "不同種類的膳食纖維可養成腸內不同菌種"
+      },
+      {
+       "key": "E",
+       "text": "加快胃排空"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-19",
+   "title": "動化素",
+   "source": "講義 001/41",
+   "variants": [
+    {
+     "id": "K1-19-V1",
+     "type": "single",
+     "question": "下列何者屬於動化素（zoochemicals）？",
+     "options": [
+      {
+       "key": "A",
+       "text": "茄紅素"
+      },
+      {
+       "key": "B",
+       "text": "花青素"
+      },
+      {
+       "key": "C",
+       "text": "鞘磷脂"
+      },
+      {
+       "key": "D",
+       "text": "蒜素"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-19-V2",
+     "type": "multi",
+     "question": "下列哪些屬於動化素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "類固醇"
+      },
+      {
+       "key": "B",
+       "text": "鞘磷脂"
+      },
+      {
+       "key": "C",
+       "text": "共軛亞麻油酸"
+      },
+      {
+       "key": "D",
+       "text": "茄紅素"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    },
+    {
+     "id": "K1-19-V3",
+     "type": "single",
+     "question": "鞘磷脂與共軛亞麻油酸主要來自哪些食物？",
+     "options": [
+      {
+       "key": "A",
+       "text": "蔬菜和水果"
+      },
+      {
+       "key": "B",
+       "text": "肉類和乳製品"
+      },
+      {
+       "key": "C",
+       "text": "全穀類"
+      },
+      {
+       "key": "D",
+       "text": "藻類"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-20",
+   "title": "葉酸與同胱胺酸",
+   "source": "講義 001/42",
+   "variants": [
+    {
+     "id": "K1-20-V1",
+     "type": "single",
+     "question": "協助細胞內同胱胺酸（homocysteine）代謝順暢的營養素是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鐵"
+      },
+      {
+       "key": "B",
+       "text": "葉酸"
+      },
+      {
+       "key": "C",
+       "text": "維生素 C"
+      },
+      {
+       "key": "D",
+       "text": "鈣"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-20-V2",
+     "type": "single",
+     "question": "葉酸不足時，細胞內哪種物質無法順利代謝而堆積，增加氧化傷害？",
+     "options": [
+      {
+       "key": "A",
+       "text": "尿酸"
+      },
+      {
+       "key": "B",
+       "text": "同胱胺酸"
+      },
+      {
+       "key": "C",
+       "text": "膽固醇"
+      },
+      {
+       "key": "D",
+       "text": "乳酸"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-20-V3",
+     "type": "single",
+     "question": "血液中高濃度的同胱胺酸會引致哪一類疾病？",
+     "options": [
+      {
+       "key": "A",
+       "text": "心血管疾病"
+      },
+      {
+       "key": "B",
+       "text": "壞血病"
+      },
+      {
+       "key": "C",
+       "text": "骨質軟化症"
+      },
+      {
+       "key": "D",
+       "text": "夜盲症"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-21",
+   "title": "鐵",
+   "source": "講義 001/43",
+   "variants": [
+    {
+     "id": "K1-21-V1",
+     "type": "single",
+     "question": "關於細胞內的鐵，下列敘述何者正確？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鐵越多越好，不會造成傷害"
+      },
+      {
+       "key": "B",
+       "text": "產生能量的代謝反應不需要鐵"
+      },
+      {
+       "key": "C",
+       "text": "缺鐵時細胞無法產生足夠的能量"
+      },
+      {
+       "key": "D",
+       "text": "鐵過多會使細胞能量產生增加，對身體有益"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-21-V2",
+     "type": "single",
+     "question": "細胞內有過多的鐵時，會引發什麼反應而傷害重要成分？",
+     "options": [
+      {
+       "key": "A",
+       "text": "還原反應"
+      },
+      {
+       "key": "B",
+       "text": "氧化反應"
+      },
+      {
+       "key": "C",
+       "text": "水解反應"
+      },
+      {
+       "key": "D",
+       "text": "中和反應"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-21-V3",
+     "type": "multi",
+     "question": "細胞內鐵過多、損壞持續擴大時，可能傷害哪些器官的功能？",
+     "options": [
+      {
+       "key": "A",
+       "text": "肝臟"
+      },
+      {
+       "key": "B",
+       "text": "胰臟"
+      },
+      {
+       "key": "C",
+       "text": "心臟"
+      },
+      {
+       "key": "D",
+       "text": "皮膚"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    }
+   ]
+  },
+  {
+   "id": "K1-22",
+   "title": "營養不良與邊緣性缺乏",
+   "source": "講義 001/45, 48",
+   "variants": [
+    {
+     "id": "K1-22-V1",
+     "type": "single",
+     "question": "營養不良（malnutrition）的定義是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "只有營養素攝取不足"
+      },
+      {
+       "key": "B",
+       "text": "只有營養素攝取過多"
+      },
+      {
+       "key": "C",
+       "text": "營養素攝取不足或過多"
+      },
+      {
+       "key": "D",
+       "text": "熱量攝取過多"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-22-V2",
+     "type": "fill",
+     "question": "攝取量低於最佳範圍、缺乏危險升高但尚未出現臨床症狀、不易診斷的階段，稱為「＿＿」（marginal deficiency）。",
+     "answer": [
+      [
+       "邊緣性缺乏"
+      ]
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "decoys": [
+      "嚴重缺乏",
+      "邊緣性毒性",
+      "營養不良"
+     ],
+     "origin": "original"
+    },
+    {
+     "id": "K1-22-V3",
+     "type": "single",
+     "question": "「邊緣性缺乏」階段的特徵是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "已出現明顯臨床症狀"
+      },
+      {
+       "key": "B",
+       "text": "缺乏危險升高，但尚未發生臨床症狀，不容易診斷與警覺"
+      },
+      {
+       "key": "C",
+       "text": "攝取量超過最佳範圍"
+      },
+      {
+       "key": "D",
+       "text": "已造成永久性傷害"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-23",
+   "title": "維生素 D 缺乏與過量",
+   "source": "講義 001/46",
+   "variants": [
+    {
+     "id": "K1-23-V1",
+     "type": "single",
+     "question": "維生素 D 缺乏會造成？",
+     "options": [
+      {
+       "key": "A",
+       "text": "壞血病"
+      },
+      {
+       "key": "B",
+       "text": "骨質軟化症"
+      },
+      {
+       "key": "C",
+       "text": "軟組織鈣化"
+      },
+      {
+       "key": "D",
+       "text": "腳氣病"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-23-V2",
+     "type": "single",
+     "question": "維生素 D 攝取過量可能造成？",
+     "options": [
+      {
+       "key": "A",
+       "text": "夜盲症"
+      },
+      {
+       "key": "B",
+       "text": "骨質軟化症"
+      },
+      {
+       "key": "C",
+       "text": "軟組織鈣化，導致功能喪失"
+      },
+      {
+       "key": "D",
+       "text": "貧血"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-24",
+   "title": "維生素 A 缺乏的進程",
+   "source": "講義 001/47",
+   "variants": [
+    {
+     "id": "K1-24-V1",
+     "type": "single",
+     "question": "維生素 A 缺乏的進程，下列順序何者正確？",
+     "options": [
+      {
+       "key": "A",
+       "text": "肝臟儲存量↓ → 血液含量↓ → 暗適應能力↓ → 眼睛外圍乾燥、易感染 → 失明"
+      },
+      {
+       "key": "B",
+       "text": "血液含量↓ → 失明 → 肝臟儲存量↓ → 暗適應能力↓"
+      },
+      {
+       "key": "C",
+       "text": "暗適應能力↓ → 肝臟儲存量↓ → 失明 → 血液含量↓"
+      },
+      {
+       "key": "D",
+       "text": "失明 → 眼睛乾燥 → 血液含量↓ → 肝臟儲存量↓"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-24-V2",
+     "type": "single",
+     "question": "維生素 A 缺乏時，最先下降的是儲存在哪個器官的維生素 A 量？",
+     "options": [
+      {
+       "key": "A",
+       "text": "腎臟"
+      },
+      {
+       "key": "B",
+       "text": "肝臟"
+      },
+      {
+       "key": "C",
+       "text": "骨骼"
+      },
+      {
+       "key": "D",
+       "text": "脂肪組織"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-24-V3",
+     "type": "single",
+     "question": "維生素 A 缺乏、視網膜細胞功能受損時，最早表現的症狀是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "對暗適應能力下降"
+      },
+      {
+       "key": "B",
+       "text": "骨質軟化"
+      },
+      {
+       "key": "C",
+       "text": "牙齦出血"
+      },
+      {
+       "key": "D",
+       "text": "軟組織鈣化"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-25",
+   "title": "營養素缺乏的多元性",
+   "source": "講義 001/50",
+   "variants": [
+    {
+     "id": "K1-25-V1",
+     "type": "single",
+     "question": "長期採蛋白質缺乏的飲食，除了蛋白質，還容易同時缺乏哪些營養素？",
+     "options": [
+      {
+       "key": "A",
+       "text": "維生素 C、鈉、鉀"
+      },
+      {
+       "key": "B",
+       "text": "維生素 B12、鐵、鋅"
+      },
+      {
+       "key": "C",
+       "text": "維生素 A、D、E"
+      },
+      {
+       "key": "D",
+       "text": "碘、氟、硒"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-25-V2",
+     "type": "multi",
+     "question": "蛋白質缺乏的飲食，會同時降低哪些營養素的攝取？",
+     "options": [
+      {
+       "key": "A",
+       "text": "蛋白質"
+      },
+      {
+       "key": "B",
+       "text": "維生素 B12"
+      },
+      {
+       "key": "C",
+       "text": "鐵"
+      },
+      {
+       "key": "D",
+       "text": "鋅"
+      },
+      {
+       "key": "E",
+       "text": "維生素 C"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "difficulty": 4,
+     "partialCredit": false,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-26",
+   "title": "營養缺乏高風險族群",
+   "source": "講義 001/51",
+   "variants": [
+    {
+     "id": "K1-26-V1",
+     "type": "single",
+     "question": "下列何者屬於營養缺乏率較高的族群？",
+     "options": [
+      {
+       "key": "A",
+       "text": "健康的成年男性"
+      },
+      {
+       "key": "B",
+       "text": "懷孕和哺乳的婦女"
+      },
+      {
+       "key": "C",
+       "text": "規律運動的上班族"
+      },
+      {
+       "key": "D",
+       "text": "飲食均衡的大學生"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-26-V2",
+     "type": "multi",
+     "question": "下列哪些屬於營養缺乏率較高的族群？",
+     "options": [
+      {
+       "key": "A",
+       "text": "嬰兒"
+      },
+      {
+       "key": "B",
+       "text": "成長中的青少年"
+      },
+      {
+       "key": "C",
+       "text": "老人"
+      },
+      {
+       "key": "D",
+       "text": "病人"
+      },
+      {
+       "key": "E",
+       "text": "健康的成年男性"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-27",
+   "title": "食物多樣化",
+   "source": "講義 001/52",
+   "variants": [
+    {
+     "id": "K1-27-V1",
+     "type": "single",
+     "question": "各類食物所含營養素不同，日常膳食要營養完備，選用食物的原則是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "單一化"
+      },
+      {
+       "key": "B",
+       "text": "多樣化"
+      },
+      {
+       "key": "C",
+       "text": "精緻化"
+      },
+      {
+       "key": "D",
+       "text": "只吃蔬果"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-28",
+   "title": "三少與粗食",
+   "source": "講義 002/3, 6",
+   "variants": [
+    {
+     "id": "K1-28-V1",
+     "type": "single",
+     "question": "講義提出的「三少」飲食原則是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "少油、少鹽、少糖"
+      },
+      {
+       "key": "B",
+       "text": "少肉、少蛋、少奶"
+      },
+      {
+       "key": "C",
+       "text": "少水、少鹽、少油"
+      },
+      {
+       "key": "D",
+       "text": "少醣、少蛋白、少纖維"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-28-V2",
+     "type": "multi",
+     "question": "下列哪些符合講義的飲食建議？",
+     "options": [
+      {
+       "key": "A",
+       "text": "少油"
+      },
+      {
+       "key": "B",
+       "text": "少鹽"
+      },
+      {
+       "key": "C",
+       "text": "少糖"
+      },
+      {
+       "key": "D",
+       "text": "粗食、非精緻"
+      },
+      {
+       "key": "E",
+       "text": "少吃膳食纖維"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-29",
+   "title": "營養素的劑量與生物效應圖",
+   "source": "講義 002/9–10",
+   "variants": [
+    {
+     "id": "K1-29-V1",
+     "type": "single",
+     "question": "依劑量與生物效應圖，攝取量由低到高的順序為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "嚴重缺乏 → 邊緣性缺乏 → 最適攝取量 → 邊緣性毒性 → 嚴重毒性"
+      },
+      {
+       "key": "B",
+       "text": "邊緣性缺乏 → 嚴重缺乏 → 最適攝取量 → 嚴重毒性 → 邊緣性毒性"
+      },
+      {
+       "key": "C",
+       "text": "最適攝取量 → 邊緣性缺乏 → 嚴重缺乏 → 邊緣性毒性 → 嚴重毒性"
+      },
+      {
+       "key": "D",
+       "text": "嚴重缺乏 → 最適攝取量 → 邊緣性缺乏 → 邊緣性毒性 → 嚴重毒性"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-29-V2",
+     "type": "single",
+     "question": "劑量與生物效應圖中，介於「最適攝取量」與「嚴重毒性」之間的區域稱為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "邊緣性缺乏"
+      },
+      {
+       "key": "B",
+       "text": "邊緣性毒性"
+      },
+      {
+       "key": "C",
+       "text": "嚴重缺乏"
+      },
+      {
+       "key": "D",
+       "text": "上限攝取量"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-29-V3",
+     "type": "single",
+     "question": "劑量與生物效應圖中，介於「嚴重缺乏」與「最適攝取量」之間的區域稱為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "邊緣性缺乏"
+      },
+      {
+       "key": "B",
+       "text": "邊緣性毒性"
+      },
+      {
+       "key": "C",
+       "text": "平均需要量"
+      },
+      {
+       "key": "D",
+       "text": "足夠攝取量"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-30",
+   "title": "營養標示的目的",
+   "source": "講義 002/11",
+   "variants": [
+    {
+     "id": "K1-30-V1",
+     "type": "single",
+     "question": "下列何者是營養標示的目的？",
+     "options": [
+      {
+       "key": "A",
+       "text": "證明該食品可治療疾病"
+      },
+      {
+       "key": "B",
+       "text": "幫助個人控制熱量、脂肪、糖、鈉的攝取量"
+      },
+      {
+       "key": "C",
+       "text": "標示食品的售價"
+      },
+      {
+       "key": "D",
+       "text": "標示食品的產地"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-30-V2",
+     "type": "multi",
+     "question": "下列哪些是營養標示的目的？",
+     "options": [
+      {
+       "key": "A",
+       "text": "了解自己將要吃下什麼"
+      },
+      {
+       "key": "B",
+       "text": "幫助個人規劃均衡飲食，預防疾病"
+      },
+      {
+       "key": "C",
+       "text": "選購適合個人疾病控制（如糖尿病、高血壓）的食品"
+      },
+      {
+       "key": "D",
+       "text": "證明該食品可治療疾病"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    }
+   ]
+  },
+  {
+   "id": "K1-31",
+   "title": "營養標示的內容",
+   "source": "講義 002/12–13",
+   "variants": [
+    {
+     "id": "K1-31-V1",
+     "type": "multi",
+     "question": "未做任何營養宣稱時，營養標示必須標出哪些內容？",
+     "options": [
+      {
+       "key": "A",
+       "text": "熱量"
+      },
+      {
+       "key": "B",
+       "text": "蛋白質"
+      },
+      {
+       "key": "C",
+       "text": "脂肪"
+      },
+      {
+       "key": "D",
+       "text": "碳水化合物"
+      },
+      {
+       "key": "E",
+       "text": "鈉"
+      },
+      {
+       "key": "F",
+       "text": "維生素 C"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 6
+    },
+    {
+     "id": "K1-31-V2",
+     "type": "single",
+     "question": "某產品包裝上宣稱「高鈣」，營養標示中必須另外標示什麼？",
+     "options": [
+      {
+       "key": "A",
+       "text": "鐵含量"
+      },
+      {
+       "key": "B",
+       "text": "鈣含量"
+      },
+      {
+       "key": "C",
+       "text": "維生素 D 含量"
+      },
+      {
+       "key": "D",
+       "text": "不需另外標示"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-31-V3",
+     "type": "single",
+     "question": "下列哪一種食品目前不需要作營養標示？",
+     "options": [
+      {
+       "key": "A",
+       "text": "包裝餅乾"
+      },
+      {
+       "key": "B",
+       "text": "沒有包裝的水果、蔬菜、魚、肉類"
+      },
+      {
+       "key": "C",
+       "text": "瓶裝牛奶"
+      },
+      {
+       "key": "D",
+       "text": "包裝泡麵"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-32",
+   "title": "營養標示計算",
+   "source": "講義 002/15–18",
+   "variants": [
+    {
+     "id": "K1-32-V1",
+     "type": "calc",
+     "question": "A 牌牛奶 960 毫升／瓶，每一份 240 毫升，每份熱量 116 大卡、蛋白質 8 公克。喝完一整瓶共攝取熱量 ＿＿ 大卡、蛋白質 ＿＿ 公克。",
+     "answer": [
+      [
+       "464"
+      ],
+      [
+       "32"
+      ]
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-32-V2",
+     "type": "calc",
+     "question": "C 牌洋芋片 210 公克／包，每一份 30 公克，本包裝含 7 份，每份熱量 172.3 大卡。吃完一整包共攝取 ＿＿ 大卡。",
+     "answer": [
+      [
+       "1206.1"
+      ]
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-32-V3",
+     "type": "calc",
+     "question": "承上，C 牌洋芋片每份脂肪 11.6 公克，吃完一整包共攝取脂肪 ＿＿ 公克。",
+     "answer": [
+      [
+       "81.2"
+      ]
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-32-V4",
+     "type": "calc",
+     "question": "某包裝食品 300 公克，每一份 50 公克，每份鈉 200 毫克。本包裝含 ＿＿ 份，吃完一整包共攝取鈉 ＿＿ 毫克。",
+     "answer": [
+      [
+       "6"
+      ],
+      [
+       "1200"
+      ]
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-33",
+   "title": "熱量密度與空熱量食物",
+   "source": "講義 002/22",
+   "variants": [
+    {
+     "id": "K1-33-V1",
+     "type": "single",
+     "question": "「熱量密度」的定義是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "單位重量下所含營養素多寡"
+      },
+      {
+       "key": "B",
+       "text": "單位重量下所含熱量多寡"
+      },
+      {
+       "key": "C",
+       "text": "營養密度／熱量密度"
+      },
+      {
+       "key": "D",
+       "text": "每日熱量需求"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-33-V2",
+     "type": "single",
+     "question": "食物中只含糖、油脂或酒精提供熱量（如碳酸飲料），稱為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "營養密集食物"
+      },
+      {
+       "key": "B",
+       "text": "空熱量食物"
+      },
+      {
+       "key": "C",
+       "text": "高纖食物"
+      },
+      {
+       "key": "D",
+       "text": "機能性食物"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-33-V3",
+     "type": "single",
+     "question": "下列何者熱量密度最高？",
+     "options": [
+      {
+       "key": "A",
+       "text": "花椰菜"
+      },
+      {
+       "key": "B",
+       "text": "雞蛋"
+      },
+      {
+       "key": "C",
+       "text": "餅乾"
+      },
+      {
+       "key": "D",
+       "text": "小黃瓜"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-34",
+   "title": "營養密度與營養密集食物",
+   "source": "講義 002/23–24",
+   "variants": [
+    {
+     "id": "K1-34-V1",
+     "type": "multi",
+     "question": "營養密度可以用下列哪些單位作為計算基準？",
+     "options": [
+      {
+       "key": "A",
+       "text": "每 100 公克"
+      },
+      {
+       "key": "B",
+       "text": "每 100 大卡"
+      },
+      {
+       "key": "C",
+       "text": "每份"
+      },
+      {
+       "key": "D",
+       "text": "每公升水"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    },
+    {
+     "id": "K1-34-V2",
+     "type": "single",
+     "question": "下列何者較屬於「營養密集食物」？",
+     "options": [
+      {
+       "key": "A",
+       "text": "碳酸飲料"
+      },
+      {
+       "key": "B",
+       "text": "蛋糕"
+      },
+      {
+       "key": "C",
+       "text": "脫脂奶"
+      },
+      {
+       "key": "D",
+       "text": "餅乾"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-34-V3",
+     "type": "multi",
+     "question": "營養密集食物具有哪些特點？",
+     "options": [
+      {
+       "key": "A",
+       "text": "提供大量維生素、礦物質"
+      },
+      {
+       "key": "B",
+       "text": "卡路里相對較少"
+      },
+      {
+       "key": "C",
+       "text": "不添加或幾乎不添加糖、飽和脂肪和鈉"
+      },
+      {
+       "key": "D",
+       "text": "含大量添加糖"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ],
+     "difficulty": 3,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 4
+    }
+   ]
+  },
+  {
+   "id": "K1-35",
+   "title": "營養質量指數 INQ 的意義",
+   "source": "講義 002/25–27",
+   "variants": [
+    {
+     "id": "K1-35-V1",
+     "type": "fill",
+     "question": "營養質量指數 INQ（index of nutrition quality）＝ ＿＿ ／ ＿＿。",
+     "answer": [
+      [
+       "營養密度"
+      ],
+      [
+       "熱量密度"
+      ]
+     ],
+     "difficulty": 2,
+     "partialCredit": true,
+     "decoys": [
+      "RDA",
+      "營養素含量",
+      "能量需求"
+     ],
+     "origin": "generated"
+    },
+    {
+     "id": "K1-35-V2",
+     "type": "single",
+     "question": "某食物葉酸的 INQ＝1，代表？",
+     "options": [
+      {
+       "key": "A",
+       "text": "該食物提供能量與葉酸需求量相等"
+      },
+      {
+       "key": "B",
+       "text": "熱量足夠時葉酸仍不足"
+      },
+      {
+       "key": "C",
+       "text": "該食物為空熱量食物"
+      },
+      {
+       "key": "D",
+       "text": "該食物不含熱量"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-35-V3",
+     "type": "single",
+     "question": "某食物葉酸的 INQ＜1，代表？",
+     "options": [
+      {
+       "key": "A",
+       "text": "該食物提供能量與葉酸需求量相等"
+      },
+      {
+       "key": "B",
+       "text": "熱量足夠時葉酸仍不足；要靠它補足葉酸會造成熱量攝取過高"
+      },
+      {
+       "key": "C",
+       "text": "該食物為空熱量食物"
+      },
+      {
+       "key": "D",
+       "text": "該食物葉酸含量過高"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-35-V4",
+     "type": "single",
+     "question": "某食物葉酸的 INQ＝0，表示？",
+     "options": [
+      {
+       "key": "A",
+       "text": "營養密集食物"
+      },
+      {
+       "key": "B",
+       "text": "空熱量或垃圾食物"
+      },
+      {
+       "key": "C",
+       "text": "能量與葉酸剛好平衡"
+      },
+      {
+       "key": "D",
+       "text": "無熱量食物"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-36",
+   "title": "INQ 計算",
+   "source": "講義 002/28–30",
+   "variants": [
+    {
+     "id": "K1-36-V1",
+     "type": "calc",
+     "question": "女性一天熱量需求 2000 kcal、維生素 B1 需求 1 mg。一塊圓形麵包提供 250 kcal、0.05 mg 維生素 B1。該麵包的維生素 B1 INQ＝＿＿。",
+     "answer": [
+      [
+       "0.4"
+      ]
+     ],
+     "difficulty": 5,
+     "explanation": "(0.05/1) ÷ (250/2000) ＝ 0.05 ÷ 0.125",
+     "origin": "original"
+    },
+    {
+     "id": "K1-36-V2",
+     "type": "single",
+     "question": "承上，吃 8 塊麵包可達一天熱量需求 2000 kcal，維生素 B1 是否滿足一天需求？",
+     "options": [
+      {
+       "key": "A",
+       "text": "可以，剛好 1 mg"
+      },
+      {
+       "key": "B",
+       "text": "不行，只有 0.4 mg，仍需額外補充其他 INQ≧1 的食物"
+      },
+      {
+       "key": "C",
+       "text": "可以，超過 2 mg"
+      },
+      {
+       "key": "D",
+       "text": "不行，完全沒有 B1"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "origin": "original"
+    },
+    {
+     "id": "K1-36-V3",
+     "type": "calc",
+     "question": "一天熱量需求 2000 kcal、鈣需求 1000 mg。一杯優格提供 200 kcal、鈣 250 mg，該優格的鈣 INQ＝＿＿。",
+     "answer": [
+      [
+       "2.5"
+      ]
+     ],
+     "difficulty": 5,
+     "explanation": "(250/1000) ÷ (200/2000) ＝ 0.25 ÷ 0.1",
+     "origin": "generated"
+    },
+    {
+     "id": "K1-36-V4",
+     "type": "single",
+     "question": "一瓶汽水提供 150 kcal，不含任何維生素 C。該汽水的維生素 C INQ 與分類為何？",
+     "options": [
+      {
+       "key": "A",
+       "text": "INQ＝1，營養密集食物"
+      },
+      {
+       "key": "B",
+       "text": "INQ＝0，空熱量食物"
+      },
+      {
+       "key": "C",
+       "text": "INQ＞1，營養密集食物"
+      },
+      {
+       "key": "D",
+       "text": "無法計算"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-37",
+   "title": "飲食與疾病的關係",
+   "source": "講義 002/31",
+   "variants": [
+    {
+     "id": "K1-37-V1",
+     "type": "single",
+     "question": "飲食營養與疾病的關係主要可分為哪兩種？",
+     "options": [
+      {
+       "key": "A",
+       "text": "因果關係、相關性"
+      },
+      {
+       "key": "B",
+       "text": "遺傳、環境"
+      },
+      {
+       "key": "C",
+       "text": "急性、慢性"
+      },
+      {
+       "key": "D",
+       "text": "直接、間接"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-38",
+   "title": "DRI 的名詞",
+   "source": "講義 002/31–34",
+   "variants": [
+    {
+     "id": "K1-38-V1",
+     "type": "single",
+     "question": "足夠攝取量的英文縮寫是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "EAR"
+      },
+      {
+       "key": "B",
+       "text": "RDA"
+      },
+      {
+       "key": "C",
+       "text": "AI"
+      },
+      {
+       "key": "D",
+       "text": "UL"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-38-V2",
+     "type": "single",
+     "question": "EAR（Estimated Average Requirement）的中文名稱是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "建議攝取量"
+      },
+      {
+       "key": "B",
+       "text": "平均需要量"
+      },
+      {
+       "key": "C",
+       "text": "足夠攝取量"
+      },
+      {
+       "key": "D",
+       "text": "上限攝取量"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 2,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-38-V3",
+     "type": "multi",
+     "question": "下列哪些屬於膳食營養素參考攝取量（DRI）的項目？",
+     "options": [
+      {
+       "key": "A",
+       "text": "平均需要量（EAR）"
+      },
+      {
+       "key": "B",
+       "text": "建議攝取量（RDA）"
+      },
+      {
+       "key": "C",
+       "text": "足夠攝取量（AI）"
+      },
+      {
+       "key": "D",
+       "text": "上限攝取量（UL）"
+      },
+      {
+       "key": "E",
+       "text": "營養素參考基準值（DV）"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "difficulty": 4,
+     "partialCredit": false,
+     "explanation": "DV 是營養標示的計算基準，不屬於 DRI",
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-39",
+   "title": "EAR 與 RDA",
+   "source": "講義 002/36–37",
+   "variants": [
+    {
+     "id": "K1-39-V1",
+     "type": "single",
+     "question": "平均需要量（EAR）是指能滿足多少比例健康人一日需要的攝取量？",
+     "options": [
+      {
+       "key": "A",
+       "text": "25%"
+      },
+      {
+       "key": "B",
+       "text": "50%"
+      },
+      {
+       "key": "C",
+       "text": "97–98%"
+      },
+      {
+       "key": "D",
+       "text": "100%"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-39-V2",
+     "type": "single",
+     "question": "建議攝取量（RDA）與 EAR 的關係為？",
+     "options": [
+      {
+       "key": "A",
+       "text": "RDA ＝ EAR ＋ 1SD"
+      },
+      {
+       "key": "B",
+       "text": "RDA ＝ EAR ＋ 2SD"
+      },
+      {
+       "key": "C",
+       "text": "RDA ＝ EAR × 2"
+      },
+      {
+       "key": "D",
+       "text": "RDA ＝ EAR － 2SD"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-39-V3",
+     "type": "single",
+     "question": "建議攝取量（RDA）可滿足多少比例健康人群的需要量？",
+     "options": [
+      {
+       "key": "A",
+       "text": "50%"
+      },
+      {
+       "key": "B",
+       "text": "75%"
+      },
+      {
+       "key": "C",
+       "text": "97–98%"
+      },
+      {
+       "key": "D",
+       "text": "100%"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-39-V4",
+     "type": "calc",
+     "question": "某營養素的 EAR 為 100 mg，標準差（SD）為 10 mg，其 RDA 為 ＿＿ mg。",
+     "answer": [
+      [
+       "120"
+      ]
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-40",
+   "title": "AI 與 UL",
+   "source": "講義 002/36–40",
+   "variants": [
+    {
+     "id": "K1-40-V1",
+     "type": "single",
+     "question": "什麼情況下會訂定「足夠攝取量（AI）」？",
+     "options": [
+      {
+       "key": "A",
+       "text": "營養素有毒性時"
+      },
+      {
+       "key": "B",
+       "text": "數據不足以訂定 EAR、RDA 時，以健康者攝取量推估"
+      },
+      {
+       "key": "C",
+       "text": "給病人使用時"
+      },
+      {
+       "key": "D",
+       "text": "計算能量需求時"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-40-V2",
+     "type": "single",
+     "question": "關於上限攝取量（UL），下列何者正確？",
+     "options": [
+      {
+       "key": "A",
+       "text": "是每天應達到的攝取量"
+      },
+      {
+       "key": "B",
+       "text": "是對絕大多數人不致引發危害的最高攝取量；超過上限，產生不良效應的機率增大"
+      },
+      {
+       "key": "C",
+       "text": "等於 RDA"
+      },
+      {
+       "key": "D",
+       "text": "所有營養素都有訂 UL"
+      }
+     ],
+     "answer": [
+      "B"
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-40-V3",
+     "type": "fill",
+     "question": "膳食纖維的 AI 建議量為每 1000 大卡 ＿＿ 公克；總膳食纖維的 UL 因資訊不足而 ＿＿。",
+     "answer": [
+      [
+       "14"
+      ],
+      [
+       "未訂定"
+      ]
+     ],
+     "difficulty": 3,
+     "partialCredit": true,
+     "decoys": [
+      "25",
+      "38",
+      "2000",
+      "已訂定"
+     ],
+     "origin": "generated"
+    },
+    {
+     "id": "K1-40-V4",
+     "type": "calc",
+     "question": "某人每日熱量需求 2000 大卡，依膳食纖維 AI（14 g/1000 kcal），每日應攝取膳食纖維 ＿＿ 公克。",
+     "answer": [
+      [
+       "28"
+      ]
+     ],
+     "difficulty": 4,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-41",
+   "title": "營養素參考基準值 DV",
+   "source": "講義 002/43",
+   "variants": [
+    {
+     "id": "K1-41-V1",
+     "type": "single",
+     "question": "營養標示使用的計算基準「營養素參考基準值（Daily Value, DV）」是參考哪一個值另外訂定？",
+     "options": [
+      {
+       "key": "A",
+       "text": "UL"
+      },
+      {
+       "key": "B",
+       "text": "EAR"
+      },
+      {
+       "key": "C",
+       "text": "RDA"
+      },
+      {
+       "key": "D",
+       "text": "AI"
+      }
+     ],
+     "answer": [
+      "C"
+     ],
+     "difficulty": 3,
+     "origin": "generated"
+    }
+   ]
+  },
+  {
+   "id": "K1-42",
+   "title": "健康飲食原則與應避免的食物",
+   "source": "",
+   "variants": [
+    {
+     "id": "K1-42-V1",
+     "type": "single",
+     "question": "選擇健康飲食（Choosing a healthful diet）的三原則是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "適量、多樣、均衡"
+      },
+      {
+       "key": "B",
+       "text": "低脂、低糖、低鹽"
+      },
+      {
+       "key": "C",
+       "text": "高蛋白、高纖、低醣"
+      },
+      {
+       "key": "D",
+       "text": "多吃、多動、多睡"
+      }
+     ],
+     "answer": [
+      "A"
+     ],
+     "difficulty": 1,
+     "origin": "generated"
+    },
+    {
+     "id": "K1-42-V2",
+     "type": "multi",
+     "question": "講義列出哪些應避免的食物？",
+     "options": [
+      {
+       "key": "A",
+       "text": "加工食物"
+      },
+      {
+       "key": "B",
+       "text": "精緻穀類"
+      },
+      {
+       "key": "C",
+       "text": "紅肉"
+      },
+      {
+       "key": "D",
+       "text": "酒精"
+      },
+      {
+       "key": "E",
+       "text": "反式脂肪"
+      },
+      {
+       "key": "F",
+       "text": "新鮮蔬菜"
+      }
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "difficulty": 2,
+     "partialCredit": false,
+     "origin": "generated",
+     "optionCount": 6
+    }
+   ]
+  }
+ ]
+}
