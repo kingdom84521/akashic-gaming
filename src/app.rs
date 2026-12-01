@@ -87,6 +87,7 @@ pub fn App() -> impl IntoView {
     provide_context(state);
     sound::set_enabled(state.sound_on.get_untracked());
 
+    Effect::new(move |_| crate::components::rich_text::set_bank(state.bank.get()));
     // 存回瀏覽器（第一次執行是剛載入，不用存）
     Effect::new(move |prev: Option<()>| {
         let saved = state.bank.with(|b| storage::save_bank(b.as_ref()));

@@ -23,7 +23,7 @@ web-sys = { version = "0.3", features = [
   "BiquadFilterNode", "BiquadFilterType",
   "File", "FileList", "FileReader", "HtmlInputElement", "HtmlTextAreaElement", "Blob", "Url", "HtmlAnchorElement",
   "Clipboard", "Navigator", "Performance", "DomTokenList", "Animation", "KeyframeAnimationOptions", "ResizeObserver",
-  "VisibilityState", "MediaQueryList", "Element", "HtmlDetailsElement", "Response", "NodeList", "HtmlImageElement", "ImageData", "ScrollIntoViewOptions", "ScrollBehavior", "ScrollLogicalPosition"
+  "VisibilityState", "FillMode", "DomStringMap", "CanvasGradient", "MediaQueryList", "Element", "HtmlDetailsElement", "Response", "NodeList", "HtmlImageElement", "ImageData", "ScrollIntoViewOptions", "ScrollBehavior", "ScrollLogicalPosition"
 ] }
 
 [dev-dependencies]

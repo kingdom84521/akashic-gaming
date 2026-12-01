@@ -94,3 +94,74 @@ pub fn PassageText(passage: Passage) -> impl IntoView {
         .map(|p| view! { <p>{rich(p.trim_matches('\n'), "", false)}</p> })
         .collect_view()
 }
+
+thread_local! {
+    static BANK: std::cell::RefCell<Option<crate::models::question_bank::Bank>> = const { std::cell::RefCell::new(None) };
+}
+
+/// 戰鬥畫面在事件處理裡產生 HTML，拿不到 Leptos 的 context，所以題庫另外放一份在這裡（App 換題庫時更新）
+pub fn set_bank(b: Option<crate::models::question_bank::Bank>) {
+    BANK.with(|x| *x.borrow_mut() = b);
+}
+
+/// 跟 rich 一樣，但輸出 HTML 字串（戰鬥畫面用，直接放進 innerHTML）。文字都會跳脫
+pub fn rich_html(text: &str, img_class: &str, blanks: bool) -> String {
+    let bank = BANK.with(|b| b.borrow().clone());
+    fn esc(t: &str) -> String {
+        t.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
+    }
+    fn inline(xs: &[Inline], img: &str, blanks: bool, bank: &Option<crate::models::question_bank::Bank>, out: &mut String) {
+        for x in xs {
+            match x {
+                Inline::Text(t) => {
+                    let e = esc(t);
+                    out.push_str(&if blanks { e.replace("＿＿", r#"<u class="blank">　　　</u>"#) } else { e });
+                }
+                Inline::Underline(i) => {
+                    out.push_str(r#"<u class="ul">"#);
+                    inline(i, img, blanks, bank, out);
+                    out.push_str("</u>");
+                }
+                Inline::Bold(i) => {
+                    out.push_str("<b>");
+                    inline(i, img, blanks, bank, out);
+                    out.push_str("</b>");
+                }
+                Inline::Ruby { base, reading } => out.push_str(&format!("<ruby>{}<rt>{}</rt></ruby>", esc(base), esc(reading))),
+                Inline::Image { alt, src } => match bank.as_ref().and_then(|b| image_src(b, src)) {
+                    Some(u) => out.push_str(&format!(r#"<img class="rimg {img}" src="{}" alt="{}" draggable="false">"#, esc(u), esc(alt))),
+                    None => out.push_str(&format!(r#"<span class="rimg-missing">［缺圖：{}］</span>"#, esc(if alt.is_empty() { src } else { alt }))),
+                },
+            }
+        }
+    }
+    let mut out = String::new();
+    let mut prev_quote = true;
+    for b in parse(text) {
+        match b {
+            Block::Quote(lines) => {
+                out.push_str(r#"<span class="qstem">"#);
+                for (i, l) in lines.iter().enumerate() {
+                    if i > 0 {
+                        out.push_str("<br>");
+                    }
+                    inline(l, img_class, blanks, &bank, &mut out);
+                }
+                out.push_str("</span>");
+                prev_quote = true;
+            }
+            Block::Line(xs) => {
+                if !prev_quote {
+                    out.push_str("<br>");
+                }
+                inline(&xs, img_class, blanks, &bank, &mut out);
+                prev_quote = false;
+            }
+        }
+    }
+    out
+}
+
+pub fn esc(t: &str) -> String {
+    t.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
+}

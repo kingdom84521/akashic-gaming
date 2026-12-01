@@ -59,7 +59,11 @@ pub fn float_text(x: f64, y: f64, text: &str, color: &str, size: f64) {
     add_temp("floater", &esc(text), &[("left", format!("{x}px")), ("top", format!("{y}px")), ("color", color.into()), ("font-size", format!("{size}px"))], 1000);
 }
 
+/// 畫面中央的大標題。同時只會有一個，新的會取代舊的
 pub fn banner(text: &str, sub: Option<&str>) {
+    for b in query_all(".banner") {
+        b.remove();
+    }
     let html = format!("{}{}", esc(text), sub.map(|s| format!("<small>{}</small>", esc(s))).unwrap_or_default());
     add_temp("banner", &html, &[], 1600);
 }
@@ -95,6 +99,27 @@ pub fn vignette(class: &'static str, ms: u64) {
             after(ms, move || {
                 let _ = v.class_list().remove_1(class);
             });
+        }
+    }
+}
+
+/// Web Animations API：el.animate(frames, options)。frames 是 [(屬性, 值)] 的陣列
+pub fn animate(el: &Element, frames: &[&[(&str, String)]], options: &[(&str, wasm_bindgen::JsValue)]) {
+    let arr = js_sys::Array::new();
+    for f in frames {
+        let o = js_sys::Object::new();
+        for (k, v) in f.iter() {
+            let _ = js_sys::Reflect::set(&o, &(*k).into(), &v.into());
+        }
+        arr.push(&o);
+    }
+    let opts = js_sys::Object::new();
+    for (k, v) in options {
+        let _ = js_sys::Reflect::set(&opts, &(*k).into(), v);
+    }
+    if let Ok(f) = js_sys::Reflect::get(el, &"animate".into()) {
+        if let Some(f) = f.dyn_ref::<js_sys::Function>() {
+            let _ = f.call2(el, &arr, &opts);
         }
     }
 }
