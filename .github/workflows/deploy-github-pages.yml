@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: 安裝 Rust 和 WebAssembly 編譯目標
         uses: dtolnay/rust-toolchain@stable
@@ -33,7 +33,10 @@ jobs:
         run: cargo test --lib
 
       - name: 安裝 Trunk
-        run: wget -qO- https://github.com/trunk-rs/trunk/releases/download/v0.21.14/trunk-x86_64-unknown-linux-gnu.tar.gz | tar -xzf-
+        run: |
+          curl -fsSL -o trunk.tar.gz https://github.com/trunk-rs/trunk/releases/download/v0.21.14/trunk-x86_64-unknown-linux-gnu.tar.gz
+          tar -xzf trunk.tar.gz
+          ./trunk --version
 
       - name: 建置
         # GitHub Pages 的網址是 /repo 名稱/，資源路徑要加上這個前綴
